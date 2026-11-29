@@ -1,0 +1,20 @@
+  search 'raw beef': 2 usable
+[0] OK raw beef -> File:Raw beef tendon.jpg (CC0)
+  search 'grocery bag': 1 usable
+[1] OK grocery bag -> File:Plastic shopping bag of Sakae.JPG (CC0)
+  search 'raw fish': 0 usable
+  search 'fish fillet': 1 usable
+[2] OK fish fillet -> File:Pangasius meat.jpg (CC0)
+  search 'refrigerator interior': 5 usable
+[3] OK refrigerator interior -> File:Walk-in Refrigerator, Biltmore House, Biltmore Estate, Asheville, NC (31786574617).jpg (CC0)
+  search 'vegetables': 7 usable
+[4] OK vegetables -> File:Child working selling vegetables in downtown Maracaibo.jpg (CC0)
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.33, 1.92, 1.92, 1.92, 2.18] total: 10.27
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.54, 3.37, 3.09, 2.71, 3.9] total: 15.61
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.33, 1.92, 1.92, 1.92, 2.18] total: 10.27
