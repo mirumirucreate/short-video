@@ -1,0 +1,88 @@
+{
+  "id": "050",
+  "kind": "knowledge",
+  "hook_type": "loss",
+  "persona": true,
+  "title": "年末の買い出し 肉と魚は最後にかごへ 厚労省の3つ",
+  "caption": "あなたは肉から先にかごに入れてた？\n年末にまとめ買いして、寄り道までしてた私🛒\n参考：厚生労働省「家庭でできる食中毒予防の6つのポイント」\n保存して、あとで見返してね\n#一人暮らし #買い物 #保存方法 #年末 #知らないと損",
+  "sources": [
+    "厚生労働省 家庭でできる食中毒予防の6つのポイント：冷蔵や冷凍など温度管理の必要な生鮮食品などの購入は買い物の最後にし、寄り道せずまっすぐ持ち帰る／肉汁や魚の水分がもれないようビニール袋などに分けて包む／持ち帰ったらすぐ冷蔵庫・冷凍庫へ。詰めすぎに注意、めやすは7割程度 https://www.mhlw.go.jp/www1/houdou/0903/h0331-1.html"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "raw meat",
+      "fallback": [
+        "raw beef",
+        "raw fish"
+      ],
+      "big": [
+        "肉と魚は",
+        "最後にかごへ"
+      ],
+      "mark": "最後",
+      "sub": "3つ目は帰ってからの冷蔵庫",
+      "small": "年末にまとめ買いする私",
+      "say": "肉と魚、先にかごに入れると損してます"
+    },
+    {
+      "type": "item",
+      "query": "grocery bag",
+      "fallback": [
+        "shopping bag groceries",
+        "groceries"
+      ],
+      "big": [
+        "冷たい食品は",
+        "買い物の最後"
+      ],
+      "mark": "最後",
+      "sub": "買ったら寄り道せずに帰る",
+      "tag": "その1"
+    },
+    {
+      "type": "item",
+      "query": "raw fish",
+      "fallback": [
+        "fish fillet",
+        "raw meat"
+      ],
+      "big": [
+        "肉と魚は",
+        "袋を分ける"
+      ],
+      "mark": "袋",
+      "sub": "汁がほかの食品にもれない",
+      "tag": "その2"
+    },
+    {
+      "type": "item",
+      "query": "refrigerator interior",
+      "fallback": [
+        "open refrigerator",
+        "fridge food"
+      ],
+      "big": [
+        "帰ったら",
+        "すぐ冷蔵庫"
+      ],
+      "mark": "冷蔵庫",
+      "sub": "詰めるのは7割まで",
+      "tag": "その3"
+    },
+    {
+      "type": "end",
+      "query": "vegetables",
+      "fallback": [
+        "fresh vegetables",
+        "groceries"
+      ],
+      "big": [
+        "冷たいものは",
+        "最後に買う"
+      ],
+      "mark": "最後",
+      "sub": "肉から入れてた人はコメントで『1』"
+    }
+  ]
+}

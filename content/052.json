@@ -1,0 +1,88 @@
+{
+  "id": "052",
+  "kind": "knowledge",
+  "hook_type": "result",
+  "persona": true,
+  "title": "年末年始のお寿司 出しっぱなしNG 農水省の3つ",
+  "caption": "あなたは全部並べてから食べてた？\n年末年始、お寿司を出しっぱなしにしてた私🍣\n参考：農林水産省「aff」2022年12月号 家庭で実践！食中毒予防策\n保存して、あとで見返してね\n#一人暮らし #年末年始 #お寿司 #保存方法 #知らないと損",
+  "sources": [
+    "農林水産省 aff 2022年12月号 家庭で実践！食中毒予防策 食事編：冬場であっても注意が必要、一年を通して長時間の常温放置に注意／年末年始はお寿司等の冷蔵保存が必要な食品は、お皿の下に保冷剤を入れたり、短時間で食べられる量を随時冷蔵庫から取り出す／すぐに食べられない場合は冷蔵庫に入れて保存 https://www.maff.go.jp/j/pr/aff/2212/spe1_03.html"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "sushi",
+      "fallback": [
+        "sushi platter",
+        "nigiri sushi"
+      ],
+      "big": [
+        "お寿司は",
+        "食べる分だけ出す"
+      ],
+      "mark": "食べる分",
+      "sub": "3つ目は食べきれない時",
+      "small": "年末年始にお寿司をとる私",
+      "say": "お寿司は、食べる分だけ出すのが正解"
+    },
+    {
+      "type": "item",
+      "query": "sushi platter",
+      "fallback": [
+        "sushi",
+        "nigiri"
+      ],
+      "big": [
+        "冬の部屋でも",
+        "出しっぱなしNG"
+      ],
+      "mark": "NG",
+      "sub": "長時間の常温は冬でも注意",
+      "tag": "その1"
+    },
+    {
+      "type": "item",
+      "query": "ice pack",
+      "fallback": [
+        "ice cubes",
+        "crushed ice"
+      ],
+      "big": [
+        "お皿の下に",
+        "保冷剤"
+      ],
+      "mark": "保冷剤",
+      "sub": "冷やしながら食べる",
+      "tag": "その2"
+    },
+    {
+      "type": "item",
+      "query": "refrigerator interior",
+      "fallback": [
+        "open refrigerator",
+        "fridge food"
+      ],
+      "big": [
+        "食べきれない時は",
+        "冷蔵庫へ"
+      ],
+      "mark": "冷蔵庫",
+      "sub": "すぐ食べないなら冷蔵保存",
+      "tag": "その3"
+    },
+    {
+      "type": "end",
+      "query": "sushi",
+      "fallback": [
+        "nigiri sushi",
+        "sushi platter"
+      ],
+      "big": [
+        "ごちそうは",
+        "少しずつ出す"
+      ],
+      "mark": "少しずつ",
+      "sub": "全部並べてた人はコメントで『1』"
+    }
+  ]
+}

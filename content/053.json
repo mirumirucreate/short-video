@@ -1,0 +1,85 @@
+{
+  "id": "053",
+  "kind": "product",
+  "hook_type": "loss",
+  "persona": true,
+  "title": "洗い物 水切りかごをやめた3つの道具",
+  "caption": "あなたは水切りかご派？マット派？\n水切りかごのぬめりを洗うのがいやだった私🍽\n保存して、あとで見返してね\n#一人暮らし #洗い物 #洗い物減らす #キッチン道具 #ワンルーム",
+  "slides": [
+    {
+      "type": "hook",
+      "query": "dish drying mat",
+      "fallback": [
+        "dishes on towel",
+        "dish towel"
+      ],
+      "big": [
+        "お皿の水切りは",
+        "マット1枚"
+      ],
+      "mark": "マット",
+      "sub": "3つ目は拭いてすぐしまう",
+      "small": "水切りかごを洗うのがいやな私",
+      "say": "水切りかご、置きっぱなしは損してます"
+    },
+    {
+      "type": "item",
+      "query": "dish drying mat",
+      "fallback": [
+        "dishes on towel",
+        "drying dishes"
+      ],
+      "big": [
+        "吸水する",
+        "水切りマット"
+      ],
+      "mark": "マット",
+      "sub": "使わない日は丸めてしまえる",
+      "tag": "その1"
+    },
+    {
+      "type": "item",
+      "query": "silicone spatula",
+      "fallback": [
+        "spatula",
+        "rubber spatula"
+      ],
+      "big": [
+        "汚れをとる",
+        "シリコンヘラ"
+      ],
+      "mark": "ヘラ",
+      "sub": "洗う前にかき取ると洗うのがラク",
+      "tag": "その2"
+    },
+    {
+      "type": "item",
+      "query": "kitchen towel",
+      "fallback": [
+        "dish towel",
+        "tea towel"
+      ],
+      "big": [
+        "すぐ乾く",
+        "ふきん"
+      ],
+      "mark": "ふきん",
+      "sub": "拭いてすぐ棚へ戻せる",
+      "tag": "その3"
+    },
+    {
+      "type": "end",
+      "query": "clean dishes",
+      "fallback": [
+        "plates",
+        "dishes"
+      ],
+      "big": [
+        "水切りかご",
+        "なくても平気"
+      ],
+      "mark": "なくても",
+      "sub": "水切りかご派の人はコメントで『1』"
+    }
+  ]
+}

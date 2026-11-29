@@ -1,0 +1,89 @@
+{
+  "id": "051",
+  "kind": "knowledge",
+  "hook_type": "surprise",
+  "persona": true,
+  "title": "ハムの期限 開けたら関係なし 賞味期限と消費期限の3つ",
+  "caption": "あなたは開けても期限までOKだと思ってた？\n開けたハムを期限まで置いてた私🥓\n参考：広島県「期限表示について」、東京都保健医療局「食品衛生FAQ」\n保存して、あとで見返してね\n#一人暮らし #賞味期限 #保存方法 #冷蔵庫 #知らないと損",
+  "sources": [
+    "広島県 期限表示：賞味期限はおいしく食べることができる期限（過ぎてもすぐに食べられなくなるわけではない）、消費期限は期限を過ぎたら食べない方が良い期限。表示の期限は開封する前の期限で、一度開封したら期限にかかわらず早めに食べる https://www.pref.hiroshima.lg.jp/soshiki/58/kigenhyouji.html",
+    "東京都保健医療局 食品衛生FAQ：開封してしまった場合は期限表示は意味がなくなる。賞味期限前なら開封しても問題ないという誤解がしばしば見受けられる https://www.hokeniryo.metro.tokyo.lg.jp/anzen/anzen/food_faq/hyoji/hyoji02"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "ham slices",
+      "fallback": [
+        "sliced ham",
+        "ham"
+      ],
+      "big": [
+        "ハムの期限は",
+        "開けたら無効"
+      ],
+      "mark": "無効",
+      "sub": "3つ目は開けたあとの話",
+      "small": "開けたハムを忘れがちな私",
+      "say": "ハム、開けたら期限は関係ないです"
+    },
+    {
+      "type": "item",
+      "query": "biscuits",
+      "fallback": [
+        "crackers",
+        "cookies"
+      ],
+      "big": [
+        "賞味期限は",
+        "おいしい期限"
+      ],
+      "mark": "おいしい",
+      "sub": "過ぎてもすぐ食べられなくはない",
+      "tag": "その1"
+    },
+    {
+      "type": "item",
+      "query": "sandwich",
+      "fallback": [
+        "sandwiches",
+        "onigiri"
+      ],
+      "big": [
+        "消費期限は",
+        "安全な期限"
+      ],
+      "mark": "安全",
+      "sub": "過ぎたら食べない方がいい",
+      "tag": "その2"
+    },
+    {
+      "type": "item",
+      "query": "ham",
+      "fallback": [
+        "sliced ham",
+        "cold cuts"
+      ],
+      "big": [
+        "開けたら",
+        "期限は関係なし"
+      ],
+      "mark": "関係なし",
+      "sub": "期限にかかわらず早めに食べる",
+      "tag": "その3"
+    },
+    {
+      "type": "end",
+      "query": "refrigerator interior",
+      "fallback": [
+        "open refrigerator",
+        "fridge food"
+      ],
+      "big": [
+        "期限表示は",
+        "開ける前の話"
+      ],
+      "mark": "開ける前",
+      "sub": "開けても平気と思ってた人はコメントで『1』"
+    }
+  ]
+}
