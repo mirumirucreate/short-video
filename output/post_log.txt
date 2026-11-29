@@ -1,9 +1,2 @@
-043 tiktok url=https://cdn.jsdelivr.net/gh/myunsd0417-creator/short-video@aa6ce86ede9a47e689922c1bb4d44c3d11273de6/output/043_tn.mp4
-043 tiktok 2026-12-02T19:30:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b0b8fc61a50ad405088d25e", "dueAt": "2026-12-02T10:30:00.000Z"}}}}
-044 tiktok url=https://cdn.jsdelivr.net/gh/myunsd0417-creator/short-video@e86b744ce999e64f6383bb6203d31bbaa6dd20db/output/044.mp4
-044 tiktok 2026-12-03T07:45:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b0b8fcd64285fb3375780ac", "dueAt": "2026-12-02T22:45:00.000Z"}}}}
-warmup 038: HTTP Error 403: Forbidden
-warmup 038: HTTP Error 403: Forbidden
-warmup 038: HTTP Error 403: Forbidden
-038 youtube url=https://raw.githubusercontent.com/myunsd0417-creator/short-video/157174634b5daf29d8cb7fef3ab7dd78bc3fb43f/output/038_yt.mp4
-038 youtube 2026-12-05T12:45:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b0b902cc2c05b6cf4bfb279", "dueAt": "2026-12-05T03:45:00.000Z"}}}}
+039 youtube url=https://cdn.jsdelivr.net/gh/myunsd0417-creator/short-video@46ce11cf58acf5eb4600173cced7b13f130d0ccd/output/039_yt.mp4
+039 youtube 2026-12-05T20:30:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b0bc48b6deb6443510e9525", "dueAt": "2026-12-05T11:30:00.000Z"}}}}
