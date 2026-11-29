@@ -11,10 +11,10 @@
   "slides": [
     {
       "type": "hook",
-      "query": "raw meat",
+      "query": "raw beef",
       "fallback": [
-        "raw beef",
-        "raw fish"
+        "steak raw",
+        "minced meat"
       ],
       "big": [
         "肉と魚は",
@@ -68,7 +68,8 @@
       ],
       "mark": "冷蔵庫",
       "sub": "詰めるのは7割まで",
-      "tag": "その3"
+      "tag": "その3",
+      "plain_bg": true
     },
     {
       "type": "end",
@@ -82,7 +83,8 @@
         "最後に買う"
       ],
       "mark": "最後",
-      "sub": "肉から入れてた人はコメントで『1』"
+      "sub": "肉から入れてた人はコメントで『1』",
+      "plain_bg": true
     }
   ]
 }
