@@ -1,1 +1,6 @@
-
+045 tiktok url=https://cdn.jsdelivr.net/gh/myunsd0417-creator/short-video@d69d937944056867c8847c57ccd1e7af09f0452f/output/045_tn.mp4
+045 tiktok 2026-12-03T19:30:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b0ce5b9f3fb6202568f6b2f", "dueAt": "2026-12-03T10:30:00.000Z"}}}}
+warmup 046: HTTP Error 403: Forbidden
+warmup 046: HTTP Error 403: Forbidden
+046 tiktok url=https://cdn.jsdelivr.net/gh/myunsd0417-creator/short-video@fe700c1456a28b578f5fc8f50644e1b91aa9792b/output/046.mp4
+046 tiktok 2026-12-04T07:45:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b0ce5fc29c771e720ffd13a", "dueAt": "2026-12-03T22:45:00.000Z"}}}}

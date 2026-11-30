@@ -1,7 +1,7 @@
 # 投稿の数字（自動更新）
 
 比較用（ジャンル変更前の過去投稿 25本の平均）: 再生 428.5、平均視聴秒数 11.7
-新ジャンル TikTok 33本の平均: 再生 131.9、平均視聴秒数 3.1
+新ジャンル TikTok 35本の平均: 再生 125.7、平均視聴秒数 3.1
 新ジャンル YouTube 27本の平均: 再生 535.2（YouTubeは視聴秒数がBufferに来ない）
 
 | 動画 | 媒体 | 投稿日時 | 数字 |
@@ -66,6 +66,8 @@
 | 031 一人暮らし シンク下が片付く3つ | youtube | 2026-11-28T10:30:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.15、Video Views: 676 |
 | 036 洗い物 油汚れ 流す前の3つ | tiktok | 2026-11-28T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 61、Shares: 0、Reach: 0、Watch Time (min): 4.58、Avg. Watch Time (sec): 3 |
 | 030 レンジ温め 海外では常識の3つのコツ | youtube | 2026-11-29T02:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 0 |
+| 037 年末の大掃除 まぜるな危険 意外な3つ | tiktok | 2026-11-29T10:30:00.000Z | まだ集計なし |
+| 038 じゃがいも 冷蔵庫に入れない 農水省の保存3つ | tiktok | 2026-11-29T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 0、Shares: 0、Reach: 0、Watch Time (min): 0、Avg. Watch Time (sec): 0 |
 
 ## 冒頭の型ごとの平均（TikTok）
 
@@ -75,4 +77,4 @@
 | question | 3 | 120.0 | 1.8 |
 | regret | 5 | 122.0 | 3.2 |
 | result | 10 | 135.3 | 2.6 |
-| surprise | 7 | 128.2 | 4.0 |
+| surprise | 9 | 106.8 | 4.0 |
