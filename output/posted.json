@@ -153,14 +153,6 @@
    "post_id": "6af9a884c5b364e0625646c4"
   },
   {
-   "id": "017",
-   "service": "tiktok",
-   "dueAt": "2026-11-16T19:30:00+09:00",
-   "ok": true,
-   "publish": true,
-   "post_id": "6af9a887e5a113497ae8d8a7"
-  },
-  {
    "id": "016",
    "service": "youtube",
    "dueAt": "2026-11-16T11:45:00+09:00",
@@ -185,14 +177,6 @@
    "post_id": "6afafbd4f0e0e28df1d05e89"
   },
   {
-   "id": "018",
-   "service": "tiktok",
-   "dueAt": "2026-11-17T19:30:00+09:00",
-   "ok": true,
-   "publish": true,
-   "post_id": "6afafbd629bf80d48e8467c1"
-  },
-  {
    "id": "011",
    "service": "youtube",
    "dueAt": "2026-11-17T11:45:00+09:00",
@@ -207,14 +191,6 @@
    "ok": true,
    "publish": true,
    "post_id": "6afafbe615603179b139fd6a"
-  },
-  {
-   "id": "023",
-   "service": "tiktok",
-   "dueAt": "2026-11-18T19:30:00+09:00",
-   "ok": false,
-   "publish": true,
-   "post_id": null
   },
   {
    "id": "008",
@@ -257,28 +233,12 @@
    "post_id": "6afc7a92104bf3e6248d7cb5"
   },
   {
-   "id": "023",
-   "service": "tiktok",
-   "dueAt": "2026-11-18T19:30:00+09:00",
-   "ok": true,
-   "publish": true,
-   "post_id": "6afc7a97afa176f59996ad22"
-  },
-  {
    "id": "008",
    "service": "tiktok",
    "dueAt": "2026-11-19T11:45:00+09:00",
    "ok": true,
    "publish": true,
    "post_id": "6afc7a9c0ec7d2b0822d0ffd"
-  },
-  {
-   "id": "019",
-   "service": "tiktok",
-   "dueAt": "2026-11-19T19:30:00+09:00",
-   "ok": true,
-   "publish": true,
-   "post_id": "6afc7a9e104bf3e6248d8496"
   },
   {
    "id": "024",
@@ -289,28 +249,12 @@
    "post_id": "6afc7aa1f78506c8dd3356f4"
   },
   {
-   "id": "012",
-   "service": "tiktok",
-   "dueAt": "2026-11-20T19:30:00+09:00",
-   "ok": true,
-   "publish": true,
-   "post_id": "6afc7aa30ec7d2b0822d129e"
-  },
-  {
    "id": "020",
    "service": "tiktok",
    "dueAt": "2026-11-21T11:45:00+09:00",
    "ok": true,
    "publish": true,
    "post_id": "6afc7aa50ec7d2b0822d1346"
-  },
-  {
-   "id": "025",
-   "service": "tiktok",
-   "dueAt": "2026-11-21T19:30:00+09:00",
-   "ok": true,
-   "publish": true,
-   "post_id": "6afc7aa7f78506c8dd335a33"
   },
   {
    "id": "013",
@@ -354,28 +298,12 @@
    "post_id": "6afd165c93fa11d37d01bbbe"
   },
   {
-   "id": "022",
-   "service": "tiktok",
-   "dueAt": "2026-11-22T19:30:00+09:00",
-   "ok": true,
-   "publish": true,
-   "post_id": "6afe63393802f5b9fc60cf0a"
-  },
-  {
    "id": "010",
    "service": "tiktok",
    "dueAt": "2026-11-23T11:45:00+09:00",
    "ok": true,
    "publish": true,
    "post_id": "6afe633df6b6aa0cd4976746"
-  },
-  {
-   "id": "021",
-   "service": "tiktok",
-   "dueAt": "2026-11-23T19:30:00+09:00",
-   "ok": true,
-   "publish": true,
-   "post_id": "6afed1467c25de751c32aa79"
   },
   {
    "id": "019",
@@ -466,14 +394,6 @@
    "post_id": "6b0042c35d9549971ca65d70"
   },
   {
-   "id": "027",
-   "service": "tiktok",
-   "dueAt": "2026-11-24T19:30:00+09:00",
-   "ok": true,
-   "publish": true,
-   "post_id": "6b0042c47efc64d5e41cac5a"
-  },
-  {
    "id": "028",
    "service": "tiktok",
    "dueAt": "2026-11-25T07:45:00+09:00",
@@ -489,14 +409,6 @@
    "publish": true,
    "post_id": "6b0106bedd205ed779b3a040",
    "failed": "Looks like you've hit the limit of 2 posts per 24 hours."
-  },
-  {
-   "id": "029",
-   "service": "tiktok",
-   "dueAt": "2026-11-25T19:30:00+09:00",
-   "ok": true,
-   "publish": true,
-   "post_id": "6b02463d0247969092160f52"
   },
   {
    "id": "028",
@@ -521,14 +433,6 @@
    "ok": true,
    "publish": true,
    "post_id": "6b02b8b6cc364169c1422236"
-  },
-  {
-   "id": "030",
-   "service": "tiktok",
-   "dueAt": "2026-11-26T19:30:00+09:00",
-   "ok": true,
-   "publish": true,
-   "post_id": "6b039d7ba6de38de9eadee0c"
   },
   {
    "id": "031",
@@ -571,14 +475,6 @@
    "post_id": "6b08300921c680d3d87864af"
   },
   {
-   "id": "033",
-   "service": "tiktok",
-   "dueAt": "2026-11-27T19:30:00+09:00",
-   "ok": true,
-   "publish": true,
-   "post_id": "6b08300b92d2e9d521748eb6"
-  },
-  {
    "id": "034",
    "service": "tiktok",
    "dueAt": "2026-11-28T07:45:00+09:00",
@@ -593,14 +489,6 @@
    "ok": true,
    "publish": true,
    "post_id": "6b0830123f4b65b6c4b2fccd"
-  },
-  {
-   "id": "037",
-   "service": "tiktok",
-   "dueAt": "2026-11-29T19:30:00+09:00",
-   "ok": true,
-   "publish": true,
-   "post_id": "6b0830563f4b65b6c4b3111a"
   },
   {
    "id": "039",
@@ -633,14 +521,6 @@
    "ok": true,
    "publish": true,
    "post_id": "6b0830653f4b65b6c4b31716"
-  },
-  {
-   "id": "035",
-   "service": "tiktok",
-   "dueAt": "2026-11-28T19:30:00+09:00",
-   "ok": true,
-   "publish": true,
-   "post_id": "6b08325ca9849181fe52d040"
   },
   {
    "id": "038",

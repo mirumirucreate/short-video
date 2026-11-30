@@ -181,7 +181,8 @@ def main():
                    if p["service"] == service and p.get("ok") and p.get("publish")]
         blocked = []  # Bufferに「1日の上限」で断られた時刻（次の枠へずらす）
         seen = existing_posts() if publish else []
-        for v in [v for v in todo if already_there(seen, channel, v, json.loads(Path(f"content/{v}.json").read_text(encoding="utf-8")))]:
+        repost = set(CFG.get("tiktok_repost", [])) if service == "tiktok" else set()  # 通知枠で出せなかった回を自動で出し直す
+        for v in [v for v in todo if v not in repost and already_there(seen, channel, v, json.loads(Path(f"content/{v}.json").read_text(encoding="utf-8")))]:
             log(f"{v} {service} はBufferに既にあるので追加しません")  # 記録だけ合わせて二重投稿を防ぐ
             STATE["posts"].append({"id": v, "service": service, "dueAt": now.isoformat(), "ok": True,
                                    "publish": publish, "post_id": None, "note": "already in buffer"})

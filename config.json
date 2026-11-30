@@ -63,9 +63,7 @@
     "051",
     "052"
   ],
-  "tiktok_notify_slots": [
-    "19:30"
-  ],
+  "tiktok_notify_slots": [],
   "youtube_slots_jst": [
     "11:45",
     "12:15",
@@ -88,5 +86,21 @@
   },
   "rakuten": {
     "referer": "https://github.com/myunsd0417-creator/short-video"
-  }
+  },
+  "tiktok_repost": [
+    "017",
+    "018",
+    "023",
+    "019",
+    "012",
+    "025",
+    "022",
+    "021",
+    "027",
+    "029",
+    "030",
+    "033",
+    "035",
+    "037"
+  ]
 }
