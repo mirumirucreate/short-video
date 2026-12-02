@@ -1,8 +1,8 @@
 # 投稿の数字（自動更新）
 
 比較用（ジャンル変更前の過去投稿 39本の平均）: 再生 428.7、平均視聴秒数 11.5
-新ジャンル TikTok 23本の平均: 再生 128.0、平均視聴秒数 3.1
-新ジャンル YouTube 27本の平均: 再生 554.8（YouTubeは視聴秒数がBufferに来ない）
+新ジャンル TikTok 25本の平均: 再生 117.8、平均視聴秒数 3.1
+新ジャンル YouTube 28本の平均: 再生 535.0（YouTubeは視聴秒数がBufferに来ない）
 
 | 動画 | 媒体 | 投稿日時 | 数字 |
 |---|---|---|---|
@@ -56,12 +56,15 @@
 | 038 じゃがいも 冷蔵庫に入れない 農水省の保存3つ | tiktok | 2026-11-29T22:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.97、Video Views: 103、Shares: 0、Reach: 0、Watch Time (min): 24.67、Avg. Watch Time (sec): 7.44 |
 | 017 冷凍と解凍 意外と知らない3つの事実 | tiktok | 2026-11-30T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 60、Shares: 0、Reach: 0、Watch Time (min): 6.37、Avg. Watch Time (sec): 2.99 |
 | 040 キャベツ・白菜 長持ちさせる 農水省の3つ | tiktok | 2026-11-30T22:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 3.23、Video Views: 31、Shares: 0、Reach: 0、Watch Time (min): 4.1、Avg. Watch Time (sec): 4.11 |
+| 018 カビが出たら 捨てる？削る？ | tiktok | 2026-12-01T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 0、Shares: 0、Reach: 0、Watch Time (min): 0、Avg. Watch Time (sec): 0 |
+| 027 一人暮らし 冬の節約 お湯をムダにしない3つ | youtube | 2026-12-01T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 0 |
+| 042 鶏肉 洗うのはNG 農水省がすすめる下ごしらえ3つ | tiktok | 2026-12-01T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 0、Shares: 0、Reach: 0、Watch Time (min): 0、Avg. Watch Time (sec): 0 |
 
 ## 冒頭の型ごとの平均（TikTok）
 
 | 型 | 本数 | 平均再生 | 平均視聴秒数 |
 |---|---|---|---|
-| loss | 3 | 153.3 | 3.4 |
+| loss | 5 | 92.0 | 3.4 |
 | question | 3 | 120.0 | 1.8 |
 | regret | 3 | 158.3 | 3.3 |
 | result | 7 | 120.6 | 2.8 |
