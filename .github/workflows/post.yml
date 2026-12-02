@@ -1,7 +1,7 @@
 name: post-to-buffer
 on:
   push:
-    paths: ["requeue.txt", "config.json", "tools/post_buffer.py", "tools/metrics.py", ".github/workflows/post.yml"]
+    paths: ["requeue.txt", "cleanup_notify.txt", "config.json", "tools/post_buffer.py", "tools/metrics.py", ".github/workflows/post.yml"]
   schedule:
     - cron: "40 21 * * *"   # 毎日 日本時間 6:40 に予約を補充
   workflow_dispatch:
@@ -23,6 +23,13 @@ jobs:
         run: |
           python tools/requeue.py $(cat requeue.txt)
           git rm -q requeue.txt
+      - name: List or delete unposted TikTok notification posts (cleanup_notify.txt)
+        if: hashFiles('cleanup_notify.txt') != ''
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: |
+          python tools/cleanup_notify.py $(cat cleanup_notify.txt)
+          git rm -q cleanup_notify.txt
       - name: Schedule videos on Buffer
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
