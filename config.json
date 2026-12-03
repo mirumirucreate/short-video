@@ -102,5 +102,16 @@
     "033",
     "035",
     "037"
-  ]
+  ],
+  "research": {
+    "keywords": [
+      "一人暮らし 自炊",
+      "冷凍保存",
+      "時短家事",
+      "キッチン 便利グッズ"
+    ],
+    "per_keyword": 25,
+    "tiktok_actor": "clockworks~tiktok-scraper",
+    "youtube_actor": "streamers~youtube-scraper"
+  }
 }
