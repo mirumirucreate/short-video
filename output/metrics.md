@@ -1,7 +1,7 @@
 # 投稿の数字（自動更新）
 
 比較用（ジャンル変更前の過去投稿 39本の平均）: 再生 429.0、平均視聴秒数 11.4
-新ジャンル TikTok 26本の平均: 再生 121.8、平均視聴秒数 3.2
+新ジャンル TikTok 27本の平均: 再生 117.3、平均視聴秒数 3.2
 新ジャンル YouTube 30本の平均: 再生 538.4（YouTubeは視聴秒数がBufferに来ない）
 
 | 動画 | 媒体 | 投稿日時 | 数字 |
@@ -62,12 +62,13 @@
 | 032 年末のまとめ買い 冷凍庫は冷蔵庫と逆のルール | youtube | 2026-12-02T02:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.1、Video Views: 956 |
 | 023 洗い物めんどくさい私が やめたこと3つ | tiktok | 2026-12-02T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 0、Shares: 0、Reach: 0、Watch Time (min): 0、Avg. Watch Time (sec): 0 |
 | 033 残りものの温め直し 英国では常識の3つ | youtube | 2026-12-02T11:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 0 |
+| 044 みかんの保存 箱のまま重ねるのはNG 農水省の3つ | tiktok | 2026-12-02T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 0、Shares: 0、Reach: 0、Watch Time (min): 0、Avg. Watch Time (sec): 0 |
 
 ## 冒頭の型ごとの平均（TikTok）
 
 | 型 | 本数 | 平均再生 | 平均視聴秒数 |
 |---|---|---|---|
-| loss | 5 | 116.0 | 3.7 |
+| loss | 6 | 96.7 | 3.7 |
 | question | 3 | 120.0 | 1.8 |
 | regret | 4 | 118.8 | 3.3 |
 | result | 7 | 130.0 | 2.8 |

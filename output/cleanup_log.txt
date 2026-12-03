@@ -1,17 +1,17 @@
 状態: ['draft', 'error', 'needs_approval', 'scheduled', 'sent']  Postの項目に schedulingType: True
-TikTokの投稿 69件中、通知の枠 15件
-2026-11-28T10:30:00.000Z sent 【めんどくさがり一人暮らしの台所】 （一覧のみ）
-2026-11-29T10:30:00.000Z sent 【めんどくさがり一人暮らしの台所】 （一覧のみ）
-2026-11-27T10:30:00.000Z sent 【めんどくさがり一人暮らしの台所】 （一覧のみ）
-2026-11-26T10:30:00.000Z sent 【めんどくさがり一人暮らしの台所】 （一覧のみ）
-2026-11-25T10:30:00.000Z sent 【めんどくさがり一人暮らしの台所】 （一覧のみ）
-2026-11-24T10:30:00.000Z sent 【めんどくさがり一人暮らしの台所】 （一覧のみ）
-2026-11-24T10:30:00.000Z sent 【めんどくさがり一人暮らしの台所】 （一覧のみ）
-2026-11-23T10:30:00.000Z sent 【めんどくさがり一人暮らしの台所】 （一覧のみ）
-2026-11-22T10:30:00.000Z sent 【めんどくさがり一人暮らしの台所】 （一覧のみ）
-2026-11-21T10:30:00.000Z sent 【めんどくさがり一人暮らしの台所】 （一覧のみ）
-2026-11-20T10:30:00.000Z sent 【めんどくさがり一人暮らしの台所】 （一覧のみ）
-2026-11-19T10:30:00.000Z sent 【めんどくさがり一人暮らしの台所】 （一覧のみ）
-2026-11-18T10:30:00.000Z sent 【めんどくさがり一人暮らしの台所】 （一覧のみ）
-2026-11-17T10:30:00.000Z sent カビが出た時、捨てる？削る？🧀 （一覧のみ）
-2026-11-16T10:30:00.000Z sent 冷凍・解凍、意外と知られていない事実❄️ （一覧のみ）
+TikTokの投稿 72件中、通知の枠 15件
+2026-11-28T10:30:00.000Z sent 【めんどくさがり一人暮らしの台所】 削除NG {"data": {"deletePost": {"__typename": "VoidMutationError", "message": "Account is not allowed to perform this action on post"}}}
+2026-11-29T10:30:00.000Z sent 【めんどくさがり一人暮らしの台所】 削除NG {"data": {"deletePost": {"__typename": "VoidMutationError", "message": "Account is not allowed to perform this action on post"}}}
+2026-11-27T10:30:00.000Z sent 【めんどくさがり一人暮らしの台所】 削除NG {"data": {"deletePost": {"__typename": "VoidMutationError", "message": "Account is not allowed to perform this action on post"}}}
+2026-11-26T10:30:00.000Z sent 【めんどくさがり一人暮らしの台所】 削除NG {"data": {"deletePost": {"__typename": "VoidMutationError", "message": "Account is not allowed to perform this action on post"}}}
+2026-11-25T10:30:00.000Z sent 【めんどくさがり一人暮らしの台所】 削除NG {"data": {"deletePost": {"__typename": "VoidMutationError", "message": "Account is not allowed to perform this action on post"}}}
+2026-11-24T10:30:00.000Z sent 【めんどくさがり一人暮らしの台所】 削除NG {"data": {"deletePost": {"__typename": "VoidMutationError", "message": "Account is not allowed to perform this action on post"}}}
+2026-11-24T10:30:00.000Z sent 【めんどくさがり一人暮らしの台所】 削除NG {"data": {"deletePost": {"__typename": "VoidMutationError", "message": "Account is not allowed to perform this action on post"}}}
+2026-11-23T10:30:00.000Z sent 【めんどくさがり一人暮らしの台所】 削除NG {"data": {"deletePost": {"__typename": "VoidMutationError", "message": "Account is not allowed to perform this action on post"}}}
+2026-11-22T10:30:00.000Z sent 【めんどくさがり一人暮らしの台所】 削除NG {"data": {"deletePost": {"__typename": "VoidMutationError", "message": "Account is not allowed to perform this action on post"}}}
+2026-11-21T10:30:00.000Z sent 【めんどくさがり一人暮らしの台所】 削除NG {"data": {"deletePost": {"__typename": "VoidMutationError", "message": "Account is not allowed to perform this action on post"}}}
+2026-11-20T10:30:00.000Z sent 【めんどくさがり一人暮らしの台所】 削除NG {"data": {"deletePost": {"__typename": "VoidMutationError", "message": "Account is not allowed to perform this action on post"}}}
+2026-11-19T10:30:00.000Z sent 【めんどくさがり一人暮らしの台所】 削除NG {"data": {"deletePost": {"__typename": "VoidMutationError", "message": "Account is not allowed to perform this action on post"}}}
+2026-11-18T10:30:00.000Z sent 【めんどくさがり一人暮らしの台所】 削除NG {"data": {"deletePost": {"__typename": "VoidMutationError", "message": "Account is not allowed to perform this action on post"}}}
+2026-11-17T10:30:00.000Z sent カビが出た時、捨てる？削る？🧀 削除NG {"data": {"deletePost": {"__typename": "VoidMutationError", "message": "Account is not allowed to perform this action on post"}}}
+2026-11-16T10:30:00.000Z sent 冷凍・解凍、意外と知られていない事実❄️ 削除NG {"data": {"deletePost": {"__typename": "VoidMutationError", "message": "Account is not allowed to perform this action on post"}}}
