@@ -1,0 +1,20 @@
+  search 'rubber gloves': 6 usable
+[0] OK rubber gloves -> File:III MIG - CID Investigates Notional UUV During Kaiju Rain (8981177).jpg (Public domain)
+  search 'rubber gloves': 6 usable
+[1] OK rubber gloves -> File:Defense.gov News Photo 050412-N-1485H-006.jpg (Public domain)
+  search 'washing up bowl': 0 usable
+  search 'dish tub': 2 usable
+[2] OK dish tub -> File:Isaac Robert Cruikshank - Being well lather^d from a dish or tub -Hodge new began with grinning pain to grub Sirrah^ I tell - B1981.19.42 - Yale Center for British Art.jpg (CC0)
+  search 'dish brush': 4 usable
+[3] OK dish brush -> File:Flia̠.jpg (CC0)
+  search 'dish washing': 3 usable
+[4] OK dish washing -> File:Our Father's House Soup Kitchen dishwashing-vertical.jpg (Public domain)
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.15, 1.92, 1.92, 1.92, 2.12] total: 10.03
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.34, 2.44, 2.61, 2.41, 3.9] total: 13.7
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.15, 1.92, 1.92, 1.92, 2.12] total: 10.03
