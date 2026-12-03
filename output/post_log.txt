@@ -1,1 +1,2 @@
-
+030 tiktok url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@35f76af1e8aedb1e171f7c8bcf607fce76dcc32b/output/030.mp4
+030 tiktok 2026-12-07T19:30:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b11dab90e10dc793bae0f2f", "dueAt": "2026-12-07T10:30:00.000Z"}}}}
