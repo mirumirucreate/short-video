@@ -1,7 +1,7 @@
 # 投稿の数字（自動更新）
 
 比較用（ジャンル変更前の過去投稿 39本の平均）: 再生 429.2、平均視聴秒数 11.2
-新ジャンル TikTok 28本の平均: 再生 120.9、平均視聴秒数 3.2
+新ジャンル TikTok 29本の平均: 再生 116.7、平均視聴秒数 3.2
 新ジャンル YouTube 31本の平均: 再生 546.1（YouTubeは視聴秒数がBufferに来ない）
 
 | 動画 | 媒体 | 投稿日時 | 数字 |
@@ -65,12 +65,13 @@
 | 044 みかんの保存 箱のまま重ねるのはNG 農水省の3つ | tiktok | 2026-12-02T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 9、Shares: 0、Reach: 0、Watch Time (min): 2.25、Avg. Watch Time (sec): 4.51 |
 | 034 一人鍋 カセットこんろ やりがちNG3つ | youtube | 2026-12-03T03:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 498 |
 | 019 冷蔵庫 詰めすぎNG 厚労省のめやす3つ | tiktok | 2026-12-03T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 0、Shares: 0、Reach: 0、Watch Time (min): 0、Avg. Watch Time (sec): 0 |
+| 046 大根の保存 葉つきのままはNG 3つのコツ | tiktok | 2026-12-03T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 0、Shares: 0、Reach: 0、Watch Time (min): 0、Avg. Watch Time (sec): 0 |
 
 ## 冒頭の型ごとの平均（TikTok）
 
 | 型 | 本数 | 平均再生 | 平均視聴秒数 |
 |---|---|---|---|
-| loss | 6 | 123.0 | 3.7 |
+| loss | 7 | 105.4 | 3.7 |
 | question | 3 | 120.0 | 1.8 |
 | regret | 4 | 132.0 | 3.7 |
 | result | 8 | 114.6 | 2.4 |
