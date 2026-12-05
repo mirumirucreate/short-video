@@ -1,9 +1,2 @@
-warmup 035: HTTP Error 403: Forbidden
-035 tiktok url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@5c0021e80f4bb19c24aab01d356a0b2e0f3df0d0/output/035.mp4
-035 tiktok 2026-12-08T19:30:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b129ab0a70c372f940cecb3", "dueAt": "2026-12-08T10:30:00.000Z"}}}}
-043 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@c8893b79b31f71275af2ff6173879738256f153a/output/043_yt.mp4
-043 youtube 2026-12-09T11:45:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b129ab26e4a4454e3b00ff1", "dueAt": "2026-12-09T02:45:00.000Z"}}}}
-warmup 045: HTTP Error 403: Forbidden
-warmup 045: HTTP Error 403: Forbidden
-045 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@a5131dd5db7d91a590a248dc070065092bb95602/output/045_yt.mp4
-045 youtube 2026-12-09T19:30:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b129af46e4a4454e3b038de", "dueAt": "2026-12-09T10:30:00.000Z"}}}}
+037 tiktok url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@2294bf3c3e5e534317cb83c0218f963272b527fa/output/037.mp4
+037 tiktok 2026-12-09T07:45:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b137ebda9e9f3efc0f737ad", "dueAt": "2026-12-08T22:45:00.000Z"}}}}
