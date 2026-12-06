@@ -1,3 +1,4 @@
-2026-12-06 03:57 UTC (auto)
-013 投稿OK at://did:plc:f7p3cd3fyuldevbytyks6frz/app.bsky.feed.post/3n3xwhqhwa42b
-013 3行まとめOK
+2026-12-06 13:25 UTC (auto)
+023 投稿OK at://did:plc:f7p3cd3fyuldevbytyks6frz/app.bsky.feed.post/3n3yw773nru2l
+023 3行まとめOK
+週のまとめOK at://did:plc:f7p3cd3fyuldevbytyks6frz/app.bsky.feed.post/3n3yw7al3n723
