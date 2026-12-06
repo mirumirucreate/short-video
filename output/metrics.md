@@ -1,8 +1,8 @@
 # 投稿の数字（自動更新）
 
-比較用（ジャンル変更前の過去投稿 39本の平均）: 再生 429.3、平均視聴秒数 11.2
-新ジャンル TikTok 31本の平均: 再生 117.0、平均視聴秒数 3.1
-新ジャンル YouTube 33本の平均: 再生 524.7（YouTubeは視聴秒数がBufferに来ない）
+比較用（ジャンル変更前の過去投稿 39本の平均）: 再生 429.5、平均視聴秒数 11.2
+新ジャンル TikTok 33本の平均: 再生 115.1、平均視聴秒数 3.0
+新ジャンル YouTube 35本の平均: 再生 550.4（YouTubeは視聴秒数がBufferに来ない）
 
 | 動画 | 媒体 | 投稿日時 | 数字 |
 |---|---|---|---|
@@ -21,62 +21,66 @@
 | 016 海外では常識 残りものの2時間ルール | youtube | 2026-11-16T02:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 244 |
 | 016 海外では常識 残りものの2時間ルール | tiktok | 2026-11-16T02:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 163、Shares: 0、Reach: 163、Watch Time (min): 10.63、Avg. Watch Time (sec): 2.74 |
 | 017 冷凍と解凍 意外と知らない3つの事実 | youtube | 2026-11-16T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 465 |
-| 011 一人鍋 準備が5分で終わる3つ | youtube | 2026-11-17T02:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.16、Video Views: 627 |
+| 011 一人鍋 準備が5分で終わる3つ | youtube | 2026-11-17T02:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.16、Video Views: 628 |
 | 011 一人鍋 準備が5分で終わる3つ | tiktok | 2026-11-17T02:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.77、Video Views: 130、Shares: 0、Reach: 130、Watch Time (min): 6.72、Avg. Watch Time (sec): 2.14 |
 | 018 カビが出たら 捨てる？削る？ | youtube | 2026-11-17T10:30:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.14、Video Views: 726 |
 | 013 一人暮らし 買って後悔したキッチン道具3つ | youtube | 2026-11-18T02:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 608 |
 | 013 一人暮らし 買って後悔したキッチン道具3つ | tiktok | 2026-11-18T02:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 1.05、Video Views: 95、Shares: 0、Reach: 94、Watch Time (min): 5.9、Avg. Watch Time (sec): 2.12 |
-| 023 洗い物めんどくさい私が やめたこと3つ | youtube | 2026-11-18T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 344 |
+| 023 洗い物めんどくさい私が やめたこと3つ | youtube | 2026-11-18T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 345 |
 | 008 朝ごはんが5分で終わる3つの道具 | tiktok | 2026-11-19T02:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 110、Shares: 0、Reach: 110、Watch Time (min): 5.88、Avg. Watch Time (sec): 1.69 |
 | 008 朝ごはんが5分で終わる3つの道具 | youtube | 2026-11-19T03:12:45.055Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 308 |
 | 019 冷蔵庫 詰めすぎNG 厚労省のめやす3つ | youtube | 2026-11-19T11:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 244 |
 | 024 洗い物がラクになる 洗い方のコツ3つ | tiktok | 2026-11-20T02:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 143、Shares: 0、Reach: 143、Watch Time (min): 7.17、Avg. Watch Time (sec): 1.53 |
 | 024 洗い物がラクになる 洗い方のコツ3つ | youtube | 2026-11-20T03:45:00.000Z | Reactions: 4、Comments: 0、Eng. Rate: 0.43、Video Views: 927 |
-| 012 お弁当 冬でも温かく食べる3つ | youtube | 2026-11-21T02:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 672 |
-| 020 卵の賞味期限 意外と知らない3つのこと | tiktok | 2026-11-21T02:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 154、Shares: 0、Reach: 153、Watch Time (min): 16.98、Avg. Watch Time (sec): 3.07 |
+| 012 お弁当 冬でも温かく食べる3つ | youtube | 2026-11-21T02:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 680 |
+| 020 卵の賞味期限 意外と知らない3つのこと | tiktok | 2026-11-21T02:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 155、Shares: 0、Reach: 153、Watch Time (min): 16.98、Avg. Watch Time (sec): 3.07 |
 | 020 卵の賞味期限 意外と知らない3つのこと | youtube | 2026-11-21T10:30:00.000Z | Reactions: 2、Comments: 0、Eng. Rate: 0.22、Video Views: 897 |
 | 009 洗い物を減らす食器の選び方 | tiktok | 2026-11-22T02:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 185、Shares: 0、Reach: 184、Watch Time (min): 14.18、Avg. Watch Time (sec): 2.8 |
 | 025 洗い物ゼロの日の作り方 | youtube | 2026-11-22T03:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 605 |
 | 009 洗い物を減らす食器の選び方 | youtube | 2026-11-22T11:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 554 |
 | 010 キッチン掃除がラクになる3つ | tiktok | 2026-11-23T02:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.63、Video Views: 159、Shares: 0、Reach: 159、Watch Time (min): 11.67、Avg. Watch Time (sec): 2.18 |
 | 022 まな板とスポンジ 洗うだけはもったいない3つ | youtube | 2026-11-23T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 507 |
-| 026 カレー・鍋の残り 翌日まで置く前の3つ | tiktok | 2026-11-23T22:45:00.000Z | Reactions: 2、Comments: 0、Eng. Rate: 1.23、Video Views: 163、Shares: 0、Reach: 161、Watch Time (min): 13.98、Avg. Watch Time (sec): 2.61 |
+| 026 カレー・鍋の残り 翌日まで置く前の3つ | tiktok | 2026-11-23T22:45:00.000Z | Reactions: 2、Comments: 0、Eng. Rate: 1.23、Video Views: 163、Shares: 0、Reach: 162、Watch Time (min): 14、Avg. Watch Time (sec): 2.6 |
 | 010 キッチン掃除がラクになる3つ | youtube | 2026-11-24T02:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.16、Video Views: 614 |
 | 021 冷蔵庫 中が見やすくなる3つの道具 | youtube | 2026-11-24T11:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 448 |
 | 028 海外では常識 冷蔵庫に入れる時のルール3つ | tiktok | 2026-11-24T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 155、Shares: 0、Reach: 155、Watch Time (min): 12.47、Avg. Watch Time (sec): 2.14 |
-| 026 カレー・鍋の残り 翌日まで置く前の3つ | youtube | 2026-11-25T03:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 689 |
+| 026 カレー・鍋の残り 翌日まで置く前の3つ | youtube | 2026-11-25T03:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 690 |
 | 031 一人暮らし シンク下が片付く3つ | tiktok | 2026-11-25T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 118、Shares: 0、Reach: 118、Watch Time (min): 6.02、Avg. Watch Time (sec): 1.71 |
 | 028 海外では常識 冷蔵庫に入れる時のルール3つ | youtube | 2026-11-26T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 386 |
-| 032 年末のまとめ買い 冷凍庫は冷蔵庫と逆のルール | tiktok | 2026-11-26T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 80、Shares: 0、Reach: 80、Watch Time (min): 8.35、Avg. Watch Time (sec): 2.97 |
+| 032 年末のまとめ買い 冷凍庫は冷蔵庫と逆のルール | tiktok | 2026-11-26T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 80、Shares: 0、Reach: 80、Watch Time (min): 3.82、Avg. Watch Time (sec): 1.35 |
 | 029 炊いたご飯とりんご やりがちな保存NG3つ | youtube | 2026-11-27T03:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 301 |
-| 034 一人鍋 カセットこんろ やりがちNG3つ | tiktok | 2026-11-27T22:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.47、Video Views: 212、Shares: 0、Reach: 212、Watch Time (min): 32.82、Avg. Watch Time (sec): 4.51 |
-| 031 一人暮らし シンク下が片付く3つ | youtube | 2026-11-28T10:30:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.15、Video Views: 676 |
+| 034 一人鍋 カセットこんろ やりがちNG3つ | tiktok | 2026-11-27T22:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.47、Video Views: 215、Shares: 0、Reach: 212、Watch Time (min): 15.9、Avg. Watch Time (sec): 2.13 |
+| 031 一人暮らし シンク下が片付く3つ | youtube | 2026-11-28T10:30:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.15、Video Views: 678 |
 | 036 洗い物 油汚れ 流す前の3つ | tiktok | 2026-11-28T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 169、Shares: 0、Reach: 169、Watch Time (min): 14.5、Avg. Watch Time (sec): 3.39 |
-| 030 レンジ温め 海外では常識の3つのコツ | youtube | 2026-11-29T02:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.2、Video Views: 495 |
+| 030 レンジ温め 海外では常識の3つのコツ | youtube | 2026-11-29T02:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.2、Video Views: 498 |
 | 038 じゃがいも 冷蔵庫に入れない 農水省の保存3つ | tiktok | 2026-11-29T22:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.96、Video Views: 104、Shares: 0、Reach: 104、Watch Time (min): 24.67、Avg. Watch Time (sec): 7.4 |
 | 017 冷凍と解凍 意外と知らない3つの事実 | tiktok | 2026-11-30T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 95、Shares: 0、Reach: 95、Watch Time (min): 8.98、Avg. Watch Time (sec): 3.01 |
-| 040 キャベツ・白菜 長持ちさせる 農水省の3つ | tiktok | 2026-11-30T22:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.94、Video Views: 106、Shares: 0、Reach: 102、Watch Time (min): 13.02、Avg. Watch Time (sec): 4.23 |
+| 040 キャベツ・白菜 長持ちさせる 農水省の3つ | tiktok | 2026-11-30T22:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.93、Video Views: 107、Shares: 0、Reach: 105、Watch Time (min): 13.07、Avg. Watch Time (sec): 4.22 |
 | 018 カビが出たら 捨てる？削る？ | tiktok | 2026-12-01T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 172、Shares: 0、Reach: 172、Watch Time (min): 26.65、Avg. Watch Time (sec): 5.75 |
-| 027 一人暮らし 冬の節約 お湯をムダにしない3つ | youtube | 2026-12-01T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 202 |
-| 042 鶏肉 洗うのはNG 農水省がすすめる下ごしらえ3つ | tiktok | 2026-12-01T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 116、Shares: 0、Reach: 92、Watch Time (min): 13.5、Avg. Watch Time (sec): 3.93 |
-| 032 年末のまとめ買い 冷凍庫は冷蔵庫と逆のルール | youtube | 2026-12-02T02:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.08、Video Views: 1222 |
-| 023 洗い物めんどくさい私が やめたこと3つ | tiktok | 2026-12-02T10:30:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 1.61、Video Views: 62、Shares: 0、Reach: 51、Watch Time (min): 7.18、Avg. Watch Time (sec): 4.59 |
-| 033 残りものの温め直し 英国では常識の3つ | youtube | 2026-12-02T11:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 244 |
-| 044 みかんの保存 箱のまま重ねるのはNG 農水省の3つ | tiktok | 2026-12-02T22:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 1.41、Video Views: 71、Shares: 0、Reach: 1、Watch Time (min): 16.15、Avg. Watch Time (sec): 4.95 |
+| 027 一人暮らし 冬の節約 お湯をムダにしない3つ | youtube | 2026-12-01T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 203 |
+| 042 鶏肉 洗うのはNG 農水省がすすめる下ごしらえ3つ | tiktok | 2026-12-01T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 116、Shares: 0、Reach: 116、Watch Time (min): 13.5、Avg. Watch Time (sec): 3.93 |
+| 032 年末のまとめ買い 冷凍庫は冷蔵庫と逆のルール | youtube | 2026-12-02T02:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.08、Video Views: 1218 |
+| 023 洗い物めんどくさい私が やめたこと3つ | tiktok | 2026-12-02T10:30:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 1.56、Video Views: 64、Shares: 0、Reach: 62、Watch Time (min): 7.2、Avg. Watch Time (sec): 4.51 |
+| 033 残りものの温め直し 英国では常識の3つ | youtube | 2026-12-02T11:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 246 |
+| 044 みかんの保存 箱のまま重ねるのはNG 農水省の3つ | tiktok | 2026-12-02T22:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 1.37、Video Views: 73、Shares: 0、Reach: 55、Watch Time (min): 16.28、Avg. Watch Time (sec): 4.91 |
 | 034 一人鍋 カセットこんろ やりがちNG3つ | youtube | 2026-12-03T03:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 605 |
-| 019 冷蔵庫 詰めすぎNG 厚労省のめやす3つ | tiktok | 2026-12-03T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 35、Shares: 0、Reach: 0、Watch Time (min): 3.52、Avg. Watch Time (sec): 2.83 |
-| 046 大根の保存 葉つきのままはNG 3つのコツ | tiktok | 2026-12-03T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 57、Shares: 0、Reach: 0、Watch Time (min): 18.9、Avg. Watch Time (sec): 6.6 |
-| 035 フライパン 傷つけにくい道具3つ | youtube | 2026-12-04T02:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 40 |
-| 012 お弁当 冬でも温かく食べる3つ | tiktok | 2026-12-04T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 48、Shares: 0、Reach: 0、Watch Time (min): 4.53、Avg. Watch Time (sec): 2.99 |
-| 037 年末の大掃除 まぜるな危険 意外な3つ | youtube | 2026-12-04T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 0 |
-| 025 洗い物ゼロの日の作り方 | tiktok | 2026-12-04T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 1、Shares: 0、Reach: 0、Watch Time (min): 0.07、Avg. Watch Time (sec): 1.62 |
+| 019 冷蔵庫 詰めすぎNG 厚労省のめやす3つ | tiktok | 2026-12-03T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 35、Shares: 0、Reach: 10、Watch Time (min): 3.52、Avg. Watch Time (sec): 2.83 |
+| 046 大根の保存 葉つきのままはNG 3つのコツ | tiktok | 2026-12-03T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 117、Shares: 0、Reach: 9、Watch Time (min): 34.77、Avg. Watch Time (sec): 6.32 |
+| 035 フライパン 傷つけにくい道具3つ | youtube | 2026-12-04T02:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 39 |
+| 012 お弁当 冬でも温かく食べる3つ | tiktok | 2026-12-04T10:30:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.96、Video Views: 104、Shares: 0、Reach: 0、Watch Time (min): 9.85、Avg. Watch Time (sec): 3.06 |
+| 037 年末の大掃除 まぜるな危険 意外な3つ | youtube | 2026-12-04T10:30:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.1、Video Views: 1026 |
+| 025 洗い物ゼロの日の作り方 | tiktok | 2026-12-04T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 26、Shares: 0、Reach: 0、Watch Time (min): 2.45、Avg. Watch Time (sec): 2.84 |
+| 038 じゃがいも 冷蔵庫に入れない 農水省の保存3つ | youtube | 2026-12-05T03:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.11、Video Views: 899 |
+| 022 まな板とスポンジ 洗うだけはもったいない3つ | tiktok | 2026-12-05T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 23、Shares: 0、Reach: 0、Watch Time (min): 3.2、Avg. Watch Time (sec): 4.37 |
+| 039 ワンルーム キッチンの匂い 減らす3つの道具 | youtube | 2026-12-05T11:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 8 |
+| 021 冷蔵庫 中が見やすくなる3つの道具 | tiktok | 2026-12-05T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 0、Shares: 0、Reach: 0、Watch Time (min): 0、Avg. Watch Time (sec): 0 |
 
 ## 冒頭の型ごとの平均（TikTok）
 
 | 型 | 本数 | 平均再生 | 平均視聴秒数 |
 |---|---|---|---|
-| loss | 8 | 115.8 | 3.9 |
+| loss | 9 | 118.6 | 3.9 |
 | question | 3 | 120.0 | 1.8 |
-| regret | 4 | 134.5 | 3.7 |
-| result | 9 | 106.6 | 2.4 |
-| surprise | 7 | 120.4 | 3.4 |
+| regret | 4 | 135.8 | 3.0 |
+| result | 10 | 98.5 | 2.5 |
+| surprise | 7 | 120.6 | 3.2 |
