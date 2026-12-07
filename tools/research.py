@@ -106,7 +106,7 @@ def main():
         except Exception as e:
             DEBUG.setdefault("errors", []).append(f"YouTube {kw}: {e}")
     since = (dt.date.today() - dt.timedelta(days=45)).isoformat()
-    fresh = [r for r in rows if not r["date"] or r["date"] >= since]
+    fresh = [r for r in rows if r["title"] and r["views"] > 0 and (not r["date"] or r["date"] >= since)]
     seen, uniq = set(), []
     for r in sorted(fresh, key=lambda r: r["views"], reverse=True):
         if r["url"] in seen:
