@@ -786,6 +786,31 @@
    "ok": true,
    "publish": true,
    "post_id": "6b14cbaa6f7991d6c5066175"
+  },
+  {
+   "id": "043",
+   "service": "tiktok",
+   "dueAt": "2026-12-10T19:30:00+09:00",
+   "ok": true,
+   "publish": true,
+   "post_id": "6b15f85c16d4a81b5a01dd49"
+  },
+  {
+   "id": "045",
+   "service": "tiktok",
+   "dueAt": "2026-12-11T07:45:00+09:00",
+   "ok": true,
+   "publish": true,
+   "post_id": "6b15f861e154bdb5d4333536"
+  },
+  {
+   "id": "047",
+   "service": "youtube",
+   "dueAt": "2026-12-07T09:05:45.771696+09:00",
+   "ok": true,
+   "publish": true,
+   "post_id": null,
+   "note": "already in buffer"
   }
  ]
 }
