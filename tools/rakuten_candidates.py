@@ -14,7 +14,7 @@ CFG = json.loads(Path("config.json").read_text(encoding="utf-8"))
 APP = os.environ.get("RAKUTEN_APP_ID", "")
 KEY = os.environ.get("RAKUTEN_ACCESS_KEY", "")
 AFF = os.environ.get("RAKUTEN_AFFILIATE_ID", "")
-REFERER = CFG.get("rakuten", {}).get("referer", "https://github.com/myunsd0417-creator/short-video")
+REFERER = CFG.get("rakuten", {}).get("referer", "https://github.com/mirumirucreate/short-video")
 ENDPOINT = "https://openapi.rakuten.co.jp/ichibams/api/IchibaItem/Search/20220601"
 OUT = Path("output/rakuten")
 

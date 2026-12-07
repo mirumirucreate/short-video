@@ -10,7 +10,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-UA = "short-video-bot/1.0 (https://github.com/myunsd0417-creator/short-video)"
+UA = "short-video-bot/1.0 (https://github.com/mirumirucreate/short-video)"
 API = "https://commons.wikimedia.org/w/api.php"
 BAD_WORDS = ("logo", "icon", "drawing", "diagram", "map", "clipart", "illustration", "svg", "patent",
              "advertisement", "advert", "poster", "page", "book", "scan", "newspaper", "magazine", "text", "sign",
