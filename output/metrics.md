@@ -2,7 +2,7 @@
 
 比較用（ジャンル変更前の過去投稿 39本の平均）: 再生 429.6、平均視聴秒数 11.2
 新ジャンル TikTok 35本の平均: 再生 112.7、平均視聴秒数 3.1
-新ジャンル YouTube 36本の平均: 再生 546.2（YouTubeは視聴秒数がBufferに来ない）
+新ジャンル YouTube 37本の平均: 再生 531.4（YouTubeは視聴秒数がBufferに来ない）
 
 | 動画 | 媒体 | 投稿日時 | 数字 |
 |---|---|---|---|
@@ -77,6 +77,7 @@
 | 027 一人暮らし 冬の節約 お湯をムダにしない3つ | tiktok | 2026-12-06T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 58、Shares: 0、Reach: 0、Watch Time (min): 14.52、Avg. Watch Time (sec): 6.46 |
 | 040 キャベツ・白菜 長持ちさせる 農水省の3つ | youtube | 2026-12-06T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 0 |
 | 029 炊いたご飯とりんご やりがちな保存NG3つ | tiktok | 2026-12-06T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 0、Shares: 0、Reach: 0、Watch Time (min): 0、Avg. Watch Time (sec): 0 |
+| 041 お米の保存 袋のままはNG 農水省のおすすめ | youtube | 2026-12-07T02:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 0 |
 
 ## 冒頭の型ごとの平均（TikTok）
 

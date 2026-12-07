@@ -1,5 +1,4 @@
-043 tiktok url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@c8893b79b31f71275af2ff6173879738256f153a/output/043.mp4
-043 tiktok 2026-12-10T19:30:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b15f85c16d4a81b5a01dd49", "dueAt": "2026-12-10T10:30:00.000Z"}}}}
-045 tiktok url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@a5131dd5db7d91a590a248dc070065092bb95602/output/045.mp4
-045 tiktok 2026-12-11T07:45:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b15f861e154bdb5d4333536", "dueAt": "2026-12-10T22:45:00.000Z"}}}}
-047 youtube はBufferに既にあるので追加しません
+048 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@6b4eadd763af51c1fba66219e2baee15503b81b7/output/048_yt.mp4
+048 youtube 2026-12-11T19:30:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b161f451a952c2c38420008", "dueAt": "2026-12-11T10:30:00.000Z"}}}}
+050 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@260863a3d17d53ac1e4af18edf0a43e6e302eac9/output/050_yt.mp4
+050 youtube 2026-12-12T11:45:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b161f48c54b0ff2c97942ce", "dueAt": "2026-12-12T02:45:00.000Z"}}}}
