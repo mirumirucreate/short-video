@@ -1,0 +1,19 @@
+  search 'carrots': 4 usable
+[0] OK carrots -> File:Carrots of many colors.jpg (Public domain)
+  search 'carrot': 6 usable
+[1] OK carrot -> File:Preparing and slicing carrots.jpg (CC0)
+  search 'carrots': 4 usable
+[2] OK carrots -> File:Anne of Green Gables - pg257a.jpg (Public domain)
+  search 'carrot': 6 usable
+[3] OK carrot -> File:Cracked carrot 2017 B.jpg (CC0)
+  search 'carrots': 4 usable
+[4] OK carrots -> File:Anne of Green Gables - 112a.jpg (Public domain)
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.13, 1.92, 2.27, 1.92, 1.85] total: 10.09
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.38, 3.38, 3.6, 2.49, 3.56] total: 15.41
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.13, 1.92, 2.27, 1.92, 1.85] total: 10.09
