@@ -1,0 +1,21 @@
+  search 'spinach': 1 usable
+[0] OK spinach -> File:Spinach mushroom omelet.jpg (CC0)
+  search 'spinach leaves': 18 usable
+[1] OK spinach leaves -> File:774Spinach leaves 10.jpg (CC0)
+  search 'spinach': 1 usable
+  search 'fresh spinach': 3 usable
+[2] OK fresh spinach -> File:Fresh Oshiwambo spinach.jpg (CC0)
+  search 'boiled spinach': 1 usable
+[3] OK boiled spinach -> File:MyPlate gov Cultural Food (20241025-USDA-FNS-UNK-0006).jpg (Public domain)
+  search 'spinach': 1 usable
+  search 'fresh spinach': 3 usable
+[4] OK fresh spinach -> File:Spinach Plant Nourishment Meal Fresh Healthy Bio.jpg (CC0)
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.33, 1.92, 1.92, 1.92, 1.94] total: 10.03
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.57, 2.9, 2.9, 4.05, 3.66] total: 16.08
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.33, 1.92, 1.92, 1.92, 1.94] total: 10.03
