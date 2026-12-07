@@ -1,0 +1,25 @@
+  search 'leek': 1 usable
+[0] OK leek -> File:Leek 4.JPG (Public domain)
+  search 'leeks': 1 usable
+  search 'leek': 1 usable
+  search 'green onion': 4 usable
+[1] OK green onion -> File:Green onions sold in supermarkets.jpg (CC0)
+  search 'leek': 1 usable
+  search 'leeks': 1 usable
+  search 'welsh onion': 3 usable
+[2] OK welsh onion -> File:Allium fistulosum Ypey26.jpg (Public domain)
+  search 'chopped green onions': 16 usable
+[3] OK chopped green onions -> File:Chopped Vegetables.jpg (CC0)
+  search 'leek': 1 usable
+  search 'leeks': 1 usable
+  search 'green onion': 4 usable
+[4] OK green onion -> File:Beijing scallions.jpg (CC0)
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.05, 1.92, 1.92, 1.92, 1.85] total: 9.66
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.27, 2.93, 3.12, 3.28, 3.58] total: 15.18
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.05, 1.92, 1.92, 1.92, 1.85] total: 9.66
