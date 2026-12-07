@@ -1,0 +1,19 @@
+  search 'kitchen scissors': 8 usable
+[0] OK kitchen scissors -> File:Scissors above.jpg (CC0)
+  search 'green onion': 4 usable
+[1] OK green onion -> File:Green onions sold in supermarkets.jpg (CC0)
+  search 'deep fried tofu': 3 usable
+[2] OK deep fried tofu -> File:Oil-soaked tofu (1).jpg (CC0)
+  search 'hot pot': 4 usable
+[3] OK hot pot -> File:Spicy Hot Pot.jpg (CC0)
+  search 'hot pot': 4 usable
+[4] OK hot pot -> File:Hot pot with meat.jpg (CC0)
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.9, 1.92, 1.92, 1.92, 1.98] total: 9.64
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.2, 2.77, 2.59, 2.99, 3.74] total: 14.29
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.9, 1.92, 1.92, 1.92, 1.98] total: 9.64

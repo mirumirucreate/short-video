@@ -1,0 +1,5 @@
+slide0: File:Scissors above.jpg / Knites / CC0 / https://commons.wikimedia.org/wiki/File:Scissors_above.jpg
+slide1: File:Green onions sold in supermarkets.jpg / Fumikas Sagisavas / CC0 / https://commons.wikimedia.org/wiki/File:Green_onions_sold_in_supermarkets.jpg
+slide2: File:Oil-soaked tofu (1).jpg / Fumikas Sagisavas / CC0 / https://commons.wikimedia.org/wiki/File:Oil-soaked_tofu_(1).jpg
+slide3: File:Spicy Hot Pot.jpg / ZHANGQI1066 / CC0 / https://commons.wikimedia.org/wiki/File:Spicy_Hot_Pot.jpg
+slide4: File:Hot pot with meat.jpg / Hrixson / CC0 / https://commons.wikimedia.org/wiki/File:Hot_pot_with_meat.jpg
