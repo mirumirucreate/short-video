@@ -1,0 +1,89 @@
+{
+  "id": "057",
+  "kind": "knowledge",
+  "hook_type": "loss",
+  "persona": true,
+  "topic": "にんじんの保存",
+  "title": "年末の買い出し にんじんは水気をふいて保存 3つのコツ",
+  "caption": "あなたはにんじん、袋のまましまってた？\n冬はにんじんを袋で買って、使いきれなかった私\n参考：松山市『食品ロス』を減らそう！食品保存のコツ\n保存して、あとで見返してね\n#一人暮らし #保存方法 #にんじん #冬 #知らないと損",
+  "sources": [
+    "松山市 食品保存のコツ（にんじん）：湿気に弱いので水気に注意。水気を拭いてラップで包み、ポリ袋に入れて冷蔵庫で保存すると1〜2週間は保存可能。高温と多湿を避ければ保存がきく。冷やすと甘みも増す https://www.city.matsuyama.ehime.jp/kurashi/gomi/kanren/kateisyokurosu.files/hozon.pdf"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "carrots",
+      "fallback": [
+        "carrot",
+        "fresh carrots"
+      ],
+      "big": [
+        "にんじんは",
+        "水気をふく"
+      ],
+      "mark": "水気",
+      "sub": "3つ目は冷やすと甘くなる",
+      "small": "冬はにんじんを袋で買う私",
+      "say": "にんじんは、水気をふくのが正解です"
+    },
+    {
+      "type": "item",
+      "query": "carrot",
+      "fallback": [
+        "carrots",
+        "fresh carrots"
+      ],
+      "big": [
+        "湿気に弱いので",
+        "水気をふく"
+      ],
+      "mark": "水気",
+      "sub": "袋の中の水滴にも注意",
+      "tag": "その1"
+    },
+    {
+      "type": "item",
+      "query": "carrots",
+      "fallback": [
+        "carrot",
+        "fresh carrots"
+      ],
+      "big": [
+        "ラップで包んで",
+        "冷蔵庫で1〜2週間"
+      ],
+      "mark": "1〜2週間",
+      "sub": "ポリ袋に入れて",
+      "tag": "その2"
+    },
+    {
+      "type": "item",
+      "query": "carrot",
+      "fallback": [
+        "carrots",
+        "sliced carrots"
+      ],
+      "big": [
+        "冷やすと",
+        "甘みが増す"
+      ],
+      "mark": "甘み",
+      "sub": "高温と多湿をさける",
+      "tag": "その3"
+    },
+    {
+      "type": "end",
+      "query": "carrots",
+      "fallback": [
+        "carrot",
+        "fresh carrots"
+      ],
+      "big": [
+        "にんじんは",
+        "ぬらさない"
+      ],
+      "mark": "ぬらさない",
+      "sub": "袋のままだった人はコメントで『1』"
+    }
+  ]
+}

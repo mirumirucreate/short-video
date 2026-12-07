@@ -1,0 +1,89 @@
+{
+  "id": "056",
+  "kind": "knowledge",
+  "hook_type": "loss",
+  "persona": true,
+  "topic": "ほうれん草の保存",
+  "title": "年末の買い出し ほうれん草は立てて保存 3つのコツ",
+  "caption": "あなたはほうれん草、袋のまま寝かせてた？\n冬はほうれん草を買って、葉をしおれさせてた私\n参考：松山市『食品ロス』を減らそう！食品保存のコツ\n保存して、あとで見返してね\n#一人暮らし #保存方法 #ほうれん草 #冬 #知らないと損",
+  "sources": [
+    "松山市 食品保存のコツ（ほうれんそう）：濡らした新聞紙などで包み、大きめのポリ袋に入れて、葉が重なり合わないように根を下にして立てて野菜室で保存すると比較的長持ち。冷凍は少し硬めに茹でて4〜5cmに切り、水気をしっかり取って小分けにラップで包む https://www.city.matsuyama.ehime.jp/kurashi/gomi/kanren/kateisyokurosu.files/hozon.pdf"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "spinach",
+      "fallback": [
+        "spinach leaves",
+        "fresh spinach"
+      ],
+      "big": [
+        "ほうれん草は",
+        "根を下に立てる"
+      ],
+      "mark": "立てる",
+      "sub": "3つ目はかためにゆでて冷凍",
+      "small": "冬はほうれん草を買う私",
+      "say": "ほうれん草は、根を下に立てるのが正解です"
+    },
+    {
+      "type": "item",
+      "query": "spinach leaves",
+      "fallback": [
+        "spinach",
+        "fresh spinach"
+      ],
+      "big": [
+        "ぬらした新聞紙で",
+        "包む"
+      ],
+      "mark": "新聞紙",
+      "sub": "大きめのポリ袋に入れる",
+      "tag": "その1"
+    },
+    {
+      "type": "item",
+      "query": "spinach",
+      "fallback": [
+        "fresh spinach",
+        "spinach bunch"
+      ],
+      "big": [
+        "根を下にして",
+        "野菜室に立てる"
+      ],
+      "mark": "立てる",
+      "sub": "葉が重ならないように",
+      "tag": "その2"
+    },
+    {
+      "type": "item",
+      "query": "boiled spinach",
+      "fallback": [
+        "cooked spinach",
+        "spinach"
+      ],
+      "big": [
+        "冷凍は",
+        "かためにゆでる"
+      ],
+      "mark": "かため",
+      "sub": "4〜5cmに切って水気をとる",
+      "tag": "その3"
+    },
+    {
+      "type": "end",
+      "query": "spinach",
+      "fallback": [
+        "fresh spinach",
+        "spinach leaves"
+      ],
+      "big": [
+        "ほうれん草は",
+        "寝かせない"
+      ],
+      "mark": "寝かせない",
+      "sub": "寝かせてた人はコメントで『1』"
+    }
+  ]
+}

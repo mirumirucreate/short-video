@@ -1,0 +1,87 @@
+{
+  "id": "055",
+  "kind": "product",
+  "hook_type": "result",
+  "persona": true,
+  "topic": "キッチンバサミ",
+  "title": "年末の一人鍋 キッチンバサミ1本で準備する3つ",
+  "caption": "あなたは鍋の準備、包丁派？ハサミ派？\n冬は一人鍋ばかりで、まな板を洗うのがいやだった私\n保存して、あとで見返してね\n#一人暮らし #一人鍋 #洗い物減らす #キッチン道具 #ズボラ",
+  "slides": [
+    {
+      "type": "hook",
+      "query": "kitchen scissors",
+      "fallback": [
+        "kitchen shears",
+        "scissors"
+      ],
+      "big": [
+        "鍋の準備は",
+        "ハサミ1本"
+      ],
+      "mark": "ハサミ",
+      "sub": "3つ目は鍋の上で切る",
+      "small": "冬は一人鍋ばかりの私",
+      "say": "鍋の準備は、ハサミ1本です"
+    },
+    {
+      "type": "item",
+      "query": "green onion",
+      "fallback": [
+        "leek",
+        "scallions"
+      ],
+      "big": [
+        "ねぎは",
+        "ハサミで小口切り"
+      ],
+      "mark": "ハサミ",
+      "sub": "まな板を出さなくていい",
+      "tag": "その1"
+    },
+    {
+      "type": "item",
+      "query": "deep fried tofu",
+      "fallback": [
+        "fried tofu",
+        "tofu"
+      ],
+      "big": [
+        "油揚げも",
+        "ハサミで切る"
+      ],
+      "mark": "油揚げ",
+      "sub": "すべらず切りやすい",
+      "tag": "その2"
+    },
+    {
+      "type": "item",
+      "query": "hot pot",
+      "fallback": [
+        "nabe",
+        "japanese hot pot"
+      ],
+      "big": [
+        "きのこは",
+        "鍋の上で切る"
+      ],
+      "mark": "鍋の上",
+      "sub": "そのまま落とせば洗い物なし",
+      "tag": "その3"
+    },
+    {
+      "type": "end",
+      "query": "hot pot",
+      "fallback": [
+        "nabe",
+        "japanese hot pot"
+      ],
+      "big": [
+        "まな板なしで",
+        "一人鍋"
+      ],
+      "mark": "まな板なし",
+      "sub": "ハサミ派の人はコメントで『1』",
+      "plain_bg": true
+    }
+  ]
+}

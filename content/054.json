@@ -1,0 +1,89 @@
+{
+  "id": "054",
+  "kind": "knowledge",
+  "hook_type": "loss",
+  "persona": true,
+  "topic": "長ねぎの保存",
+  "title": "年末の買い出し 長ねぎは立てて保存 3つのコツ",
+  "caption": "あなたは長ねぎ、寝かせてた？\n冬は長ねぎを1本買って、しなしなにしてた私\n参考：松山市『食品ロス』を減らそう！食品保存のコツ\n保存して、あとで見返してね\n#一人暮らし #保存方法 #長ねぎ #冬 #知らないと損",
+  "sources": [
+    "松山市 食品保存のコツ（ねぎ）：空気が入るように葉先を出して新聞紙に包み、冷暗所で立てて保存。洗ってあるものはポリ袋に。みじん切りや小口切りにして密閉容器に入れて冷凍保存も可能 https://www.city.matsuyama.ehime.jp/kurashi/gomi/kanren/kateisyokurosu.files/hozon.pdf"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "leek",
+      "fallback": [
+        "leeks",
+        "welsh onion"
+      ],
+      "big": [
+        "長ねぎは",
+        "立てて保存"
+      ],
+      "mark": "立てて",
+      "sub": "3つ目は小口切りで冷凍",
+      "small": "冬は長ねぎを買う私",
+      "say": "長ねぎは、立てて保存が正解です"
+    },
+    {
+      "type": "item",
+      "query": "leeks",
+      "fallback": [
+        "leek",
+        "green onion"
+      ],
+      "big": [
+        "葉先を出して",
+        "新聞紙で包む"
+      ],
+      "mark": "新聞紙",
+      "sub": "空気が入るように",
+      "tag": "その1"
+    },
+    {
+      "type": "item",
+      "query": "leek",
+      "fallback": [
+        "leeks",
+        "welsh onion"
+      ],
+      "big": [
+        "涼しくて暗い所に",
+        "立てて置く"
+      ],
+      "mark": "立てて",
+      "sub": "洗ってあるならポリ袋へ",
+      "tag": "その2"
+    },
+    {
+      "type": "item",
+      "query": "chopped green onions",
+      "fallback": [
+        "sliced scallions",
+        "green onion"
+      ],
+      "big": [
+        "小口切りで",
+        "冷凍もOK"
+      ],
+      "mark": "冷凍",
+      "sub": "密閉容器に入れて冷凍庫へ",
+      "tag": "その3"
+    },
+    {
+      "type": "end",
+      "query": "leek",
+      "fallback": [
+        "leeks",
+        "green onion"
+      ],
+      "big": [
+        "長ねぎは",
+        "寝かせない"
+      ],
+      "mark": "寝かせない",
+      "sub": "寝かせてた人はコメントで『1』"
+    }
+  ]
+}
