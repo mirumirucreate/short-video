@@ -13,7 +13,7 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-      - name: Collect trending similar shorts (Apify)
+      - name: Collect trending similar shorts (Apify)  # 週1回＋このファイル変更時
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
         run: python tools/research.py
