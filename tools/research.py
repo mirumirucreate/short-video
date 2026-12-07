@@ -1,5 +1,5 @@
 """同じジャンルで伸びているショート動画を、週1回Apifyで集める（台本づくりの参考。内容や言葉はそのまま使わない）。
-必要なGitHubシークレット: APIFY_TOKEN
+必要なGitHubシークレット: APIFY_TOKEN（2026-12-07 登録済み）
 出力: output/research.md（読みやすい一覧）, output/research.json（元データの要約）
 """
 import datetime as dt
