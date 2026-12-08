@@ -1,1 +1,7 @@
-
+047 tiktok はBufferに既にあるので追加しません
+049 tiktok url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@eec883a7354b892f4dfdaabf8450b0dad65c81b6/output/049.mp4
+049 tiktok 2026-12-11T19:30:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b17aed4ee2d0d48821f7aec", "dueAt": "2026-12-11T10:30:00.000Z"}}}}
+053 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@5d9ea705471571aed08901fec712a477d32b5420/output/053_yt.mp4
+053 youtube 2026-12-12T20:30:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b17aed7a28b87b0a4252491", "dueAt": "2026-12-12T11:30:00.000Z"}}}}
+051 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@fd839fcdbc66baf5a930b2f911ca9d23bd017b80/output/051_yt.mp4
+051 youtube 2026-12-13T12:45:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b17aed9ee2d0d48821f7d0c", "dueAt": "2026-12-13T03:45:00.000Z"}}}}
