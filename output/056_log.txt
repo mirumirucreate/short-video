@@ -12,10 +12,10 @@
 [4] OK fresh spinach -> File:Spinach Plant Nourishment Meal Fresh Healthy Bio.jpg (CC0)
 VOICEVOX: OK
 speaker: 8 ['春日部つむぎ（ノーマル）']
-durations: [2.33, 1.92, 1.92, 1.92, 1.94] total: 10.03
+durations: [2.13, 1.92, 1.92, 1.92, 1.94] total: 9.83
 VOICEVOX: OK
 speaker: 8 ['春日部つむぎ（ノーマル）']
-durations: [2.57, 2.9, 2.9, 4.05, 3.66] total: 16.08
+durations: [2.34, 2.9, 2.9, 4.05, 3.66] total: 15.85
 VOICEVOX: OK
 speaker: 8 ['春日部つむぎ（ノーマル）']
-durations: [2.33, 1.92, 1.92, 1.92, 1.94] total: 10.03
+durations: [2.13, 1.92, 1.92, 1.92, 1.94] total: 9.83
