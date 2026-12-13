@@ -1,0 +1,20 @@
+  search 'pumpkin seeds scooped': 0 usable
+  search 'cut pumpkin': 3 usable
+[0] OK cut pumpkin -> File:Traveler and Friends Halloween Pumpkin Stencils (SVS14436 - PumpkinTemplate BlackHole ScrapingDetails).jpg (Public domain)
+  search 'kabocha squash': 5 usable
+[1] OK kabocha squash -> File:Kabocha squash with plant growing in the background LCCN2009630027.jpg (Public domain)
+  search 'cut pumpkin': 3 usable
+[2] OK cut pumpkin -> File:Pumpkin in Japan, cut.jpg (CC0)
+  search 'cooked pumpkin': 2 usable
+[3] OK cooked pumpkin -> File:Pumpkin Curry Soup (20161021-AMS-LSC-9001).jpg (Public domain)
+  search 'kabocha squash': 5 usable
+[4] OK kabocha squash -> File:Red Kabocha Squash.jpg (CC0)
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.99, 1.92, 1.92, 1.92, 1.8] total: 9.55
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.2, 2.98, 3.83, 3.69, 3.54] total: 16.24
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.99, 1.92, 1.92, 1.92, 1.8] total: 9.55
