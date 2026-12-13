@@ -1,0 +1,19 @@
+  search 'grated daikon': 2 usable
+[0] OK grated daikon -> File:Shoyu-zuke of Allium victorialis on Daikon-oroshi 20200617 29706.jpg (Public domain)
+  search 'grater': 2 usable
+[1] OK grater -> File:PXL 20210509 140711670.jpg (CC0)
+  search 'daikon radish': 4 usable
+[2] OK daikon radish -> File:Daikon radish with plant growing in the background LCCN2009630031.jpg (Public domain)
+  search 'strainer': 6 usable
+[3] OK strainer -> File:Strainer MET DP110425.jpg (CC0)
+  search 'daikon radish': 4 usable
+[4] OK daikon radish -> File:No. 49 Higo daikon 肥後大根 (White Radishes from Higo) (BM 2008,3037.02141).jpg (Public domain)
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.27, 1.92, 1.92, 1.92, 2.21] total: 10.24
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.51, 2.76, 2.66, 3.12, 3.91] total: 14.96
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.27, 1.92, 1.92, 1.92, 2.21] total: 10.24
