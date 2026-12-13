@@ -1,0 +1,19 @@
+  search 'ginger root': 6 usable
+[0] OK ginger root -> File:Ginger Root (Zingiber officinale).jpg (CC0)
+  search 'ginger root': 6 usable
+[1] OK ginger root -> File:Zingiber officinale Blanco1.131-cropped.jpg (Public domain)
+  search 'sliced ginger': 13 usable
+[2] OK sliced ginger -> File:Pickled ginger slices.jpg (CC0)
+  search 'young ginger': 18 usable
+[3] OK young ginger -> File:Young ginger (20240608).jpg (CC0)
+  search 'ginger root': 6 usable
+[4] OK ginger root -> File:Zingiber officinale Blanco1.131.jpg (Public domain)
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.09, 1.92, 1.92, 1.92, 1.98] total: 9.83
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.34, 2.54, 2.85, 2.98, 3.69] total: 14.4
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.09, 1.92, 1.92, 1.92, 1.98] total: 9.83

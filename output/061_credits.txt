@@ -1,0 +1,5 @@
+slide0: File:Ginger Root (Zingiber officinale).jpg / Rubel Das / CC0 / https://commons.wikimedia.org/wiki/File:Ginger_Root_(Zingiber_officinale).jpg
+slide1: File:Zingiber officinale Blanco1.131-cropped.jpg / Francisco Manuel Blanco (O.S.A.) / Public domain / https://commons.wikimedia.org/wiki/File:Zingiber_officinale_Blanco1.131-cropped.jpg
+slide2: File:Pickled ginger slices.jpg / Fumikas Sagisavas / CC0 / https://commons.wikimedia.org/wiki/File:Pickled_ginger_slices.jpg
+slide3: File:Young ginger (20240608).jpg / Fumikas Sagisavas / CC0 / https://commons.wikimedia.org/wiki/File:Young_ginger_(20240608).jpg
+slide4: File:Zingiber officinale Blanco1.131.jpg / Francisco Manuel Blanco (O.S.A.) / Public domain / https://commons.wikimedia.org/wiki/File:Zingiber_officinale_Blanco1.131.jpg
