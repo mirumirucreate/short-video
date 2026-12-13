@@ -1,0 +1,90 @@
+{
+  "id": "058",
+  "kind": "product",
+  "hook_type": "loss",
+  "persona": true,
+  "topic": "大根おろし",
+  "title": "年末の一人鍋 大根おろしがラクになる3つの道具",
+  "caption": "あなたは大根おろし、まな板の上でおろしてた？\n冬は一人鍋で、大根おろしの後片付けがいやだった私\n保存して、あとで見返してね\n#一人暮らし #一人鍋 #大根おろし #キッチン道具 #洗い物減らす",
+  "slides": [
+    {
+      "type": "hook",
+      "query": "grated daikon",
+      "fallback": [
+        "daikon radish",
+        "grater"
+      ],
+      "big": [
+        "大根おろしは",
+        "受け皿つき"
+      ],
+      "mark": "受け皿",
+      "sub": "3つ目は水気を切る容器",
+      "small": "冬は一人鍋ばかりの私",
+      "say": "大根おろしは、受け皿つきが正解です",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "grater",
+      "fallback": [
+        "kitchen grater",
+        "box grater"
+      ],
+      "big": [
+        "受け皿つきの",
+        "おろし器"
+      ],
+      "mark": "受け皿",
+      "sub": "ボウルもまな板もいらない",
+      "tag": "その1",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "daikon radish",
+      "fallback": [
+        "daikon",
+        "white radish"
+      ],
+      "big": [
+        "すべりにくい",
+        "おろし器"
+      ],
+      "mark": "すべりにくい",
+      "sub": "力を入れても動かない",
+      "tag": "その2",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "strainer",
+      "fallback": [
+        "colander",
+        "sieve"
+      ],
+      "big": [
+        "ザルつきの",
+        "小さい容器"
+      ],
+      "mark": "ザル",
+      "sub": "水気を切ってそのまま食卓へ",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "daikon radish",
+      "fallback": [
+        "daikon"
+      ],
+      "big": [
+        "大根おろしは",
+        "受け皿つき"
+      ],
+      "mark": "受け皿",
+      "sub": "まな板でおろしてた人はコメントで『1』",
+      "plain_bg": true
+    }
+  ]
+}

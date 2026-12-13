@@ -1,0 +1,92 @@
+{
+  "id": "059",
+  "kind": "knowledge",
+  "hook_type": "loss",
+  "persona": true,
+  "topic": "かぼちゃの保存",
+  "title": "年末の買い出し かぼちゃの保存 ワタを取る3つのコツ",
+  "caption": "あなたはかぼちゃ、切ったらそのまま冷蔵庫に入れてた？\n冬至にかぼちゃを買って、使いきれなかった私\n参考：松山市『食品ロス』を減らそう！食品保存のコツ\n保存して、あとで見返してね\n#一人暮らし #保存方法 #かぼちゃ #冬至 #知らないと損",
+  "sources": [
+    "松山市 食品保存のコツ（かぼちゃ）：丸ごとであれば冷暗所で1〜2か月保存できる。カットしたものは種とワタを取り、ラップで包んで野菜室で4〜5日。冷凍は切り分けて加熱し、冷ましてから急速冷凍し密閉容器で1〜2か月 https://www.city.matsuyama.ehime.jp/kurashi/gomi/kanren/kateisyokurosu.files/hozon.pdf"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "pumpkin seeds scooped",
+      "fallback": [
+        "cut pumpkin",
+        "kabocha squash"
+      ],
+      "big": [
+        "かぼちゃは",
+        "ワタを取る"
+      ],
+      "mark": "ワタ",
+      "sub": "3つ目は加熱してから冷凍",
+      "small": "冬はかぼちゃを買う私",
+      "say": "かぼちゃは、ワタを取るのが正解です",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "kabocha squash",
+      "fallback": [
+        "pumpkin",
+        "winter squash"
+      ],
+      "big": [
+        "丸ごとは",
+        "冷暗所"
+      ],
+      "mark": "冷暗所",
+      "sub": "1〜2か月もつ",
+      "tag": "その1"
+    },
+    {
+      "type": "item",
+      "query": "cut pumpkin",
+      "fallback": [
+        "cut kabocha",
+        "pumpkin slice"
+      ],
+      "big": [
+        "切ったら",
+        "種とワタを取る"
+      ],
+      "mark": "種とワタ",
+      "sub": "ラップで包んで野菜室で4〜5日",
+      "tag": "その2",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "cooked pumpkin",
+      "fallback": [
+        "steamed pumpkin",
+        "pumpkin"
+      ],
+      "big": [
+        "冷凍は",
+        "加熱してから"
+      ],
+      "mark": "加熱",
+      "sub": "冷まして密閉容器で1〜2か月",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "kabocha squash",
+      "fallback": [
+        "pumpkin"
+      ],
+      "big": [
+        "かぼちゃは",
+        "ワタを取る"
+      ],
+      "mark": "ワタ",
+      "sub": "ワタごと入れてた人はコメントで『1』",
+      "plain_bg": true
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "061",
+  "kind": "knowledge",
+  "hook_type": "regret",
+  "persona": true,
+  "topic": "しょうがの保存",
+  "title": "年末の買い出し しょうがの保存 使いかけはふいて包む3つのコツ",
+  "caption": "あなたは使いかけのしょうが、そのまま冷蔵庫に入れてた？\nしょうがを毎回使いきれずにしなびさせてた私\n参考：松山市『食品ロス』を減らそう！食品保存のコツ\n保存して、あとで見返してね\n#一人暮らし #保存方法 #しょうが #冬 #知らないと損",
+  "sources": [
+    "松山市 食品保存のコツ（しょうが）：根しょうがは冷暗所で保存できる。使いかけや洗ったものは水気を拭いてラップで包み野菜室。新しょうが・葉しょうがはラップで包んで冷蔵庫に入れ数日で食べきるか酢漬けに https://www.city.matsuyama.ehime.jp/kurashi/gomi/kanren/kateisyokurosu.files/hozon.pdf"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "ginger root",
+      "fallback": [
+        "fresh ginger",
+        "ginger"
+      ],
+      "big": [
+        "しょうがは",
+        "ふいて包む"
+      ],
+      "mark": "ふいて",
+      "sub": "3つ目は新しょうがは数日で",
+      "small": "しょうがを使いきれなかった私",
+      "say": "しょうがは、ふいて包むのが正解です",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "ginger root",
+      "fallback": [
+        "fresh ginger",
+        "ginger"
+      ],
+      "big": [
+        "丸ごとは",
+        "冷暗所"
+      ],
+      "mark": "冷暗所",
+      "sub": "使う分だけ切って使う",
+      "tag": "その1"
+    },
+    {
+      "type": "item",
+      "query": "sliced ginger",
+      "fallback": [
+        "cut ginger",
+        "ginger"
+      ],
+      "big": [
+        "使いかけは",
+        "水気をふく"
+      ],
+      "mark": "水気",
+      "sub": "ラップで包んで野菜室",
+      "tag": "その2",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "young ginger",
+      "fallback": [
+        "pickled ginger",
+        "ginger shoots"
+      ],
+      "big": [
+        "新しょうがは",
+        "数日で使う"
+      ],
+      "mark": "数日",
+      "sub": "食べきれなければ酢漬けに",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "ginger root",
+      "fallback": [
+        "ginger"
+      ],
+      "big": [
+        "しょうがは",
+        "ふいて包む"
+      ],
+      "mark": "ふいて",
+      "sub": "そのまま入れてた人はコメントで『1』",
+      "plain_bg": true
+    }
+  ]
+}

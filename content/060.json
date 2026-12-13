@@ -1,0 +1,94 @@
+{
+  "id": "060",
+  "kind": "knowledge",
+  "hook_type": "loss",
+  "persona": true,
+  "topic": "ごぼうの保存",
+  "title": "年末の買い出し ごぼうの保存 泥は落とさない3つのコツ",
+  "caption": "あなたはごぼう、買ってすぐ洗ってた？\n冬はごぼうを買って、しなしなにしてた私\n参考：松山市『食品ロス』を減らそう！食品保存のコツ／目黒区 食材の保存方法\n保存して、あとで見返してね\n#一人暮らし #保存方法 #ごぼう #冬 #知らないと損",
+  "sources": [
+    "松山市 食品保存のコツ（ごぼう）：泥つきは乾燥を防ぐため新聞紙で包み、冷暗所に立てて保存。水洗いしたものはビニール袋に入れて野菜室。きんぴらなど調理済みは密閉袋で冷凍できる https://www.city.matsuyama.ehime.jp/kurashi/gomi/kanren/kateisyokurosu.files/hozon.pdf",
+    "目黒区 食材の保存方法：土が付いている野菜は基本的に洗わないで常温保存 https://www.city.meguro.tokyo.jp/recycle/kurashi/gomi/hozonhouhou.html"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "burdock root",
+      "fallback": [
+        "gobo",
+        "burdock"
+      ],
+      "big": [
+        "ごぼうは",
+        "洗わない"
+      ],
+      "mark": "洗わない",
+      "sub": "3つ目はきんぴらにして冷凍",
+      "small": "冬はごぼうを買う私",
+      "say": "ごぼうは、洗わないのが正解です",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "newspaper",
+      "fallback": [
+        "newspapers",
+        "folded newspaper"
+      ],
+      "big": [
+        "泥つきのまま",
+        "新聞紙で包む"
+      ],
+      "mark": "新聞紙",
+      "sub": "乾燥を防ぐ",
+      "tag": "その1",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "burdock root",
+      "fallback": [
+        "gobo",
+        "burdock"
+      ],
+      "big": [
+        "冷暗所に",
+        "立てる"
+      ],
+      "mark": "立てる",
+      "sub": "洗ったものは袋に入れて野菜室",
+      "tag": "その2",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "kinpira gobo",
+      "fallback": [
+        "kinpira",
+        "burdock dish"
+      ],
+      "big": [
+        "きんぴらにして",
+        "冷凍"
+      ],
+      "mark": "冷凍",
+      "sub": "密閉袋に入れる",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "burdock root",
+      "fallback": [
+        "gobo"
+      ],
+      "big": [
+        "ごぼうは",
+        "洗わない"
+      ],
+      "mark": "洗わない",
+      "sub": "すぐ洗ってた人はコメントで『1』",
+      "plain_bg": true
+    }
+  ]
+}
