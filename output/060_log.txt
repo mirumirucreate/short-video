@@ -1,0 +1,21 @@
+  search 'burdock root': 2 usable
+[0] OK burdock root -> File:Villtakjas 2008.jpg (Public domain)
+  search 'newspaper': 1 usable
+[1] OK newspaper -> File:Dewey Defeats Truman.jpg (Public domain)
+  search 'burdock root': 2 usable
+[2] OK burdock root -> File:Arctium flower 001.jpg (CC0)
+  search 'kinpira gobo': 0 usable
+  search 'kinpira': 3 usable
+[3] OK kinpira -> File:Nori bento of 7-Eleven in Japan.jpg (CC0)
+  search 'burdock root': 2 usable
+  search 'gobo': 2 usable
+[4] OK gobo -> File:Arctium lappa Mann.jpg (Public domain)
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.9, 1.92, 1.92, 1.92, 1.76] total: 9.42
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.2, 2.76, 2.98, 2.46, 3.42] total: 13.82
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.9, 1.92, 1.92, 1.92, 1.76] total: 9.42
