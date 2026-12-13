@@ -1,2 +1,4 @@
-2026-12-13 00:02 UTC (auto)
-動画の投稿なし（09:02、前回 2026-12-11 14:59:40.380208+00:00）
+2026-12-13 13:22 UTC (auto)
+020 投稿OK at://did:plc:f7p3cd3fyuldevbytyks6frz/app.bsky.feed.post/3n4kjcr7cgq2g
+020 3行まとめOK
+週のまとめOK at://did:plc:f7p3cd3fyuldevbytyks6frz/app.bsky.feed.post/3n4kjcsdmjw24
