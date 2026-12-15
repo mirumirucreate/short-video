@@ -1,8 +1,8 @@
 # 投稿の数字（自動更新）
 
-比較用（ジャンル変更前の過去投稿 39本の平均）: 再生 430.4、平均視聴秒数 11.2
-新ジャンル TikTok 49本の平均: 再生 118.6、平均視聴秒数 3.0
-新ジャンル YouTube 48本の平均: 再生 558.3（YouTubeは視聴秒数がBufferに来ない）
+比較用（ジャンル変更前の過去投稿 39本の平均）: 再生 430.5、平均視聴秒数 11.2
+新ジャンル TikTok 52本の平均: 再生 121.3、平均視聴秒数 3.2
+新ジャンル YouTube 50本の平均: 再生 558.8（YouTubeは視聴秒数がBufferに来ない）
 
 | 動画 | 媒体 | 投稿日時 | 数字 |
 |---|---|---|---|
@@ -26,20 +26,20 @@
 | 018 カビが出たら 捨てる？削る？ | youtube | 2026-11-17T10:30:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.14、Video Views: 726 |
 | 013 一人暮らし 買って後悔したキッチン道具3つ | youtube | 2026-11-18T02:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 609 |
 | 013 一人暮らし 買って後悔したキッチン道具3つ | tiktok | 2026-11-18T02:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 1.05、Video Views: 95、Shares: 0、Reach: 95、Watch Time (min): 5.92、Avg. Watch Time (sec): 2.11 |
-| 023 洗い物めんどくさい私が やめたこと3つ | youtube | 2026-11-18T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 347 |
+| 023 洗い物めんどくさい私が やめたこと3つ | youtube | 2026-11-18T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 349 |
 | 008 朝ごはんが5分で終わる3つの道具 | tiktok | 2026-11-19T02:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 110、Shares: 0、Reach: 110、Watch Time (min): 5.88、Avg. Watch Time (sec): 1.69 |
 | 008 朝ごはんが5分で終わる3つの道具 | youtube | 2026-11-19T03:12:45.055Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 309 |
 | 019 冷蔵庫 詰めすぎNG 厚労省のめやす3つ | youtube | 2026-11-19T11:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 244 |
 | 024 洗い物がラクになる 洗い方のコツ3つ | tiktok | 2026-11-20T02:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 143、Shares: 0、Reach: 143、Watch Time (min): 7.17、Avg. Watch Time (sec): 1.53 |
 | 024 洗い物がラクになる 洗い方のコツ3つ | youtube | 2026-11-20T03:45:00.000Z | Reactions: 4、Comments: 0、Eng. Rate: 0.43、Video Views: 933 |
-| 012 お弁当 冬でも温かく食べる3つ | youtube | 2026-11-21T02:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 697 |
-| 020 卵の賞味期限 意外と知らない3つのこと | tiktok | 2026-11-21T02:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 157、Shares: 0、Reach: 157、Watch Time (min): 17.07、Avg. Watch Time (sec): 3.05 |
+| 012 お弁当 冬でも温かく食べる3つ | youtube | 2026-11-21T02:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 699 |
+| 020 卵の賞味期限 意外と知らない3つのこと | tiktok | 2026-11-21T02:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 158、Shares: 0、Reach: 157、Watch Time (min): 17.07、Avg. Watch Time (sec): 3.05 |
 | 020 卵の賞味期限 意外と知らない3つのこと | youtube | 2026-11-21T10:30:00.000Z | Reactions: 2、Comments: 0、Eng. Rate: 0.22、Video Views: 898 |
 | 009 洗い物を減らす食器の選び方 | tiktok | 2026-11-22T02:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 185、Shares: 0、Reach: 185、Watch Time (min): 14.18、Avg. Watch Time (sec): 2.79 |
 | 025 洗い物ゼロの日の作り方 | youtube | 2026-11-22T03:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 605 |
 | 009 洗い物を減らす食器の選び方 | youtube | 2026-11-22T11:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 558 |
 | 010 キッチン掃除がラクになる3つ | tiktok | 2026-11-23T02:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.63、Video Views: 159、Shares: 0、Reach: 159、Watch Time (min): 11.67、Avg. Watch Time (sec): 2.18 |
-| 022 まな板とスポンジ 洗うだけはもったいない3つ | youtube | 2026-11-23T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 508 |
+| 022 まな板とスポンジ 洗うだけはもったいない3つ | youtube | 2026-11-23T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 509 |
 | 026 カレー・鍋の残り 翌日まで置く前の3つ | tiktok | 2026-11-23T22:45:00.000Z | Reactions: 2、Comments: 0、Eng. Rate: 1.22、Video Views: 164、Shares: 0、Reach: 164、Watch Time (min): 14.1、Avg. Watch Time (sec): 2.6 |
 | 010 キッチン掃除がラクになる3つ | youtube | 2026-11-24T02:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.16、Video Views: 614 |
 | 021 冷蔵庫 中が見やすくなる3つの道具 | youtube | 2026-11-24T11:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 448 |
@@ -49,67 +49,72 @@
 | 028 海外では常識 冷蔵庫に入れる時のルール3つ | youtube | 2026-11-26T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 387 |
 | 032 年末のまとめ買い 冷凍庫は冷蔵庫と逆のルール | tiktok | 2026-11-26T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 80、Shares: 0、Reach: 80、Watch Time (min): 3.82、Avg. Watch Time (sec): 1.35 |
 | 029 炊いたご飯とりんご やりがちな保存NG3つ | youtube | 2026-11-27T03:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 301 |
-| 034 一人鍋 カセットこんろ やりがちNG3つ | tiktok | 2026-11-27T22:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.46、Video Views: 218、Shares: 0、Reach: 218、Watch Time (min): 16.08、Avg. Watch Time (sec): 2.11 |
+| 034 一人鍋 カセットこんろ やりがちNG3つ | tiktok | 2026-11-27T22:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.46、Video Views: 219、Shares: 0、Reach: 218、Watch Time (min): 16.08、Avg. Watch Time (sec): 2.11 |
 | 031 一人暮らし シンク下が片付く3つ | youtube | 2026-11-28T10:30:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.15、Video Views: 678 |
 | 036 洗い物 油汚れ 流す前の3つ | tiktok | 2026-11-28T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 170、Shares: 0、Reach: 169、Watch Time (min): 9.65、Avg. Watch Time (sec): 1.85 |
 | 030 レンジ温め 海外では常識の3つのコツ | youtube | 2026-11-29T02:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.2、Video Views: 502 |
-| 038 じゃがいも 冷蔵庫に入れない 農水省の保存3つ | tiktok | 2026-11-29T22:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.94、Video Views: 106、Shares: 0、Reach: 106、Watch Time (min): 11.97、Avg. Watch Time (sec): 3.15 |
+| 038 じゃがいも 冷蔵庫に入れない 農水省の保存3つ | tiktok | 2026-11-29T22:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.93、Video Views: 107、Shares: 0、Reach: 106、Watch Time (min): 11.97、Avg. Watch Time (sec): 3.15 |
 | 017 冷凍と解凍 意外と知らない3つの事実 | tiktok | 2026-11-30T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 95、Shares: 0、Reach: 95、Watch Time (min): 4.75、Avg. Watch Time (sec): 1.59 |
-| 040 キャベツ・白菜 長持ちさせる 農水省の3つ | tiktok | 2026-11-30T22:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.87、Video Views: 115、Shares: 0、Reach: 115、Watch Time (min): 7.55、Avg. Watch Time (sec): 2.34 |
+| 040 キャベツ・白菜 長持ちさせる 農水省の3つ | tiktok | 2026-11-30T22:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.85、Video Views: 118、Shares: 0、Reach: 115、Watch Time (min): 7.55、Avg. Watch Time (sec): 2.31 |
 | 018 カビが出たら 捨てる？削る？ | tiktok | 2026-12-01T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 175、Shares: 0、Reach: 175、Watch Time (min): 16.43、Avg. Watch Time (sec): 3.5 |
 | 027 一人暮らし 冬の節約 お湯をムダにしない3つ | youtube | 2026-12-01T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 203 |
 | 042 鶏肉 洗うのはNG 農水省がすすめる下ごしらえ3つ | tiktok | 2026-12-01T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 117、Shares: 0、Reach: 117、Watch Time (min): 7.63、Avg. Watch Time (sec): 2.18 |
 | 032 年末のまとめ買い 冷凍庫は冷蔵庫と逆のルール | youtube | 2026-12-02T02:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.08、Video Views: 1211 |
-| 023 洗い物めんどくさい私が やめたこと3つ | tiktok | 2026-12-02T10:30:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 1.54、Video Views: 65、Shares: 0、Reach: 64、Watch Time (min): 4.72、Avg. Watch Time (sec): 2.67 |
+| 023 洗い物めんどくさい私が やめたこと3つ | tiktok | 2026-12-02T10:30:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 1.54、Video Views: 65、Shares: 0、Reach: 65、Watch Time (min): 4.73、Avg. Watch Time (sec): 2.65 |
 | 033 残りものの温め直し 英国では常識の3つ | youtube | 2026-12-02T11:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 246 |
-| 044 みかんの保存 箱のまま重ねるのはNG 農水省の3つ | tiktok | 2026-12-02T22:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 1.25、Video Views: 80、Shares: 0、Reach: 80、Watch Time (min): 7.27、Avg. Watch Time (sec): 2.11 |
-| 034 一人鍋 カセットこんろ やりがちNG3つ | youtube | 2026-12-03T03:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 587 |
+| 044 みかんの保存 箱のまま重ねるのはNG 農水省の3つ | tiktok | 2026-12-02T22:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 1.23、Video Views: 81、Shares: 0、Reach: 80、Watch Time (min): 7.27、Avg. Watch Time (sec): 2.1 |
+| 034 一人鍋 カセットこんろ やりがちNG3つ | youtube | 2026-12-03T03:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 590 |
 | 019 冷蔵庫 詰めすぎNG 厚労省のめやす3つ | tiktok | 2026-12-03T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 36、Shares: 0、Reach: 36、Watch Time (min): 1.73、Avg. Watch Time (sec): 1.35 |
-| 046 大根の保存 葉つきのままはNG 3つのコツ | tiktok | 2026-12-03T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 140、Shares: 0、Reach: 137、Watch Time (min): 12.93、Avg. Watch Time (sec): 2.18 |
+| 046 大根の保存 葉つきのままはNG 3つのコツ | tiktok | 2026-12-03T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 164、Shares: 0、Reach: 137、Watch Time (min): 12.93、Avg. Watch Time (sec): 2.18 |
 | 035 フライパン 傷つけにくい道具3つ | youtube | 2026-12-04T02:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 40 |
 | 012 お弁当 冬でも温かく食べる3つ | tiktok | 2026-12-04T10:30:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.96、Video Views: 104、Shares: 0、Reach: 104、Watch Time (min): 5.27、Avg. Watch Time (sec): 1.62 |
 | 037 年末の大掃除 まぜるな危険 意外な3つ | youtube | 2026-12-04T10:30:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.1、Video Views: 1033 |
-| 025 洗い物ゼロの日の作り方 | tiktok | 2026-12-04T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 29、Shares: 0、Reach: 27、Watch Time (min): 2.53、Avg. Watch Time (sec): 2.78 |
+| 025 洗い物ゼロの日の作り方 | tiktok | 2026-12-04T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 29、Shares: 0、Reach: 27、Watch Time (min): 1.27、Avg. Watch Time (sec): 1.43 |
 | 038 じゃがいも 冷蔵庫に入れない 農水省の保存3つ | youtube | 2026-12-05T03:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.09、Video Views: 1147 |
-| 022 まな板とスポンジ 洗うだけはもったいない3つ | tiktok | 2026-12-05T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 58、Shares: 0、Reach: 58、Watch Time (min): 10.43、Avg. Watch Time (sec): 3.85 |
-| 039 ワンルーム キッチンの匂い 減らす3つの道具 | youtube | 2026-12-05T11:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 211 |
-| 021 冷蔵庫 中が見やすくなる3つの道具 | tiktok | 2026-12-05T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 47、Shares: 0、Reach: 47、Watch Time (min): 4.3、Avg. Watch Time (sec): 2.49 |
-| 027 一人暮らし 冬の節約 お湯をムダにしない3つ | tiktok | 2026-12-06T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 140、Shares: 0、Reach: 140、Watch Time (min): 38.98、Avg. Watch Time (sec): 6.57 |
-| 040 キャベツ・白菜 長持ちさせる 農水省の3つ | youtube | 2026-12-06T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 46 |
+| 022 まな板とスポンジ 洗うだけはもったいない3つ | tiktok | 2026-12-05T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 58、Shares: 0、Reach: 58、Watch Time (min): 3.85、Avg. Watch Time (sec): 1.42 |
+| 039 ワンルーム キッチンの匂い 減らす3つの道具 | youtube | 2026-12-05T11:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 212 |
+| 021 冷蔵庫 中が見やすくなる3つの道具 | tiktok | 2026-12-05T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 47、Shares: 0、Reach: 47、Watch Time (min): 1.83、Avg. Watch Time (sec): 1.05 |
+| 027 一人暮らし 冬の節約 お湯をムダにしない3つ | tiktok | 2026-12-06T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 140、Shares: 0、Reach: 140、Watch Time (min): 17.98、Avg. Watch Time (sec): 2.95 |
+| 040 キャベツ・白菜 長持ちさせる 農水省の3つ | youtube | 2026-12-06T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 47 |
 | 029 炊いたご飯とりんご やりがちな保存NG3つ | tiktok | 2026-12-06T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 81、Shares: 0、Reach: 81、Watch Time (min): 13.37、Avg. Watch Time (sec): 3.68 |
-| 041 お米の保存 袋のままはNG 農水省のおすすめ | youtube | 2026-12-07T02:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 496 |
-| 030 レンジ温め 海外では常識の3つのコツ | tiktok | 2026-12-07T10:30:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 1.16、Video Views: 86、Shares: 0、Reach: 85、Watch Time (min): 13.82、Avg. Watch Time (sec): 3.95 |
+| 041 お米の保存 袋のままはNG 農水省のおすすめ | youtube | 2026-12-07T02:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 501 |
+| 030 レンジ温め 海外では常識の3つのコツ | tiktok | 2026-12-07T10:30:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 1.15、Video Views: 87、Shares: 0、Reach: 87、Watch Time (min): 13.88、Avg. Watch Time (sec): 3.95 |
 | 042 鶏肉 洗うのはNG 農水省がすすめる下ごしらえ3つ | youtube | 2026-12-07T11:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 310 |
 | 033 残りものの温め直し 英国では常識の3つ | tiktok | 2026-12-07T22:45:00.000Z | Reactions: 2、Comments: 0、Eng. Rate: 1.14、Video Views: 176、Shares: 0、Reach: 176、Watch Time (min): 33.5、Avg. Watch Time (sec): 5.38 |
-| 044 みかんの保存 箱のまま重ねるのはNG 農水省の3つ | youtube | 2026-12-08T03:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 1106 |
-| 035 フライパン 傷つけにくい道具3つ | tiktok | 2026-12-08T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 88、Shares: 0、Reach: 87、Watch Time (min): 8.65、Avg. Watch Time (sec): 3.33 |
-| 037 年末の大掃除 まぜるな危険 意外な3つ | tiktok | 2026-12-08T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 139、Shares: 0、Reach: 138、Watch Time (min): 22.53、Avg. Watch Time (sec): 4.12 |
+| 044 みかんの保存 箱のまま重ねるのはNG 農水省の3つ | youtube | 2026-12-08T03:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 1111 |
+| 035 フライパン 傷つけにくい道具3つ | tiktok | 2026-12-08T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 88、Shares: 0、Reach: 88、Watch Time (min): 8.65、Avg. Watch Time (sec): 3.33 |
+| 037 年末の大掃除 まぜるな危険 意外な3つ | tiktok | 2026-12-08T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 140、Shares: 0、Reach: 139、Watch Time (min): 22.55、Avg. Watch Time (sec): 4.12 |
 | 043 冬の洗い物 手が冷たくない3つの道具 | youtube | 2026-12-09T02:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 161 |
-| 039 ワンルーム キッチンの匂い 減らす3つの道具 | tiktok | 2026-12-09T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 100、Shares: 0、Reach: 99、Watch Time (min): 10.73、Avg. Watch Time (sec): 3.27 |
-| 045 お餅の保存 そのままだと1週間でカビ 農水省の3つ | youtube | 2026-12-09T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 1113 |
-| 041 お米の保存 袋のままはNG 農水省のおすすめ | tiktok | 2026-12-09T22:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.74、Video Views: 135、Shares: 0、Reach: 134、Watch Time (min): 36.58、Avg. Watch Time (sec): 6.49 |
-| 046 大根の保存 葉つきのままはNG 3つのコツ | youtube | 2026-12-10T03:45:00.000Z | Reactions: 3、Comments: 0、Eng. Rate: 0.29、Video Views: 1038 |
+| 039 ワンルーム キッチンの匂い 減らす3つの道具 | tiktok | 2026-12-09T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 102、Shares: 0、Reach: 101、Watch Time (min): 10.82、Avg. Watch Time (sec): 3.27 |
+| 045 お餅の保存 そのままだと1週間でカビ 農水省の3つ | youtube | 2026-12-09T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 1120 |
+| 041 お米の保存 袋のままはNG 農水省のおすすめ | tiktok | 2026-12-09T22:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.74、Video Views: 135、Shares: 0、Reach: 135、Watch Time (min): 36.58、Avg. Watch Time (sec): 6.49 |
+| 046 大根の保存 葉つきのままはNG 3つのコツ | youtube | 2026-12-10T03:45:00.000Z | Reactions: 3、Comments: 0、Eng. Rate: 0.29、Video Views: 1040 |
 | 043 冬の洗い物 手が冷たくない3つの道具 | tiktok | 2026-12-10T10:30:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 1.69、Video Views: 59、Shares: 0、Reach: 59、Watch Time (min): 10.9、Avg. Watch Time (sec): 4.04 |
 | 049 ご飯の冷凍 ラクになる3つの道具 | youtube | 2026-12-10T11:30:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.1、Video Views: 985 |
-| 045 お餅の保存 そのままだと1週間でカビ 農水省の3つ | tiktok | 2026-12-10T22:45:00.000Z | Reactions: 4、Comments: 0、Eng. Rate: 1.43、Video Views: 279、Shares: 0、Reach: 239、Watch Time (min): 54.97、Avg. Watch Time (sec): 5.19 |
-| 049 ご飯の冷凍 ラクになる3つの道具 | tiktok | 2026-12-11T10:30:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.81、Video Views: 123、Shares: 0、Reach: 60、Watch Time (min): 14.48、Avg. Watch Time (sec): 4.1 |
+| 045 お餅の保存 そのままだと1週間でカビ 農水省の3つ | tiktok | 2026-12-10T22:45:00.000Z | Reactions: 4、Comments: 0、Eng. Rate: 1.25、Video Views: 320、Shares: 0、Reach: 284、Watch Time (min): 65.52、Avg. Watch Time (sec): 5.78 |
+| 049 ご飯の冷凍 ラクになる3つの道具 | tiktok | 2026-12-11T10:30:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.81、Video Views: 123、Shares: 0、Reach: 123、Watch Time (min): 14.48、Avg. Watch Time (sec): 4.1 |
 | 048 ブロッコリーの保存 洗って密封はNG 3つのコツ | youtube | 2026-12-11T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 363 |
-| 048 ブロッコリーの保存 洗って密封はNG 3つのコツ | tiktok | 2026-12-11T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 198、Shares: 0、Reach: 7、Watch Time (min): 32.58、Avg. Watch Time (sec): 5.56 |
+| 048 ブロッコリーの保存 洗って密封はNG 3つのコツ | tiktok | 2026-12-11T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 204、Shares: 0、Reach: 199、Watch Time (min): 36.2、Avg. Watch Time (sec): 5.97 |
 | 050 年末の買い出し 肉と魚は最後にかごへ 厚労省の3つ | youtube | 2026-12-12T02:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 235 |
-| 050 年末の買い出し 肉と魚は最後にかごへ 厚労省の3つ | tiktok | 2026-12-12T10:30:00.000Z | Reactions: 2、Comments: 0、Eng. Rate: 1.14、Video Views: 175、Shares: 0、Reach: 0、Watch Time (min): 26.22、Avg. Watch Time (sec): 4.58 |
-| 053 洗い物 水切りかごをやめた3つの道具 | youtube | 2026-12-12T11:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 131 |
-| 053 洗い物 水切りかごをやめた3つの道具 | tiktok | 2026-12-12T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 76、Shares: 0、Reach: 0、Watch Time (min): 10.88、Avg. Watch Time (sec): 4.63 |
-| 051 ハムの期限 開けたら関係なし 賞味期限と消費期限の3つ | youtube | 2026-12-13T03:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.11、Video Views: 879 |
-| 051 ハムの期限 開けたら関係なし 賞味期限と消費期限の3つ | tiktok | 2026-12-13T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 19、Shares: 0、Reach: 0、Watch Time (min): 3.22、Avg. Watch Time (sec): 5.22 |
-| 052 年末年始のお寿司 出しっぱなしNG 農水省の3つ | tiktok | 2026-12-13T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 0、Shares: 0、Reach: 0、Watch Time (min): 0、Avg. Watch Time (sec): 0 |
-| 052 年末年始のお寿司 出しっぱなしNG 農水省の3つ | youtube | 2026-12-14T02:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.57、Video Views: 176 |
+| 050 年末の買い出し 肉と魚は最後にかごへ 厚労省の3つ | tiktok | 2026-12-12T10:30:00.000Z | Reactions: 2、Comments: 0、Eng. Rate: 1.14、Video Views: 176、Shares: 0、Reach: 176、Watch Time (min): 26.43、Avg. Watch Time (sec): 4.6 |
+| 053 洗い物 水切りかごをやめた3つの道具 | youtube | 2026-12-12T11:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 132 |
+| 053 洗い物 水切りかごをやめた3つの道具 | tiktok | 2026-12-12T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 83、Shares: 0、Reach: 82、Watch Time (min): 16.42、Avg. Watch Time (sec): 5.76 |
+| 051 ハムの期限 開けたら関係なし 賞味期限と消費期限の3つ | youtube | 2026-12-13T03:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.09、Video Views: 1078 |
+| 051 ハムの期限 開けたら関係なし 賞味期限と消費期限の3つ | tiktok | 2026-12-13T10:30:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.55、Video Views: 181、Shares: 0、Reach: 77、Watch Time (min): 15.17、Avg. Watch Time (sec): 3.83 |
+| 052 年末年始のお寿司 出しっぱなしNG 農水省の3つ | tiktok | 2026-12-13T22:45:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 0.81、Video Views: 123、Shares: 0、Reach: 9、Watch Time (min): 36.13、Avg. Watch Time (sec): 7.61 |
+| 052 年末年始のお寿司 出しっぱなしNG 農水省の3つ | youtube | 2026-12-14T02:45:00.000Z | Reactions: 2、Comments: 0、Eng. Rate: 0.21、Video Views: 968 |
+| 054 年末の買い出し 長ねぎは立てて保存 3つのコツ | tiktok | 2026-12-14T10:30:00.000Z | Reactions: 1、Comments: 0、Eng. Rate: 1.45、Video Views: 69、Shares: 0、Reach: 0、Watch Time (min): 16.13、Avg. Watch Time (sec): 4.99 |
+| 054 年末の買い出し 長ねぎは立てて保存 3つのコツ | youtube | 2026-12-14T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 122 |
+| 055 年末の一人鍋 キッチンバサミ1本で準備する3つ | tiktok | 2026-12-14T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 47、Shares: 0、Reach: 0、Watch Time (min): 15.02、Avg. Watch Time (sec): 7.51 |
+| 055 年末の一人鍋 キッチンバサミ1本で準備する3つ | youtube | 2026-12-15T03:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 0 |
+| 056 年末の買い出し ほうれん草は立てて保存 3つのコツ | tiktok | 2026-12-15T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 7、Shares: 0、Reach: 0、Watch Time (min): 4.32、Avg. Watch Time (sec): 7.64 |
 
 ## 冒頭の型ごとの平均（TikTok）
 
 | 型 | 本数 | 平均再生 | 平均視聴秒数 |
 |---|---|---|---|
-| loss | 15 | 122.5 | 3.2 |
+| loss | 17 | 114.6 | 3.3 |
 | question | 3 | 120.0 | 1.8 |
-| regret | 8 | 127.6 | 3.6 |
-| result | 12 | 101.8 | 2.5 |
-| surprise | 11 | 124.6 | 3.2 |
+| regret | 8 | 128.5 | 3.6 |
+| result | 13 | 107.2 | 3.0 |
+| surprise | 11 | 143.5 | 3.1 |

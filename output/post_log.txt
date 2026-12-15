@@ -1,2 +1,6 @@
-061 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@19ec878ca6a86dfde82f938905b3dd0f1780b0ce/output/061_yt.mp4
-061 youtube 2026-12-19T11:45:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b1fb9a22a2d3fdc7b5c7fc6", "dueAt": "2026-12-19T02:45:00.000Z"}}}}
+056 youtube 2026-12-15T20:30:00+09:00 NG(投稿失敗→入れ直し) Looks like you've hit the limit of 1 posts per 24 hours.
+056 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@19abd840560fbd55486bfe3d17a1d464655e1f36/output/056_yt.mp4
+056 youtube 2026-12-19T19:30:00+09:00 NG {"data": {"createPost": {"message": "You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."}}}
+056 youtube 上限のため次の枠で再試行
+056 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@19abd840560fbd55486bfe3d17a1d464655e1f36/output/056_yt.mp4
+056 youtube 2026-12-20T12:45:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b215fa382bce36363b43fda", "dueAt": "2026-12-20T03:45:00.000Z"}}}}
