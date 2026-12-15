@@ -4,7 +4,7 @@
 
 ## アカウント
 - TikTok @minmi_581 / YouTube「みん」。ジャンルは「一人暮らしのキッチン・食まわりの便利グッズ」
-- 顔出し・声出しなし。Buffer経由で自動投稿（TikTokは1日2本、11:45 と 19:30。YouTubeはBufferの「24時間で2本まで」の制限があるため、2本前から24時間40分あけて1日約1.6本。config.json の youtube_slots_jst）
+- 顔出し・声出しなし。Buffer経由で自動投稿（TikTokは1日2本、11:45 と 19:30。YouTubeはBufferの上限が12/15に「24時間で1本まで」に変わったため、前の投稿から24時間15分あけて1日1本。config.json の youtube_per_24h・youtube_gap_min・youtube_slots_jst）
 
 ## 全体の形（2026-11-23〜）：YouTube × TikTok（Shop）× Bluesky の連携
 - TikTok：本命。フォロワー1,000人でTikTok Shopアフィリエイト。新しいアカウントで出し直す予定（Miyuuさんが作成→Bufferにつなぐ）

@@ -71,13 +71,14 @@ def video_url(vid, service="tiktok", notify=False):
 
 def next_slots(n, taken, service="tiktok", history=()):
     """空いている枠を早い順に n 個。
-    YouTubeはBufferの「24時間で2本まで」の制限があるので、2本前の投稿から24時間＋余裕を空ける。"""
+    YouTubeはBufferの「24時間で◯本まで」の制限（config の youtube_per_24h）があるので、その本数だけ前の投稿から24時間＋余裕を空ける。"""
     now = dt.datetime.now(JST) + dt.timedelta(minutes=30)
     slots = CFG["slots_jst"]
     gap = None
     if service == "youtube" and CFG.get("youtube_slots_jst"):
         slots = CFG["youtube_slots_jst"]
         gap = dt.timedelta(minutes=CFG.get("youtube_gap_min", 1480))
+    limit = CFG.get("youtube_per_24h", 2)  # Bufferが24時間に許す本数
     hist = sorted(history)
     out, day = [], now.date()
     while len(out) < n:
@@ -94,7 +95,7 @@ def next_slots(n, taken, service="tiktok", history=()):
                 after = [x for x in hist if x > t]
                 if before and t - before[-1] < dt.timedelta(hours=5):
                     continue
-                if len(before) >= 2 and t - before[-2] < gap:
+                if len(before) >= limit and t - before[-limit] < gap:
                     continue
                 if after:  # 先の予約とぶつかる枠は使わない
                     continue
