@@ -1,0 +1,24 @@
+  search 'kirimochi': 0 usable
+  search 'mochi': 0 usable
+  search 'japanese rice cake': 7 usable
+[0] OK japanese rice cake -> File:Korean rice cake Korean tteok.jpg (CC0)
+  search 'plastic wrap': 0 usable
+  search 'cling film': 0 usable
+[1] 写真なし（グラデーション背景にします）
+  search 'freezer bag': 0 usable
+  search 'zipper storage bag': 0 usable
+[2] 写真なし（グラデーション背景にします）
+  search 'aluminium foil': 12 usable
+[3] OK aluminium foil -> File:HK 香港航空 HongKong Airlines 飛機餐 in-flight meal food 蓮蓉包 Lotus seed bun with 鋁箔紙袋 disposable aluminium foil January 2025 R12S 46.jpg (CC0)
+  search 'kirimochi': 0 usable
+  search 'mochi': 16 usable
+[4] OK mochi -> File:Purple sweet potato mochi (2).jpg (CC0)
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.05, 1.92, 1.92, 1.92, 2.13] total: 9.94
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.27, 2.88, 3.88, 2.75, 3.84] total: 15.62
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.05, 1.92, 1.92, 1.92, 2.13] total: 9.94
