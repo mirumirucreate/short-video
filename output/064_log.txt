@@ -2,18 +2,14 @@
   search 'sweet potato': 0 usable
   search 'satsumaimo': 0 usable
 [0] 写真なし（グラデーション背景にします）
-  search 'plastic bag': 0 usable
-  search 'polythene bag': 1 usable
-[1] OK polythene bag -> File:Desified EPE - Densified Polyethylene Foam.jpg (CC0)
+  search 'plastic bag': 6 usable
+[1] OK plastic bag -> File:White plastic bag on white kitchen counter.jpg (CC0)
   search 'newspaper': 1 usable
 [2] OK newspaper -> File:Dewey Defeats Truman.jpg (Public domain)
-  search 'sliced sweet potato': 0 usable
-  search 'cut sweet potato': 0 usable
-[3] 写真なし（グラデーション背景にします）
-  search 'sweet potatoes': 0 usable
-  search 'sweet potato': 0 usable
-  search 'satsumaimo': 4 usable
-[4] OK satsumaimo -> File:Sweet Potato Sauteed With Honey.jpg (CC0)
+  search 'sliced sweet potato': 11 usable
+[3] OK sliced sweet potato -> File:Sweet potato vermicelli round slices (6).jpg (CC0)
+  search 'sweet potatoes': 4 usable
+[4] OK sweet potatoes -> File:Raw sweet potato.jpg (CC0)
 VOICEVOX: OK
 speaker: 8 ['春日部つむぎ（ノーマル）']
 durations: [2.25, 1.92, 1.92, 1.92, 2.16] total: 10.17

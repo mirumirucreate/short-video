@@ -1,3 +1,4 @@
-slide1: File:Desified EPE - Densified Polyethylene Foam.jpg / ScrapManagement / CC0 / https://commons.wikimedia.org/wiki/File:Desified_EPE_-_Densified_Polyethylene_Foam.jpg
+slide1: File:White plastic bag on white kitchen counter.jpg / 999real / CC0 / https://commons.wikimedia.org/wiki/File:White_plastic_bag_on_white_kitchen_counter.jpg
 slide2: File:Dewey Defeats Truman.jpg / Byron H. Rollins / Public domain / https://commons.wikimedia.org/wiki/File:Dewey_Defeats_Truman.jpg
-slide4: File:Sweet Potato Sauteed With Honey.jpg / Alikiiaa / CC0 / https://commons.wikimedia.org/wiki/File:Sweet_Potato_Sauteed_With_Honey.jpg
+slide3: File:Sweet potato vermicelli round slices (6).jpg / Fumikas Sagisavas / CC0 / https://commons.wikimedia.org/wiki/File:Sweet_potato_vermicelli_round_slices_(6).jpg
+slide4: File:Raw sweet potato.jpg / Fumikas Sagisavas / CC0 / https://commons.wikimedia.org/wiki/File:Raw_sweet_potato.jpg
