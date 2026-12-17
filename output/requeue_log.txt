@@ -1,8 +1,5 @@
-mutations: addPostToContentItem, createCollaborationNote, createContentItem, createContentItemDraft, createIdea, createPinterestBoard, createPost, createPostTemplate, createSnippet, createTag, deleteCollaborationNote, deleteContentItem, deletePost, deletePostTemplate, deleteSnippet, deleteTag, editPost, movePostInQueue, promoteContentItemDraftToPosts, publishPostNow, refreshPinterestBoards, removePostFromContentItem, shortenLink, updateCollaborationNote, updateContentItem, updateContentItemDraft, updatePostTemplate, updateSnippet, updateTag
+mutations: addPostToContentItem, createCollaborationNote, createContentItem, createContentItemDraft, createIdea, createPinterestBoard, createPost, createPostTemplate, createSnippet, createTag, deleteCollaborationNote, deleteContentItem, deletePost, deletePostTemplate, deleteSnippet, deleteTag, dismissAllEngagementsByChannelIds, dismissAllEngagementsByPostId, dismissEngagement, editPost, movePostInQueue, promoteContentItemDraftToPosts, publishPostNow, reactToEngagement, refreshPinterestBoards, removePostFromContentItem, replyToEngagement, shortenLink, undismissEngagement, updateCollaborationNote, updateContentItem, updateContentItemDraft, updatePostTemplate, updateSnippet, updateTag
 deletePost(input: DeletePostInput) fields=['id']
-057 youtube 2026-12-16T19:30:00+09:00 取り消しOK {"data": {"deletePost": {"__typename": "DeletePostSuccess"}}}
-058 youtube 2026-12-17T11:45:00+09:00 取り消しOK {"data": {"deletePost": {"__typename": "DeletePostSuccess"}}}
-059 youtube 2026-12-17T20:30:00+09:00 取り消しOK {"data": {"deletePost": {"__typename": "DeletePostSuccess"}}}
-060 youtube 2026-12-18T12:45:00+09:00 取り消しOK {"data": {"deletePost": {"__typename": "DeletePostSuccess"}}}
-061 youtube 2026-12-19T11:45:00+09:00 取り消しOK {"data": {"deletePost": {"__typename": "DeletePostSuccess"}}}
-056 youtube 2026-12-20T12:45:00+09:00 取り消しOK {"data": {"deletePost": {"__typename": "DeletePostSuccess"}}}
+059 youtube 2026-12-19T13:45:00+09:00 取り消しOK {"data": {"deletePost": {"__typename": "DeletePostSuccess"}}}
+060 youtube 2026-12-20T14:00:00+09:00 取り消しOK {"data": {"deletePost": {"__typename": "DeletePostSuccess"}}}
+061 youtube 2026-12-21T14:15:00+09:00 取り消しOK {"data": {"deletePost": {"__typename": "DeletePostSuccess"}}}
