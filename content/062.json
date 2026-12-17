@@ -13,10 +13,9 @@
   "slides": [
     {
       "type": "hook",
-      "query": "taro corms",
+      "query": "Taro sold in supermarkets",
       "fallback": [
-        "satoimo",
-        "taro root"
+        "Peeled taro"
       ],
       "big": [
         "里芋は",
@@ -77,10 +76,9 @@
     },
     {
       "type": "end",
-      "query": "taro corms",
+      "query": "Taro sold in supermarkets",
       "fallback": [
-        "satoimo",
-        "taro root"
+        "Peeled taro"
       ],
       "big": [
         "里芋は",
