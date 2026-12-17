@@ -12,10 +12,10 @@
   }
  },
  {
-  "video": "057",
+  "video": "059",
   "service": "tiktok",
-  "dueAt": "2026-12-15T22:45:00.000Z",
-  "updated": "2026-12-14T00:12:22.073Z",
+  "dueAt": "2026-12-16T22:45:00.000Z",
+  "updated": "2026-12-14T00:12:24.645Z",
   "metrics": {
    "Reactions": 0,
    "Comments": 0,
@@ -28,51 +28,83 @@
   }
  },
  {
-  "video": "056",
+  "video": "058",
   "service": "tiktok",
-  "dueAt": "2026-12-15T10:30:00.000Z",
-  "updated": "2026-12-15T13:14:21.740Z",
+  "dueAt": "2026-12-16T10:30:00.000Z",
+  "updated": "2026-12-16T12:16:55.085Z",
   "metrics": {
    "Reactions": 0,
    "Comments": 0,
    "Eng. Rate": 0,
-   "Video Views": 7,
+   "Video Views": 5,
    "Shares": 0,
    "Reach": 0,
-   "Watch Time (min)": 4.32,
-   "Avg. Watch Time (sec)": 7.64
+   "Watch Time (min)": 0.57,
+   "Avg. Watch Time (sec)": 3.11
+  }
+ },
+ {
+  "video": "057",
+  "service": "tiktok",
+  "dueAt": "2026-12-15T22:45:00.000Z",
+  "updated": "2026-12-16T12:16:55.086Z",
+  "metrics": {
+   "Reactions": 0,
+   "Comments": 0,
+   "Eng. Rate": 0,
+   "Video Views": 75,
+   "Shares": 0,
+   "Reach": 0,
+   "Watch Time (min)": 13,
+   "Avg. Watch Time (sec)": 4.65
+  }
+ },
+ {
+  "video": "056",
+  "service": "tiktok",
+  "dueAt": "2026-12-15T10:30:00.000Z",
+  "updated": "2026-12-16T12:16:55.086Z",
+  "metrics": {
+   "Reactions": 1,
+   "Comments": 0,
+   "Eng. Rate": 1.11,
+   "Video Views": 90,
+   "Shares": 0,
+   "Reach": 0,
+   "Watch Time (min)": 26.25,
+   "Avg. Watch Time (sec)": 5.83
   }
  },
  {
   "video": "055",
   "service": "tiktok",
   "dueAt": "2026-12-14T22:45:00.000Z",
-  "updated": "2026-12-15T13:14:21.740Z",
+  "updated": "2026-12-16T12:16:55.086Z",
   "metrics": {
    "Reactions": 0,
    "Comments": 0,
    "Eng. Rate": 0,
-   "Video Views": 47,
+   "Video Views": 69,
    "Shares": 0,
-   "Reach": 0,
-   "Watch Time (min)": 15.02,
-   "Avg. Watch Time (sec)": 7.51
+   "Reach": 6,
+   "Watch Time (min)": 18.02,
+   "Avg. Watch Time (sec)": 6.22
   }
  },
  {
   "video": "054",
   "service": "tiktok",
   "dueAt": "2026-12-14T10:30:00.000Z",
-  "updated": "2026-12-15T13:14:21.741Z",
+  "updated": "2026-12-16T12:16:55.086Z",
   "metrics": {
    "Reactions": 1,
    "Comments": 0,
    "Eng. Rate": 1.45,
    "Video Views": 69,
    "Shares": 0,
-   "Reach": 0,
-   "Watch Time (min)": 16.13,
-   "Avg. Watch Time (sec)": 4.99
+   "Reach": 39,
+   "Watch Time (min)": 16.15,
+   "Avg. Watch Time (sec)": 4.97
   }
  },
  {
@@ -103,32 +135,32 @@
   "video": "052",
   "service": "tiktok",
   "dueAt": "2026-12-13T22:45:00.000Z",
-  "updated": "2026-12-15T13:14:21.741Z",
+  "updated": "2026-12-16T12:16:55.086Z",
   "metrics": {
    "Reactions": 1,
    "Comments": 0,
    "Eng. Rate": 0.81,
-   "Video Views": 123,
+   "Video Views": 124,
    "Shares": 0,
-   "Reach": 9,
-   "Watch Time (min)": 36.13,
-   "Avg. Watch Time (sec)": 7.61
+   "Reach": 123,
+   "Watch Time (min)": 36.15,
+   "Avg. Watch Time (sec)": 7.59
   }
  },
  {
   "video": "051",
   "service": "tiktok",
   "dueAt": "2026-12-13T10:30:00.000Z",
-  "updated": "2026-12-15T13:14:21.741Z",
+  "updated": "2026-12-16T12:16:55.086Z",
   "metrics": {
    "Reactions": 1,
    "Comments": 0,
-   "Eng. Rate": 0.55,
-   "Video Views": 181,
+   "Eng. Rate": 0.54,
+   "Video Views": 184,
    "Shares": 0,
-   "Reach": 77,
-   "Watch Time (min)": 15.17,
-   "Avg. Watch Time (sec)": 3.83
+   "Reach": 179,
+   "Watch Time (min)": 15.57,
+   "Avg. Watch Time (sec)": 3.84
   }
  },
  {
@@ -147,48 +179,48 @@
   "video": "053",
   "service": "tiktok",
   "dueAt": "2026-12-12T22:45:00.000Z",
-  "updated": "2026-12-15T13:14:21.741Z",
+  "updated": "2026-12-16T12:16:55.086Z",
   "metrics": {
    "Reactions": 0,
    "Comments": 0,
    "Eng. Rate": 0,
-   "Video Views": 83,
+   "Video Views": 84,
    "Shares": 0,
-   "Reach": 82,
-   "Watch Time (min)": 16.42,
-   "Avg. Watch Time (sec)": 5.76
+   "Reach": 83,
+   "Watch Time (min)": 16.7,
+   "Avg. Watch Time (sec)": 5.83
   }
  },
  {
   "video": "050",
   "service": "tiktok",
   "dueAt": "2026-12-12T10:30:00.000Z",
-  "updated": "2026-12-15T13:14:21.741Z",
+  "updated": "2026-12-16T12:16:55.086Z",
   "metrics": {
    "Reactions": 2,
    "Comments": 0,
-   "Eng. Rate": 1.14,
-   "Video Views": 176,
+   "Eng. Rate": 1.13,
+   "Video Views": 177,
    "Shares": 0,
    "Reach": 176,
-   "Watch Time (min)": 26.43,
-   "Avg. Watch Time (sec)": 4.6
+   "Watch Time (min)": 26.62,
+   "Avg. Watch Time (sec)": 4.62
   }
  },
  {
   "video": "048",
   "service": "tiktok",
   "dueAt": "2026-12-11T22:45:00.000Z",
-  "updated": "2026-12-15T13:14:21.741Z",
+  "updated": "2026-12-16T12:16:55.086Z",
   "metrics": {
    "Reactions": 0,
    "Comments": 0,
    "Eng. Rate": 0,
-   "Video Views": 204,
+   "Video Views": 205,
    "Shares": 0,
-   "Reach": 199,
-   "Watch Time (min)": 36.2,
-   "Avg. Watch Time (sec)": 5.97
+   "Reach": 201,
+   "Watch Time (min)": 36.73,
+   "Avg. Watch Time (sec)": 6.02
   }
  },
  {
@@ -219,7 +251,7 @@
   "video": "049",
   "service": "tiktok",
   "dueAt": "2026-12-11T10:30:00.000Z",
-  "updated": "2026-12-15T13:14:21.741Z",
+  "updated": "2026-12-16T12:16:55.086Z",
   "metrics": {
    "Reactions": 1,
    "Comments": 0,
@@ -259,23 +291,23 @@
   "video": "045",
   "service": "tiktok",
   "dueAt": "2026-12-10T22:45:00.000Z",
-  "updated": "2026-12-15T13:14:21.741Z",
+  "updated": "2026-12-16T12:16:55.086Z",
   "metrics": {
    "Reactions": 4,
    "Comments": 0,
-   "Eng. Rate": 1.25,
-   "Video Views": 320,
+   "Eng. Rate": 1.15,
+   "Video Views": 348,
    "Shares": 0,
-   "Reach": 284,
-   "Watch Time (min)": 65.52,
-   "Avg. Watch Time (sec)": 5.78
+   "Reach": 302,
+   "Watch Time (min)": 68.75,
+   "Avg. Watch Time (sec)": 5.84
   }
  },
  {
   "video": "043",
   "service": "tiktok",
   "dueAt": "2026-12-10T10:30:00.000Z",
-  "updated": "2026-12-15T13:14:21.741Z",
+  "updated": "2026-12-16T12:16:55.086Z",
   "metrics": {
    "Reactions": 1,
    "Comments": 0,
@@ -315,7 +347,7 @@
   "video": "041",
   "service": "tiktok",
   "dueAt": "2026-12-09T22:45:00.000Z",
-  "updated": "2026-12-15T13:14:21.741Z",
+  "updated": "2026-12-16T12:16:55.086Z",
   "metrics": {
    "Reactions": 1,
    "Comments": 0,
@@ -331,14 +363,14 @@
   "video": "039",
   "service": "tiktok",
   "dueAt": "2026-12-09T10:30:00.000Z",
-  "updated": "2026-12-15T13:14:21.741Z",
+  "updated": "2026-12-16T12:16:55.086Z",
   "metrics": {
    "Reactions": 0,
    "Comments": 0,
    "Eng. Rate": 0,
    "Video Views": 102,
    "Shares": 0,
-   "Reach": 101,
+   "Reach": 102,
    "Watch Time (min)": 10.82,
    "Avg. Watch Time (sec)": 3.27
   }
@@ -347,14 +379,14 @@
   "video": "037",
   "service": "tiktok",
   "dueAt": "2026-12-08T22:45:00.000Z",
-  "updated": "2026-12-15T13:14:21.741Z",
+  "updated": "2026-12-16T12:16:55.086Z",
   "metrics": {
    "Reactions": 0,
    "Comments": 0,
    "Eng. Rate": 0,
    "Video Views": 140,
    "Shares": 0,
-   "Reach": 139,
+   "Reach": 140,
    "Watch Time (min)": 22.55,
    "Avg. Watch Time (sec)": 4.12
   }
@@ -387,7 +419,7 @@
   "video": "035",
   "service": "tiktok",
   "dueAt": "2026-12-08T10:30:00.000Z",
-  "updated": "2026-12-15T13:14:21.741Z",
+  "updated": "2026-12-16T12:16:55.086Z",
   "metrics": {
    "Reactions": 0,
    "Comments": 0,
@@ -403,7 +435,7 @@
   "video": "033",
   "service": "tiktok",
   "dueAt": "2026-12-07T22:45:00.000Z",
-  "updated": "2026-12-15T13:14:21.741Z",
+  "updated": "2026-12-16T12:16:55.086Z",
   "metrics": {
    "Reactions": 2,
    "Comments": 0,
@@ -419,7 +451,7 @@
   "video": "030",
   "service": "tiktok",
   "dueAt": "2026-12-07T10:30:00.000Z",
-  "updated": "2026-12-15T13:14:21.741Z",
+  "updated": "2026-12-16T12:16:55.086Z",
   "metrics": {
    "Reactions": 1,
    "Comments": 0,
@@ -427,8 +459,8 @@
    "Video Views": 87,
    "Shares": 0,
    "Reach": 87,
-   "Watch Time (min)": 13.88,
-   "Avg. Watch Time (sec)": 3.95
+   "Watch Time (min)": 5.62,
+   "Avg. Watch Time (sec)": 1.6
   }
  },
  {
@@ -447,7 +479,7 @@
   "video": "029",
   "service": "tiktok",
   "dueAt": "2026-12-06T22:45:00.000Z",
-  "updated": "2026-12-15T13:14:21.741Z",
+  "updated": "2026-12-16T12:16:55.086Z",
   "metrics": {
    "Reactions": 0,
    "Comments": 0,
@@ -455,8 +487,8 @@
    "Video Views": 81,
    "Shares": 0,
    "Reach": 81,
-   "Watch Time (min)": 13.37,
-   "Avg. Watch Time (sec)": 3.68
+   "Watch Time (min)": 4.85,
+   "Avg. Watch Time (sec)": 1.33
   }
  },
  {
@@ -487,7 +519,7 @@
   "video": "027",
   "service": "tiktok",
   "dueAt": "2026-12-06T10:30:00.000Z",
-  "updated": "2026-12-15T13:14:21.741Z",
+  "updated": "2026-12-16T12:16:55.086Z",
   "metrics": {
    "Reactions": 0,
    "Comments": 0,
@@ -515,7 +547,7 @@
   "video": "021",
   "service": "tiktok",
   "dueAt": "2026-12-05T22:45:00.000Z",
-  "updated": "2026-12-15T13:14:21.741Z",
+  "updated": "2026-12-16T12:16:55.086Z",
   "metrics": {
    "Reactions": 0,
    "Comments": 0,
@@ -524,14 +556,14 @@
    "Shares": 0,
    "Reach": 47,
    "Watch Time (min)": 1.83,
-   "Avg. Watch Time (sec)": 1.05
+   "Avg. Watch Time (sec)": 1.03
   }
  },
  {
   "video": "022",
   "service": "tiktok",
   "dueAt": "2026-12-05T10:30:00.000Z",
-  "updated": "2026-12-15T13:14:21.741Z",
+  "updated": "2026-12-16T12:16:55.086Z",
   "metrics": {
    "Reactions": 0,
    "Comments": 0,
@@ -547,7 +579,7 @@
   "video": "025",
   "service": "tiktok",
   "dueAt": "2026-12-04T22:45:00.000Z",
-  "updated": "2026-12-15T13:14:21.741Z",
+  "updated": "2026-12-16T12:16:55.086Z",
   "metrics": {
    "Reactions": 0,
    "Comments": 0,
@@ -563,7 +595,7 @@
   "video": "012",
   "service": "tiktok",
   "dueAt": "2026-12-04T10:30:00.000Z",
-  "updated": "2026-12-15T13:14:21.741Z",
+  "updated": "2026-12-16T12:16:55.086Z",
   "metrics": {
    "Reactions": 1,
    "Comments": 0,
@@ -579,7 +611,7 @@
   "video": "019",
   "service": "tiktok",
   "dueAt": "2026-12-03T10:30:00.000Z",
-  "updated": "2026-12-15T13:14:21.741Z",
+  "updated": "2026-12-16T12:16:55.086Z",
   "metrics": {
    "Reactions": 0,
    "Comments": 0,
@@ -595,12 +627,12 @@
   "video": "023",
   "service": "tiktok",
   "dueAt": "2026-12-02T10:30:00.000Z",
-  "updated": "2026-12-15T13:14:21.741Z",
+  "updated": "2026-12-16T12:16:55.087Z",
   "metrics": {
    "Reactions": 1,
    "Comments": 0,
-   "Eng. Rate": 1.54,
-   "Video Views": 65,
+   "Eng. Rate": 1.52,
+   "Video Views": 66,
    "Shares": 0,
    "Reach": 65,
    "Watch Time (min)": 4.73,
@@ -611,12 +643,12 @@
   "video": "018",
   "service": "tiktok",
   "dueAt": "2026-12-01T10:30:00.000Z",
-  "updated": "2026-12-15T13:14:21.741Z",
+  "updated": "2026-12-16T12:16:55.087Z",
   "metrics": {
    "Reactions": 0,
    "Comments": 0,
    "Eng. Rate": 0,
-   "Video Views": 175,
+   "Video Views": 176,
    "Shares": 0,
    "Reach": 175,
    "Watch Time (min)": 16.43,
@@ -627,7 +659,7 @@
   "video": "017",
   "service": "tiktok",
   "dueAt": "2026-11-30T10:30:00.000Z",
-  "updated": "2026-12-15T13:14:21.741Z",
+  "updated": "2026-12-16T12:16:55.087Z",
   "metrics": {
    "Reactions": 0,
    "Comments": 0,
@@ -643,16 +675,16 @@
   "video": "046",
   "service": "tiktok",
   "dueAt": "2026-12-03T22:45:00.000Z",
-  "updated": "2026-12-15T13:14:21.741Z",
+  "updated": "2026-12-16T12:16:55.086Z",
   "metrics": {
    "Reactions": 0,
    "Comments": 0,
    "Eng. Rate": 0,
-   "Video Views": 164,
+   "Video Views": 175,
    "Shares": 0,
-   "Reach": 137,
-   "Watch Time (min)": 12.93,
-   "Avg. Watch Time (sec)": 2.18
+   "Reach": 146,
+   "Watch Time (min)": 13.07,
+   "Avg. Watch Time (sec)": 2.15
   }
  },
  {
@@ -683,23 +715,23 @@
   "video": "044",
   "service": "tiktok",
   "dueAt": "2026-12-02T22:45:00.000Z",
-  "updated": "2026-12-15T13:14:21.741Z",
+  "updated": "2026-12-16T12:16:55.087Z",
   "metrics": {
    "Reactions": 1,
    "Comments": 0,
-   "Eng. Rate": 1.23,
-   "Video Views": 81,
+   "Eng. Rate": 1.22,
+   "Video Views": 82,
    "Shares": 0,
-   "Reach": 80,
+   "Reach": 81,
    "Watch Time (min)": 7.27,
-   "Avg. Watch Time (sec)": 2.1
+   "Avg. Watch Time (sec)": 2.09
   }
  },
  {
   "video": "042",
   "service": "tiktok",
   "dueAt": "2026-12-01T22:45:00.000Z",
-  "updated": "2026-12-15T13:14:21.741Z",
+  "updated": "2026-12-16T12:16:55.087Z",
   "metrics": {
    "Reactions": 0,
    "Comments": 0,
@@ -727,16 +759,16 @@
   "video": "040",
   "service": "tiktok",
   "dueAt": "2026-11-30T22:45:00.000Z",
-  "updated": "2026-12-15T13:14:21.741Z",
+  "updated": "2026-12-16T12:16:55.087Z",
   "metrics": {
    "Reactions": 1,
    "Comments": 0,
-   "Eng. Rate": 0.85,
-   "Video Views": 118,
+   "Eng. Rate": 0.84,
+   "Video Views": 119,
    "Shares": 0,
-   "Reach": 115,
-   "Watch Time (min)": 7.55,
-   "Avg. Watch Time (sec)": 2.31
+   "Reach": 116,
+   "Watch Time (min)": 7.57,
+   "Avg. Watch Time (sec)": 2.3
   }
  },
  {
@@ -755,15 +787,15 @@
   "video": "038",
   "service": "tiktok",
   "dueAt": "2026-11-29T22:45:00.000Z",
-  "updated": "2026-12-15T13:14:21.741Z",
+  "updated": "2026-12-16T12:16:55.087Z",
   "metrics": {
    "Reactions": 1,
    "Comments": 0,
    "Eng. Rate": 0.93,
    "Video Views": 107,
    "Shares": 0,
-   "Reach": 106,
-   "Watch Time (min)": 11.97,
+   "Reach": 107,
+   "Watch Time (min)": 12.03,
    "Avg. Watch Time (sec)": 3.15
   }
  },
@@ -821,23 +853,23 @@
   "video": "036",
   "service": "tiktok",
   "dueAt": "2026-11-28T22:45:00.000Z",
-  "updated": "2026-12-15T13:14:21.741Z",
+  "updated": "2026-12-16T12:16:55.087Z",
   "metrics": {
    "Reactions": 0,
    "Comments": 0,
    "Eng. Rate": 0,
    "Video Views": 170,
    "Shares": 0,
-   "Reach": 169,
+   "Reach": 170,
    "Watch Time (min)": 9.65,
-   "Avg. Watch Time (sec)": 1.85
+   "Avg. Watch Time (sec)": 1.84
   }
  },
  {
   "video": "034",
   "service": "tiktok",
   "dueAt": "2026-11-27T22:45:00.000Z",
-  "updated": "2026-12-15T13:14:21.741Z",
+  "updated": "2026-12-16T12:16:55.087Z",
   "metrics": {
    "Reactions": 1,
    "Comments": 0,
@@ -860,7 +892,7 @@
   "video": "032",
   "service": "tiktok",
   "dueAt": "2026-11-26T22:45:00.000Z",
-  "updated": "2026-12-15T13:14:21.741Z",
+  "updated": "2026-12-16T12:16:55.087Z",
   "metrics": {
    "Reactions": 0,
    "Comments": 0,
@@ -888,7 +920,7 @@
   "video": "?",
   "service": "tiktok",
   "dueAt": "2026-11-22T10:36:01.000Z",
-  "updated": "2026-12-15T13:14:21.742Z",
+  "updated": "2026-12-16T12:16:55.087Z",
   "metrics": {
    "Reactions": 0,
    "Comments": 0,
@@ -904,7 +936,7 @@
   "video": "?",
   "service": "tiktok",
   "dueAt": "2026-11-22T02:16:42.000Z",
-  "updated": "2026-12-15T13:14:21.742Z",
+  "updated": "2026-12-16T12:16:55.087Z",
   "metrics": {
    "Reactions": 0,
    "Comments": 0,
@@ -920,7 +952,7 @@
   "video": "?",
   "service": "tiktok",
   "dueAt": "2026-11-24T10:30:57.000Z",
-  "updated": "2026-12-15T13:14:21.741Z",
+  "updated": "2026-12-16T12:16:55.087Z",
   "metrics": {
    "Reactions": 0,
    "Comments": 0,
@@ -991,7 +1023,7 @@
   "video": "031",
   "service": "tiktok",
   "dueAt": "2026-11-25T22:45:00.000Z",
-  "updated": "2026-12-15T13:14:21.741Z",
+  "updated": "2026-12-16T12:16:55.087Z",
   "metrics": {
    "Reactions": 0,
    "Comments": 0,
@@ -1026,7 +1058,7 @@
   "video": "?",
   "service": "tiktok",
   "dueAt": "2026-11-18T23:53:12.000Z",
-  "updated": "2026-12-15T13:14:21.742Z",
+  "updated": "2026-12-16T12:16:55.087Z",
   "metrics": {
    "Reactions": 0,
    "Comments": 0,
@@ -1042,7 +1074,7 @@
   "video": "?",
   "service": "tiktok",
   "dueAt": "2026-11-20T12:47:16.000Z",
-  "updated": "2026-12-15T13:14:21.742Z",
+  "updated": "2026-12-16T12:16:55.087Z",
   "metrics": {
    "Reactions": 1,
    "Comments": 0,
@@ -1058,7 +1090,7 @@
   "video": "028",
   "service": "tiktok",
   "dueAt": "2026-11-24T22:45:00.000Z",
-  "updated": "2026-12-15T13:14:21.741Z",
+  "updated": "2026-12-16T12:16:55.087Z",
   "metrics": {
    "Reactions": 0,
    "Comments": 0,
@@ -1081,12 +1113,12 @@
   "video": "026",
   "service": "tiktok",
   "dueAt": "2026-11-23T22:45:00.000Z",
-  "updated": "2026-12-15T13:14:21.741Z",
+  "updated": "2026-12-16T12:16:55.087Z",
   "metrics": {
    "Reactions": 2,
    "Comments": 0,
-   "Eng. Rate": 1.22,
-   "Video Views": 164,
+   "Eng. Rate": 1.2,
+   "Video Views": 166,
    "Shares": 0,
    "Reach": 164,
    "Watch Time (min)": 14.1,
@@ -1116,12 +1148,12 @@
   "video": "?",
   "service": "tiktok",
   "dueAt": "2026-11-23T22:45:00.000Z",
-  "updated": "2026-12-15T13:14:21.742Z",
+  "updated": "2026-12-16T12:16:55.087Z",
   "metrics": {
    "Reactions": 0,
    "Comments": 0,
    "Eng. Rate": 0,
-   "Video Views": 172,
+   "Video Views": 173,
    "Shares": 0,
    "Reach": 170,
    "Watch Time (min)": 13.93,
@@ -1259,7 +1291,7 @@
   "video": "010",
   "service": "tiktok",
   "dueAt": "2026-11-23T02:45:00.000Z",
-  "updated": "2026-12-15T13:14:21.742Z",
+  "updated": "2026-12-16T12:16:55.087Z",
   "metrics": {
    "Reactions": 1,
    "Comments": 0,
@@ -1282,7 +1314,7 @@
   "video": "009",
   "service": "tiktok",
   "dueAt": "2026-11-22T02:45:00.000Z",
-  "updated": "2026-12-15T13:14:21.742Z",
+  "updated": "2026-12-16T12:16:55.087Z",
   "metrics": {
    "Reactions": 0,
    "Comments": 0,
@@ -1314,7 +1346,7 @@
   "video": "?",
   "service": "tiktok",
   "dueAt": "2026-11-17T15:44:21.000Z",
-  "updated": "2026-12-15T13:14:21.742Z",
+  "updated": "2026-12-16T12:16:55.087Z",
   "metrics": {
    "Reactions": 0,
    "Comments": 0,
@@ -1373,16 +1405,16 @@
   "video": "020",
   "service": "tiktok",
   "dueAt": "2026-11-21T02:45:00.000Z",
-  "updated": "2026-12-15T13:14:21.742Z",
+  "updated": "2026-12-16T12:16:55.087Z",
   "metrics": {
    "Reactions": 0,
    "Comments": 0,
    "Eng. Rate": 0,
    "Video Views": 158,
    "Shares": 0,
-   "Reach": 157,
+   "Reach": 158,
    "Watch Time (min)": 17.07,
-   "Avg. Watch Time (sec)": 3.05
+   "Avg. Watch Time (sec)": 3.04
   }
  },
  {
@@ -1396,7 +1428,7 @@
   "video": "024",
   "service": "tiktok",
   "dueAt": "2026-11-20T02:45:00.000Z",
-  "updated": "2026-12-15T13:14:21.742Z",
+  "updated": "2026-12-16T12:16:55.087Z",
   "metrics": {
    "Reactions": 0,
    "Comments": 0,
@@ -1419,7 +1451,7 @@
   "video": "008",
   "service": "tiktok",
   "dueAt": "2026-11-19T02:45:00.000Z",
-  "updated": "2026-12-15T13:14:21.742Z",
+  "updated": "2026-12-16T12:16:55.087Z",
   "metrics": {
    "Reactions": 0,
    "Comments": 0,
@@ -1442,7 +1474,7 @@
   "video": "013",
   "service": "tiktok",
   "dueAt": "2026-11-18T02:45:00.000Z",
-  "updated": "2026-12-15T13:14:21.742Z",
+  "updated": "2026-12-16T12:16:55.087Z",
   "metrics": {
    "Reactions": 1,
    "Comments": 0,
@@ -1489,7 +1521,7 @@
   "video": "011",
   "service": "tiktok",
   "dueAt": "2026-11-17T02:45:00.000Z",
-  "updated": "2026-12-15T13:14:21.742Z",
+  "updated": "2026-12-16T12:16:55.087Z",
   "metrics": {
    "Reactions": 1,
    "Comments": 0,
