@@ -1,0 +1,91 @@
+{
+  "id": "065",
+  "kind": "knowledge",
+  "hook_type": "surprise",
+  "persona": true,
+  "topic": "れんこんの保存",
+  "title": "れんこんの保存 乾かすのはNG 3つのコツ",
+  "caption": "あなたはれんこん、そのまま野菜室に入れてた？\nおせち用にれんこんを買って、黒くしてた私\n参考：農畜産業振興機構「今月の野菜 れんこん」\n保存して、あとで見返してね\n#一人暮らし #保存方法 #れんこん #お正月 #知らないと損",
+  "sources": [
+    "農畜産業振興機構 今月の野菜 れんこん（2012年2月）：丸ごとは湿らせた新聞紙で包みビニール袋に入れて野菜室。カットしたものは変色を防ぐためラップでしっかり包み野菜室。切ったそばから酢水に2～3分、酢の濃度は1～2％が目安。切り口は空気に触れて酸化し黒くなる https://vegetable.alic.go.jp/yasaijoho/yasai/1202_yasai1.html"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "lotus root",
+      "fallback": [
+        "renkon",
+        "sliced lotus root"
+      ],
+      "big": [
+        "れんこんは",
+        "乾かさない"
+      ],
+      "mark": "乾かさない",
+      "sub": "3つ目は切ったあとの酢水",
+      "small": "冬はれんこんを買う私",
+      "say": "れんこんは、乾かさないのが正解です"
+    },
+    {
+      "type": "item",
+      "query": "newspaper",
+      "fallback": [
+        "folded newspaper"
+      ],
+      "big": [
+        "湿らせた",
+        "新聞紙で包む"
+      ],
+      "mark": "湿らせた",
+      "sub": "ビニール袋に入れて野菜室",
+      "tag": "その1",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "sliced lotus root",
+      "fallback": [
+        "lotus root slices",
+        "renkon"
+      ],
+      "big": [
+        "切り口は",
+        "ラップで包む"
+      ],
+      "mark": "ラップ",
+      "sub": "空気にふれると黒くなる",
+      "tag": "その2",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "vinegar bowl",
+      "fallback": [
+        "vinegar"
+      ],
+      "big": [
+        "切ったら",
+        "酢水に2〜3分"
+      ],
+      "mark": "酢水",
+      "sub": "酢は1〜2％がめやす",
+      "tag": "その3",
+      "say": "切ったら、酢水ににさんぷん",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "lotus root",
+      "fallback": [
+        "renkon",
+        "sliced lotus root"
+      ],
+      "big": [
+        "れんこんは",
+        "乾かさない"
+      ],
+      "mark": "乾かさない",
+      "sub": "そのまま入れてた人はコメントで『1』"
+    }
+  ]
+}

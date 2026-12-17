@@ -1,0 +1,93 @@
+{
+  "id": "062",
+  "kind": "knowledge",
+  "hook_type": "surprise",
+  "persona": true,
+  "topic": "里芋の保存",
+  "title": "里芋の保存 冷蔵庫に入れるのはNG 3つのコツ",
+  "caption": "あなたは里芋、冷蔵庫に入れてた？\nお正月の煮物に里芋を買って、冷蔵庫で傷ませてた私\n参考：農畜産業振興機構「今月の野菜 さといも」／船橋市\n保存して、あとで見返してね\n#一人暮らし #保存方法 #里芋 #お正月 #知らないと損",
+  "sources": [
+    "農畜産業振興機構 今月の野菜 さといも（2011年1月）：寒さと乾燥が苦手なので冷蔵庫には入れず新聞紙に包んで常温で保存。皮をむいたものは2～3日で使いきる。皮をむいて固めに塩ゆでし水気を取れば冷凍で1カ月程度 https://vegetable.alic.go.jp/yasaijoho/yasai/1101_yasai1.html",
+    "船橋市 今月の旬の素材（サトイモ）：寒さと乾燥に弱く、冷蔵庫に入れると傷みを早める。新聞紙に包んで室温で保存 https://www.city.funabashi.lg.jp/shisetsu/shiminkatsudo/0003/0001/0005/p004357.html"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "taro corms",
+      "fallback": [
+        "satoimo",
+        "taro root"
+      ],
+      "big": [
+        "里芋は",
+        "冷蔵庫NG"
+      ],
+      "mark": "冷蔵庫",
+      "sub": "3つ目は塩ゆでして冷凍",
+      "small": "冬は里芋を買う私",
+      "say": "里芋は、冷蔵庫エヌジーです"
+    },
+    {
+      "type": "item",
+      "query": "newspaper",
+      "fallback": [
+        "folded newspaper"
+      ],
+      "big": [
+        "新聞紙に",
+        "包んで常温"
+      ],
+      "mark": "常温",
+      "sub": "寒さと乾燥が苦手",
+      "tag": "その1",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "peeled taro",
+      "fallback": [
+        "satoimo",
+        "taro root"
+      ],
+      "big": [
+        "皮をむいたら",
+        "2〜3日"
+      ],
+      "mark": "2〜3日",
+      "sub": "傷みが早いので使いきる",
+      "tag": "その2",
+      "say": "皮をむいたら、にさんにちで使いきる",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "boiled taro",
+      "fallback": [
+        "satoimo dish",
+        "nimono"
+      ],
+      "big": [
+        "塩ゆでして",
+        "冷凍"
+      ],
+      "mark": "冷凍",
+      "sub": "水気を取って1か月ほど",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "taro corms",
+      "fallback": [
+        "satoimo",
+        "taro root"
+      ],
+      "big": [
+        "里芋は",
+        "冷蔵庫NG"
+      ],
+      "mark": "冷蔵庫",
+      "sub": "冷蔵庫に入れてた人はコメントで『1』"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "064",
+  "kind": "knowledge",
+  "hook_type": "surprise",
+  "persona": true,
+  "topic": "さつまいもの保存",
+  "title": "さつまいもの保存 袋のままはNG 3つのコツ",
+  "caption": "あなたはさつまいも、買った袋のまま置いてた？\n冬はさつまいもを買って、袋の中で傷ませてた私\n参考：農畜産業振興機構「今月の野菜 さつまいも」\n保存して、あとで見返してね\n#一人暮らし #保存方法 #さつまいも #冬 #知らないと損",
+  "sources": [
+    "農畜産業振興機構 今月の野菜 さつまいも（2008年12月）：低温にとても弱いので冷蔵庫には入れず、新聞紙などでくるんで常温で保存。ポリ袋のまま放置すると蒸れて腐敗の原因になるので袋から出す。切ったものは傷みやすいのでラップをして野菜室 https://vegetable.alic.go.jp/yasaijoho/yasai/0812_yasai1.html"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "sweet potatoes",
+      "fallback": [
+        "sweet potato",
+        "satsumaimo"
+      ],
+      "big": [
+        "さつまいもは",
+        "袋から出す"
+      ],
+      "mark": "袋から",
+      "sub": "3つ目は切ったあとの野菜室",
+      "small": "冬はさつまいもを買う私",
+      "say": "さつまいもは、袋から出すのが正解です"
+    },
+    {
+      "type": "item",
+      "query": "plastic bag",
+      "fallback": [
+        "polythene bag"
+      ],
+      "big": [
+        "ポリ袋のまま",
+        "置かない"
+      ],
+      "mark": "置かない",
+      "sub": "蒸れて腐る原因になる",
+      "tag": "その1",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "newspaper",
+      "fallback": [
+        "folded newspaper"
+      ],
+      "big": [
+        "新聞紙に",
+        "包んで常温"
+      ],
+      "mark": "常温",
+      "sub": "低温に弱いので冷蔵庫はNG",
+      "tag": "その2",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "sliced sweet potato",
+      "fallback": [
+        "cut sweet potato"
+      ],
+      "big": [
+        "切ったら",
+        "野菜室へ"
+      ],
+      "mark": "野菜室",
+      "sub": "ラップで包んで早めに使う",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "sweet potatoes",
+      "fallback": [
+        "sweet potato",
+        "satsumaimo"
+      ],
+      "big": [
+        "さつまいもは",
+        "袋から出す"
+      ],
+      "mark": "袋から",
+      "sub": "袋のままだった人はコメントで『1』"
+    }
+  ]
+}

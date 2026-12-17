@@ -1,0 +1,89 @@
+{
+  "id": "063",
+  "kind": "product",
+  "hook_type": "loss",
+  "persona": true,
+  "topic": "お餅の冷凍",
+  "title": "お餅の冷凍 ラクになる3つの道具",
+  "caption": "あなたはお餅、袋ごと冷凍庫に入れてた？\nお正月のお餅がくっついて、はがせなくなってた私\n保存して、あとで見返してね\n#一人暮らし #冷凍保存 #お餅 #キッチン道具 #お正月",
+  "sources": [
+    "農林水産省 和ごはん（鏡もち）：長期は1個ずつラップに包み冷凍保存袋で冷凍、2～3か月保存できる。凍ったままでも焼ける https://www.maff.go.jp/j/keikaku/syokubunka/culture/wagohan/articles/2301/spe13_01.html"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "kirimochi",
+      "fallback": [
+        "mochi",
+        "japanese rice cake"
+      ],
+      "big": [
+        "お餅の冷凍は",
+        "1個ずつ"
+      ],
+      "mark": "1個ずつ",
+      "sub": "3つ目は焼く時のホイル",
+      "small": "年末にお餅を買う私",
+      "say": "お餅の冷凍は、1個ずつが正解"
+    },
+    {
+      "type": "item",
+      "query": "plastic wrap",
+      "fallback": [
+        "cling film"
+      ],
+      "big": [
+        "小さめ幅の",
+        "ラップ"
+      ],
+      "mark": "小さめ幅",
+      "sub": "1個ずつ包むのにちょうどいい",
+      "tag": "その1",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "freezer bag",
+      "fallback": [
+        "zipper storage bag"
+      ],
+      "big": [
+        "日付が書ける",
+        "冷凍用の袋"
+      ],
+      "mark": "日付",
+      "sub": "2〜3か月で食べきるめやす",
+      "tag": "その2",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "aluminium foil",
+      "fallback": [
+        "aluminum foil roll"
+      ],
+      "big": [
+        "くっつきにくい",
+        "ホイル"
+      ],
+      "mark": "ホイル",
+      "sub": "凍ったままトースターで焼ける",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "kirimochi",
+      "fallback": [
+        "mochi",
+        "japanese rice cake"
+      ],
+      "big": [
+        "お餅の冷凍は",
+        "1個ずつ"
+      ],
+      "mark": "1個ずつ",
+      "sub": "袋ごと入れてた人はコメントで『1』"
+    }
+  ]
+}
