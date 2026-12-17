@@ -1,2 +1,3 @@
-2026-12-17 00:55 UTC (auto)
-動画の投稿なし（09:55、前回 2026-12-14 05:02:04.095370+00:00）
+2026-12-17 06:24 UTC (auto)
+009 投稿OK at://did:plc:f7p3cd3fyuldevbytyks6frz/app.bsky.feed.post/3n4ttsxikvs2n
+009 3行まとめOK
