@@ -32,6 +32,18 @@
   }
  },
  {
+  "video": "059",
+  "service": "youtube",
+  "dueAt": "2026-12-19T04:45:00.000Z",
+  "updated": "2026-12-19T04:46:31.029Z",
+  "metrics": {
+   "Reactions": 0,
+   "Comments": 0,
+   "Eng. Rate": 0,
+   "Video Views": 0
+  }
+ },
+ {
   "video": "058",
   "service": "youtube",
   "dueAt": "2026-12-18T04:30:00.000Z",

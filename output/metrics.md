@@ -2,7 +2,7 @@
 
 比較用（ジャンル変更前の過去投稿 39本の平均）: 再生 430.6、平均視聴秒数 11.2
 新ジャンル TikTok 59本の平均: 再生 116.4、平均視聴秒数 3.2
-新ジャンル YouTube 53本の平均: 再生 541.8（YouTubeは視聴秒数がBufferに来ない）
+新ジャンル YouTube 54本の平均: 再生 531.8（YouTubeは視聴秒数がBufferに来ない）
 
 | 動画 | 媒体 | 投稿日時 | 数字 |
 |---|---|---|---|
@@ -118,6 +118,7 @@
 | 058 年末の一人鍋 大根おろしがラクになる3つの道具 | youtube | 2026-12-18T04:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 212 |
 | 062 里芋の保存 冷蔵庫に入れるのはNG 3つのコツ | tiktok | 2026-12-18T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 0、Shares: 0、Reach: 0、Watch Time (min): 0、Avg. Watch Time (sec): 0 |
 | 063 お餅の冷凍 ラクになる3つの道具 | tiktok | 2026-12-18T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 0、Shares: 0、Reach: 0、Watch Time (min): 0、Avg. Watch Time (sec): 0 |
+| 059 かぼちゃの保存 ワタを取る3つのコツ | youtube | 2026-12-19T04:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 0 |
 
 ## 冒頭の型ごとの平均（TikTok）
 
