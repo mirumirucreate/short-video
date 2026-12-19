@@ -1,23 +1,20 @@
-  search 'glass of milk': 0 usable
-  search 'milk glass': 1 usable
-[0] OK milk glass -> File:Westmoreland Old Quilt milk glass goblets.jpg (CC0)
+  search 'pouring milk': 10 usable
+[0] OK pouring milk -> File:PouringMilk.jpg (Public domain)
   search 'milk carton': 2 usable
 [1] OK milk carton -> File:Several Cartons.jpg (Public domain)
   search 'refrigerator': 0 usable
   search 'fridge': 5 usable
 [2] OK fridge -> File:CerealClingFilmFridge.jpg (CC0)
   search 'glass of milk': 1 usable
-  search 'milk glass': 1 usable
-[3] 写真なし（グラデーション背景にします）
-  search 'milk': 0 usable
-  search 'milk glass': 1 usable
-[4] 写真なし（グラデーション背景にします）
+[3] OK glass of milk -> File:Westmoreland Old Quilt milk glass goblets.jpg (CC0)
+  search 'milk': 4 usable
+[4] OK milk -> File:Flax milk 2.jpg (CC0)
 VOICEVOX: OK
 speaker: 8 ['春日部つむぎ（ノーマル）']
 durations: [2.06, 2.01, 1.92, 1.92, 2.01] total: 9.92
 VOICEVOX: OK
 speaker: 8 ['春日部つむぎ（ノーマル）']
-durations: [2.23, 2.23, 3.02, 2.94, 3.77] total: 14.19
+durations: [2.23, 2.23, 3.05, 2.94, 3.77] total: 14.22
 VOICEVOX: OK
 speaker: 8 ['春日部つむぎ（ノーマル）']
 durations: [2.06, 2.01, 1.92, 1.92, 2.01] total: 9.92
