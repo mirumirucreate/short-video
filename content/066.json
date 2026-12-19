@@ -1,0 +1,90 @@
+{
+  "id": "066",
+  "kind": "knowledge",
+  "hook_type": "surprise",
+  "persona": true,
+  "topic": "おせちの保存",
+  "title": "おせちの保存 出しっぱなしはNG 農水省の3つ",
+  "caption": "あなたはおせち、重箱のまま部屋に置いてた？\nお正月は出しっぱなしで、ちょこちょこ食べてた私\n参考：農林水産省「食中毒予防のポイント」\n保存して、あとで見返してね\n#一人暮らし #おせち #お正月 #保存方法 #知らないと損",
+  "sources": [
+    "農林水産省 食中毒予防のポイント：長時間、室温で放置しない。全部食べられないと思ったら箸を付ける前に別の容器や食器に取り分けてフタやラップをして冷蔵庫へ。保存は浅い容器に小分けして素早く冷やす https://www.maff.go.jp/j/syouan/seisaku/foodpoisoning/point.html",
+    "農林水産省 公式X（おせち）：必要な量のみ調理、消費期限内に食べきる、冷蔵・冷凍が必要な食品は長時間室温に放置しない https://x.com/MAFF_JAPAN/status/1872447306693484696"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "osechi",
+      "fallback": [
+        "osechi ryori",
+        "jubako"
+      ],
+      "big": [
+        "おせちは",
+        "すぐ冷蔵庫"
+      ],
+      "mark": "すぐ",
+      "sub": "3つ目は残った時の入れもの",
+      "small": "お正月はおせちを買う私",
+      "say": "おせちは、すぐ冷蔵庫が正解です"
+    },
+    {
+      "type": "item",
+      "query": "table",
+      "fallback": [
+        "dining table"
+      ],
+      "big": [
+        "冬の部屋でも",
+        "置きっぱなしNG"
+      ],
+      "mark": "置きっぱなし",
+      "sub": "長い時間、室温に置かない",
+      "tag": "その1",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "chopsticks",
+      "fallback": [
+        "plate"
+      ],
+      "big": [
+        "箸をつける前に",
+        "取り分ける"
+      ],
+      "mark": "前に",
+      "sub": "食べない分はラップして冷蔵庫",
+      "tag": "その2",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "food container",
+      "fallback": [
+        "container"
+      ],
+      "big": [
+        "残ったら",
+        "浅い容器へ"
+      ],
+      "mark": "浅い容器",
+      "sub": "小分けにすると早く冷える",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "osechi",
+      "fallback": [
+        "jubako"
+      ],
+      "big": [
+        "おせちは",
+        "すぐ冷蔵庫"
+      ],
+      "mark": "すぐ",
+      "sub": "出しっぱなしだった人はコメントで『1』",
+      "plain_bg": true
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "069",
+  "kind": "knowledge",
+  "hook_type": "regret",
+  "persona": true,
+  "topic": "りんごの保存",
+  "title": "りんごの保存 そのまま置くのはNG 農水省の3つ",
+  "caption": "あなたはりんご、かごに入れて出したまま？\n冬はりんごを買って、シワシワにしてた私\n参考：農林水産省「aff」2018年10月号\n保存して、あとで見返してね\n#一人暮らし #りんご #保存方法 #冬 #知らないと損",
+  "sources": [
+    "農林水産省 aff 2018年10月号：乾燥を防ぐために密封して冷蔵するのが基本。ポリ袋に入れて密封、またはラップで包んで冷蔵庫の野菜室。エチレンガスを出すので硬いキウイなどを一緒に入れると追熟させられる。切ったあとレモン汁に漬けると酸化で変色するのを防げる https://www.maff.go.jp/j/pr/aff/1810/pdf/1810_04.pdf"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "red apples",
+      "fallback": [
+        "apples",
+        "apple fruit"
+      ],
+      "big": [
+        "りんごは",
+        "常温やめた"
+      ],
+      "mark": "やめた",
+      "sub": "3つ目は切ったあとのレモン汁",
+      "small": "冬はりんごを買う私",
+      "say": "りんごは、常温やめました"
+    },
+    {
+      "type": "item",
+      "query": "plastic bag",
+      "fallback": [
+        "polythene bag"
+      ],
+      "big": [
+        "ポリ袋に入れて",
+        "口を閉じる"
+      ],
+      "mark": "閉じる",
+      "sub": "乾燥を防いで野菜室へ",
+      "tag": "その1",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "kiwifruit",
+      "fallback": [
+        "kiwi fruit"
+      ],
+      "big": [
+        "硬いキウイと",
+        "同じ袋へ"
+      ],
+      "mark": "キウイ",
+      "sub": "りんごのガスでキウイが熟す",
+      "tag": "その2"
+    },
+    {
+      "type": "item",
+      "query": "lemon",
+      "fallback": [
+        "lemons"
+      ],
+      "big": [
+        "切ったら",
+        "レモン汁"
+      ],
+      "mark": "レモン汁",
+      "sub": "茶色くなるのを防ぐ",
+      "tag": "その3"
+    },
+    {
+      "type": "end",
+      "query": "red apples",
+      "fallback": [
+        "apples"
+      ],
+      "big": [
+        "りんごは",
+        "袋で野菜室"
+      ],
+      "mark": "野菜室",
+      "sub": "出しっぱなしの人はコメントで『1』",
+      "plain_bg": true
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "068",
+  "kind": "knowledge",
+  "hook_type": "surprise",
+  "persona": true,
+  "topic": "牛乳の保存",
+  "title": "牛乳の保存 開けて期限まで置くのはNG 3つのコツ",
+  "caption": "あなたは牛乳、開けても期限まで飲んでた？\n冬は牛乳が減らなくて、期限だけ見てた私\n参考：日本乳業協会の冊子、乳業メーカーの保存のめやす\n保存して、あとで見返してね\n#一人暮らし #牛乳 #賞味期限 #保存方法 #知らないと損",
+  "sources": [
+    "日本乳業協会 パンフレット：一度開けてしまえば、その日にちは無効。開封後は早めに。容器は空気を通すので他の食品のニオイが移ることがある（キムチ・漬け物・魚など） https://www.nyukyou.jp/asset/pdf/brochure/pamphlet13.pdf",
+    "乳業メーカー 乳製品の賞味期限と保存のめやす：牛乳は10℃以下で保存、開封後は2～3日を目安に。容器に口をつけて飲むと菌が入るのでコップに注ぐ https://www.meiji.co.jp/meiji-shokuiku/know/keep/"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "glass of milk",
+      "fallback": [
+        "milk glass",
+        "milk"
+      ],
+      "big": [
+        "牛乳は",
+        "開けたら3日"
+      ],
+      "mark": "3日",
+      "sub": "3つ目はパックからの飲み方",
+      "small": "冬は牛乳が余る私",
+      "say": "牛乳は、開けたら3日がめやすです"
+    },
+    {
+      "type": "item",
+      "query": "milk carton",
+      "fallback": [
+        "milk"
+      ],
+      "big": [
+        "書いてある期限は",
+        "開ける前の話"
+      ],
+      "mark": "開ける前",
+      "sub": "開けたら2〜3日で飲みきるめやす",
+      "tag": "その1",
+      "say": "書いてある期限は、開ける前の話",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "refrigerator",
+      "fallback": [
+        "fridge"
+      ],
+      "big": [
+        "キムチの横に",
+        "置かない"
+      ],
+      "mark": "置かない",
+      "sub": "紙パックはにおいが移りやすい",
+      "tag": "その2",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "glass of milk",
+      "fallback": [
+        "milk glass"
+      ],
+      "big": [
+        "パックに口を",
+        "つけない"
+      ],
+      "mark": "つけない",
+      "sub": "菌が入るのでコップに注ぐ",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "milk",
+      "fallback": [
+        "milk glass"
+      ],
+      "big": [
+        "牛乳は",
+        "開けたら3日"
+      ],
+      "mark": "3日",
+      "sub": "期限まで飲んでた人はコメントで『1』",
+      "plain_bg": true
+    }
+  ]
+}

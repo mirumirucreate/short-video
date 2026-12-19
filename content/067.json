@@ -1,0 +1,90 @@
+{
+  "id": "067",
+  "kind": "product",
+  "hook_type": "loss",
+  "persona": true,
+  "topic": "食パンの冷凍",
+  "title": "食パンの冷凍 ラクになる3つの道具",
+  "caption": "あなたは食パン、冷蔵庫に入れてた？\n食べきれない食パンを冷蔵庫でパサパサにしてた私\n保存して、あとで見返してね\n#一人暮らし #食パン #冷凍保存 #キッチン道具 #朝ごはん",
+  "sources": [
+    "製パン会社の公式Q&A（ヨムーノの引用）：でんぷんは0～4℃で固くなりパサつきが最も早く進むので、冷蔵庫での保存はおすすめできない https://yomuno.jp/posts/125890",
+    "Panasonic 食パンの冷凍（パン・料理研究家 荻山和也さん監修）：厚みを揃えて切り、1枚ずつラップで包んで冷凍用保存袋へ。金属製トレーで早く凍る。約1カ月保存できる https://panasonic.jp/life/food/110149.html"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "sliced bread",
+      "fallback": [
+        "bread loaf",
+        "white bread"
+      ],
+      "big": [
+        "食パンは",
+        "冷蔵庫NG"
+      ],
+      "mark": "NG",
+      "sub": "3つ目は早く凍らせるトレー",
+      "small": "冬の朝はパンの私",
+      "say": "食パンは、冷蔵庫NGです"
+    },
+    {
+      "type": "item",
+      "query": "bread slicer",
+      "fallback": [
+        "bread knife"
+      ],
+      "big": [
+        "厚みがそろう",
+        "カットガイド"
+      ],
+      "mark": "カットガイド",
+      "sub": "1斤のままより使いやすい",
+      "tag": "その1",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "freezer bag",
+      "fallback": [
+        "zipper storage bag"
+      ],
+      "big": [
+        "におい移りを防ぐ",
+        "冷凍用の袋"
+      ],
+      "mark": "冷凍用",
+      "sub": "1枚ずつラップして入れる",
+      "tag": "その2",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "metal tray",
+      "fallback": [
+        "baking tray"
+      ],
+      "big": [
+        "早く凍る",
+        "金属トレー"
+      ],
+      "mark": "金属トレー",
+      "sub": "重ねずに並べて冷凍庫へ",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "sliced bread",
+      "fallback": [
+        "bread loaf"
+      ],
+      "big": [
+        "食パンは",
+        "冷凍庫へ"
+      ],
+      "mark": "冷凍庫",
+      "sub": "冷蔵庫だった人はコメントで『1』",
+      "plain_bg": true
+    }
+  ]
+}
