@@ -1,18 +1,14 @@
-  search 'red apples': 0 usable
-  search 'apples': 5 usable
-[0] OK apples -> File:Tree with red apples in Barkedal 4.jpg (CC0)
+  search 'Apples (1)': 4 usable
+[0] OK Apples (1) -> File:Tree with red apples in Barkedal 4.jpg (CC0)
   search 'plastic bag': 0 usable
   search 'polythene bag': 6 usable
 [1] OK polythene bag -> File:Monitoring Of Polythene Bag Ban At New Market Dhaka 2024-11-29 (PID-0004912).jpg (Public domain)
-  search 'kiwifruit': 0 usable
-  search 'kiwi fruit': 0 usable
-[2] 写真なし（グラデーション背景にします）
-  search 'lemon': 0 usable
-  search 'lemons': 0 usable
-[3] 写真なし（グラデーション背景にします）
-  search 'red apples': 0 usable
-  search 'apples': 5 usable
-[4] OK apples -> File:Apples (1).jpg (Public domain)
+  search 'kiwifruit': 3 usable
+[2] OK kiwifruit -> File:Kiwifruit with red heart.jpg (CC0)
+  search 'lemon': 1 usable
+[3] OK lemon -> File:Dried lemon slices🍋.jpg (CC0)
+  search 'red apples': 10 usable
+[4] OK red apples -> File:Tree with red apples in Barkedal 3.jpg (CC0)
 VOICEVOX: OK
 speaker: 8 ['春日部つむぎ（ノーマル）']
 durations: [1.9, 1.92, 1.92, 1.92, 2.08] total: 9.74

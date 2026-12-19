@@ -1,3 +1,5 @@
 slide0: File:Tree with red apples in Barkedal 4.jpg / W.carter / CC0 / https://commons.wikimedia.org/wiki/File:Tree_with_red_apples_in_Barkedal_4.jpg
 slide1: File:Monitoring Of Polythene Bag Ban At New Market Dhaka 2024-11-29 (PID-0004912).jpg / Press Information Department / Public domain / https://commons.wikimedia.org/wiki/File:Monitoring_Of_Polythene_Bag_Ban_At_New_Market_Dhaka_2024-11-29_(PID-0004912).jpg
-slide4: File:Apples (1).jpg / Fuzheado (talk) / Public domain / https://commons.wikimedia.org/wiki/File:Apples_(1).jpg
+slide2: File:Kiwifruit with red heart.jpg / Fumikas Sagisavas / CC0 / https://commons.wikimedia.org/wiki/File:Kiwifruit_with_red_heart.jpg
+slide3: File:Dried lemon slices🍋.jpg / Fumikas Sagisavas / CC0 / https://commons.wikimedia.org/wiki/File:Dried_lemon_slices%F0%9F%8D%8B.jpg
+slide4: File:Tree with red apples in Barkedal 3.jpg / W.carter / CC0 / https://commons.wikimedia.org/wiki/File:Tree_with_red_apples_in_Barkedal_3.jpg
