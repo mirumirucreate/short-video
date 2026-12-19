@@ -1,9 +1,4 @@
-066 tiktok url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@bb4382580642301fa90f3e574699cae6fa10063b/output/066.mp4
-066 tiktok 2026-12-20T19:30:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b26264b87352906be05d4cb", "dueAt": "2026-12-20T10:30:00.000Z"}}}}
-warmup 067: HTTP Error 403: Forbidden
-067 tiktok url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@3096df428c765b651e65859e966caf898be18b21/output/067.mp4
-067 tiktok 2026-12-21T07:45:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b26268e87352906be05e888", "dueAt": "2026-12-20T22:45:00.000Z"}}}}
-066 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@bb4382580642301fa90f3e574699cae6fa10063b/output/066_yt.mp4
-066 youtube 2026-12-26T15:30:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b26269126775268ff30919f", "dueAt": "2026-12-26T06:30:00.000Z"}}}}
-067 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@3096df428c765b651e65859e966caf898be18b21/output/067_yt.mp4
-067 youtube 2026-12-27T15:45:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b26269487352906be05e893", "dueAt": "2026-12-27T06:45:00.000Z"}}}}
+068 tiktok url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@a87598da067302b8e5207f3caf9c6ad40c00439c/output/068.mp4
+068 tiktok 2026-12-21T19:30:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b2628a44d1fecd24a900265", "dueAt": "2026-12-21T10:30:00.000Z"}}}}
+069 tiktok url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@241d8f25495d0dc2b973ce1513711e4b00a3da79/output/069.mp4
+069 tiktok 2026-12-22T07:45:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b2628a6b69b913abba98e92", "dueAt": "2026-12-21T22:45:00.000Z"}}}}
