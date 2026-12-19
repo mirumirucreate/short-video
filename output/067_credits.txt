@@ -1,0 +1,5 @@
+slide0: File:Bread slices.jpg / Saral Shots / CC0 / https://commons.wikimedia.org/wiki/File:Bread_slices.jpg
+slide1: File:Brotschneidemaschine-01.JPG / Priwo / Public domain / https://commons.wikimedia.org/wiki/File:Brotschneidemaschine-01.JPG
+slide2: File:2016 USDA Farmers Market (20160916-AMS-LSC-2774).jpg / USDAgov / Public domain / https://commons.wikimedia.org/wiki/File:2016_USDA_Farmers_Market_(20160916-AMS-LSC-2774).jpg
+slide3: File:Polylobed tray Guimet MA7075.jpg / Marie-Lan Nguyen / Public domain / https://commons.wikimedia.org/wiki/File:Polylobed_tray_Guimet_MA7075.jpg
+slide4: File:Bread-breakfast-baguette-sliced (24244220141).jpg / www.Pixel.la Free Stock Photos / CC0 / https://commons.wikimedia.org/wiki/File:Bread-breakfast-baguette-sliced_(24244220141).jpg

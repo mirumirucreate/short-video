@@ -1,0 +1,19 @@
+  search 'sliced bread': 4 usable
+[0] OK sliced bread -> File:Bread slices.jpg (CC0)
+  search 'bread slicer': 2 usable
+[1] OK bread slicer -> File:Brotschneidemaschine-01.JPG (Public domain)
+  search 'freezer bag': 19 usable
+[2] OK freezer bag -> File:2016 USDA Farmers Market (20160916-AMS-LSC-2774).jpg (Public domain)
+  search 'metal tray': 15 usable
+[3] OK metal tray -> File:Polylobed tray Guimet MA7075.jpg (Public domain)
+  search 'sliced bread': 4 usable
+[4] OK sliced bread -> File:Bread-breakfast-baguette-sliced (24244220141).jpg (CC0)
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.93, 1.92, 1.92, 1.92, 2.12] total: 9.81
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.2, 3.17, 3.4, 3.12, 3.87] total: 15.76
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.93, 1.92, 1.92, 1.92, 2.12] total: 9.81
