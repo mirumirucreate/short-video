@@ -1,0 +1,21 @@
+  search 'osechi': 5 usable
+[0] OK osechi -> File:Japanese Osechi.jpg (Public domain)
+  search 'table': 0 usable
+  search 'dining table': 7 usable
+[1] OK dining table -> File:Dining table in Standen House 2024-10-08.jpg (CC0)
+  search 'chopsticks': 0 usable
+  search 'plate': 0 usable
+[2] 写真なし（グラデーション背景にします）
+  search 'food container': 10 usable
+[3] OK food container -> File:A full, clean container from a food retailer.jpg (CC0)
+  search 'osechi': 5 usable
+[4] OK osechi -> File:Osechi 002.jpg (CC0)
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.08, 1.92, 1.92, 1.92, 1.99] total: 9.83
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.25, 3.84, 3.2, 2.93, 3.74] total: 15.96
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.08, 1.92, 1.92, 1.92, 1.99] total: 9.83
