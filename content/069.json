@@ -12,10 +12,10 @@
   "slides": [
     {
       "type": "hook",
-      "query": "red apples",
+      "query": "Apples (1)",
       "fallback": [
-        "apples",
-        "apple fruit"
+        "apples in a bowl",
+        "apples"
       ],
       "big": [
         "りんごは",

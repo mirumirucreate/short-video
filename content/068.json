@@ -13,10 +13,10 @@
   "slides": [
     {
       "type": "hook",
-      "query": "glass of milk",
+      "query": "pouring milk",
       "fallback": [
-        "milk glass",
-        "milk"
+        "bottle of milk",
+        "cup of milk"
       ],
       "big": [
         "牛乳は",
@@ -54,7 +54,7 @@
         "置かない"
       ],
       "mark": "置かない",
-      "sub": "紙パックはにおいが移りやすい",
+      "sub": "容器ごしににおいが移ることも",
       "tag": "その2",
       "plain_bg": true
     },
