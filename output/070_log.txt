@@ -1,0 +1,25 @@
+  search 'kamaboko': 0 usable
+  search 'sliced kamaboko': 0 usable
+  search 'Japanese fish cake': 0 usable
+[0] 写真なし（グラデーション背景にします）
+  search 'refrigerator interior': 0 usable
+  search 'open refrigerator': 0 usable
+[1] 写真なし（グラデーション背景にします）
+  search 'kitchen knife': 0 usable
+  search 'chef knife': 0 usable
+[2] 写真なし（グラデーション背景にします）
+  search 'freezer': 0 usable
+  search 'ice crystals': 4 usable
+[3] OK ice crystals -> File:Snow crystals glittering in strong direct sunlight 42 - wide crop - high contrast.jpg (CC0)
+  search 'kamaboko': 0 usable
+  search 'sliced kamaboko': 0 usable
+[4] 写真なし（グラデーション背景にします）
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.9, 1.92, 1.92, 1.92, 2.01] total: 9.67
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.2, 3.17, 3.35, 2.9, 3.79] total: 15.41
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.9, 1.92, 1.92, 1.92, 2.01] total: 9.67
