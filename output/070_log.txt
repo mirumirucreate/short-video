@@ -1,19 +1,15 @@
-  search 'kamaboko': 0 usable
-  search 'sliced kamaboko': 0 usable
-  search 'Japanese fish cake': 0 usable
-[0] 写真なし（グラデーション背景にします）
-  search 'refrigerator interior': 0 usable
-  search 'open refrigerator': 0 usable
-[1] 写真なし（グラデーション背景にします）
+  search 'Osechi 002': 3 usable
+[0] OK Osechi 002 -> File:Osechi 002.jpg (CC0)
+  search 'refrigerator interior': 5 usable
+[1] OK refrigerator interior -> File:Walk-in Refrigerator, Biltmore House, Biltmore Estate, Asheville, NC (31786574617).jpg (CC0)
   search 'kitchen knife': 0 usable
   search 'chef knife': 0 usable
 [2] 写真なし（グラデーション背景にします）
   search 'freezer': 0 usable
   search 'ice crystals': 4 usable
 [3] OK ice crystals -> File:Snow crystals glittering in strong direct sunlight 42 - wide crop - high contrast.jpg (CC0)
-  search 'kamaboko': 0 usable
-  search 'sliced kamaboko': 0 usable
-[4] 写真なし（グラデーション背景にします）
+  search 'kamaboko': 2 usable
+[4] OK kamaboko -> File:Sasa-Kamaboko 001.jpg (CC0)
 VOICEVOX: OK
 speaker: 8 ['春日部つむぎ（ノーマル）']
 durations: [1.9, 1.92, 1.92, 1.92, 2.01] total: 9.67
