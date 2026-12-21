@@ -1,0 +1,91 @@
+{
+  "id": "073",
+  "kind": "knowledge",
+  "hook_type": "surprise",
+  "persona": true,
+  "topic": "缶詰の保存",
+  "title": "缶詰の保存 開けて何日も置くのはNG 3つのコツ",
+  "caption": "あなたは開けた缶詰、何日くらい置いてる？\n長もちする食べものだから、開けても平気だと思ってた私\n参考：日本缶詰びん詰レトルト食品協会への取材記事（grape）\n保存して、あとで見返してね\n#一人暮らし #缶詰 #保存方法 #ツナ缶 #知らないと損",
+  "sources": [
+    "grape（日本缶詰びん詰レトルト食品協会に取材）：ふたを開けると外から微生物が入り、中身によって腐りやすくなる。ガラスや陶器、プラスチックなどの容器に入れ替えて冷蔵庫へ。冷蔵庫でも保存は2～3日程度。もう少し長く保存する場合は軽く火を通す。内面塗装缶は缶のままでも差し支えない https://grapee.jp/food/food-storage/2089874",
+    "ヨムーノ（マルハニチロの商品別Q&Aを引用）：開封後は早めに。食べきれない場合は別の容器に移して冷蔵庫で保存 https://yomuno.jp/posts/126377"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "open tin can food",
+      "fallback": [
+        "canned tuna",
+        "canned food"
+      ],
+      "big": [
+        "缶詰は",
+        "開けて2〜3日"
+      ],
+      "mark": "2〜3日",
+      "sub": "3つ目はもう少し置きたい時",
+      "small": "冬は缶詰に頼る私",
+      "say": "缶詰は、開けてにさんにちです"
+    },
+    {
+      "type": "item",
+      "query": "glass food container",
+      "fallback": [
+        "glass bowl"
+      ],
+      "big": [
+        "器に移して",
+        "冷蔵庫へ"
+      ],
+      "mark": "器に移して",
+      "sub": "ガラスや陶器の器でいい",
+      "tag": "その1",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "kitchen calendar",
+      "fallback": [
+        "calendar"
+      ],
+      "big": [
+        "2〜3日で",
+        "食べきる"
+      ],
+      "mark": "2〜3日",
+      "sub": "冷蔵庫に入れてもこのくらい",
+      "tag": "その2",
+      "say": "にさんにちで、食べきる",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "frying pan",
+      "fallback": [
+        "saucepan"
+      ],
+      "big": [
+        "まだ置くなら",
+        "軽く加熱"
+      ],
+      "mark": "加熱",
+      "sub": "火を通してからまた冷蔵庫へ",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "canned food",
+      "fallback": [
+        "tin cans"
+      ],
+      "big": [
+        "缶詰は",
+        "開けて2〜3日"
+      ],
+      "mark": "2〜3日",
+      "sub": "置きすぎてた人はコメントで『1』",
+      "plain_bg": true
+    }
+  ]
+}

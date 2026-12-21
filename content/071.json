@@ -1,0 +1,88 @@
+{
+  "id": "071",
+  "kind": "product",
+  "hook_type": "loss",
+  "persona": true,
+  "topic": "ゆで卵の道具",
+  "title": "ゆで卵 ラクになる3つの道具",
+  "caption": "あなたはゆで卵、殻むきで失敗したことある？\n殻に白身がくっついて、ボロボロにしてた私\n保存して、あとで見返してね\n#一人暮らし #ゆで卵 #キッチン道具 #便利グッズ #お弁当",
+  "sources": [
+    "ヨムーノ：卵の穴あけ器、ゆで卵用タイマーの使い方 https://yomuno.jp/posts/75588"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "boiled eggs",
+      "fallback": [
+        "hard boiled eggs",
+        "boiled egg"
+      ],
+      "big": [
+        "ゆで卵は",
+        "先に穴あけ"
+      ],
+      "mark": "穴あけ",
+      "sub": "3つ目は一度で切れるスライサー",
+      "small": "朝にゆで卵を作る私",
+      "say": "ゆで卵は、先に穴あけです"
+    },
+    {
+      "type": "item",
+      "query": "eggs in carton",
+      "fallback": [
+        "chicken eggs"
+      ],
+      "big": [
+        "押すだけの",
+        "穴あけ器"
+      ],
+      "mark": "穴あけ器",
+      "sub": "ゆでる前に丸いほうへ1か所",
+      "tag": "その1"
+    },
+    {
+      "type": "item",
+      "query": "boiling water pot",
+      "fallback": [
+        "saucepan"
+      ],
+      "big": [
+        "色で見える",
+        "ゆで卵タイマー"
+      ],
+      "mark": "タイマー",
+      "sub": "卵といっしょに鍋へ入れる",
+      "tag": "その2",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "egg slicer",
+      "fallback": [
+        "sliced boiled egg"
+      ],
+      "big": [
+        "一度で切れる",
+        "スライサー"
+      ],
+      "mark": "スライサー",
+      "sub": "サンドイッチやサラダに",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "boiled eggs",
+      "fallback": [
+        "boiled egg"
+      ],
+      "big": [
+        "ゆで卵は",
+        "先に穴あけ"
+      ],
+      "mark": "穴あけ",
+      "sub": "殻むきが苦手な人はコメントで『1』",
+      "plain_bg": true
+    }
+  ]
+}

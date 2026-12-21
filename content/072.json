@@ -1,0 +1,90 @@
+{
+  "id": "072",
+  "kind": "knowledge",
+  "hook_type": "surprise",
+  "persona": true,
+  "topic": "豆腐の保存",
+  "title": "豆腐の保存 開けてパックのままはNG 3つのコツ",
+  "caption": "あなたは残った豆腐、パックのまま冷蔵庫に入れてた？\n半分残した豆腐を、いつも忘れてた私\n参考：豆腐メーカー（太子食品工業）のよくある質問\n保存して、あとで見返してね\n#一人暮らし #豆腐 #保存方法 #冬 #知らないと損",
+  "sources": [
+    "太子食品工業 よくある質問：使い切らなかった時は容器に移しかえ、豆腐がかぶるくらいの水（水道水でよい）を入れてフタをし冷蔵庫へ。当日中か翌日までに食べる。水は毎日取りかえる。一度凍結すると元の品質に戻らないため冷風口付近やチルド室は避ける https://www.taishi-food.co.jp/corporate/faq",
+    "アマノフーズ（監修：豆腐マイスター協会理事）：容器に入れて水をひたひたにし、フタをして冷蔵。水は毎日取り替え、面倒なら翌日には使い切る https://www.amanofoods.jp/season/11494/"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "tofu",
+      "fallback": [
+        "silken tofu",
+        "block of tofu"
+      ],
+      "big": [
+        "豆腐は",
+        "開けたら翌日"
+      ],
+      "mark": "翌日",
+      "sub": "3つ目は冷蔵庫の置き場所",
+      "small": "冬は豆腐を半分残す私",
+      "say": "豆腐は、開けたら翌日までです"
+    },
+    {
+      "type": "item",
+      "query": "bowl of water",
+      "fallback": [
+        "water bowl"
+      ],
+      "big": [
+        "容器に移して",
+        "水にひたす"
+      ],
+      "mark": "水",
+      "sub": "かぶるくらいの水道水でいい",
+      "tag": "その1",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "food container",
+      "fallback": [
+        "plastic container"
+      ],
+      "big": [
+        "ふたをして",
+        "翌日までに"
+      ],
+      "mark": "翌日まで",
+      "sub": "水は毎日取りかえる",
+      "tag": "その2",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "refrigerator interior",
+      "fallback": [
+        "open refrigerator"
+      ],
+      "big": [
+        "チルド室には",
+        "入れない"
+      ],
+      "mark": "入れない",
+      "sub": "凍ると元の品質に戻らない",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "tofu",
+      "fallback": [
+        "silken tofu"
+      ],
+      "big": [
+        "豆腐は",
+        "開けたら翌日"
+      ],
+      "mark": "翌日",
+      "sub": "パックのままだった人はコメントで『1』",
+      "plain_bg": true
+    }
+  ]
+}

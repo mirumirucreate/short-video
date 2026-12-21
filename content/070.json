@@ -1,0 +1,89 @@
+{
+  "id": "070",
+  "kind": "knowledge",
+  "hook_type": "surprise",
+  "persona": true,
+  "topic": "かまぼこの保存",
+  "title": "かまぼこの保存 開けて置きっぱなしはNG 3つのコツ",
+  "caption": "あなたはかまぼこ、開けたら何日で食べてる？\nお正月のかまぼこを、いつも余らせてた私\n参考：日本かまぼこ協会「かまぼこQ&A」\n保存して、あとで見返してね\n#一人暮らし #かまぼこ #保存方法 #お正月 #知らないと損",
+  "sources": [
+    "日本かまぼこ協会 かまぼこQ&A：開封後はどんなかまぼこでも保存性が非常に低下する。10℃以下の冷蔵庫で保存し、だいたい2日ぐらいで食べきる。切る前に包丁に熱湯をさっとかけると雑菌がつきにくい。板かま類は家庭の冷凍庫では冷凍できない https://www.nikkama.jp/faq/"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "kamaboko",
+      "fallback": [
+        "sliced kamaboko",
+        "Japanese fish cake"
+      ],
+      "big": [
+        "かまぼこは",
+        "開けたら2日"
+      ],
+      "mark": "2日",
+      "sub": "3つ目は板つきと冷凍庫",
+      "small": "お正月はかまぼこが余る私",
+      "say": "かまぼこは、開けたらふつかです"
+    },
+    {
+      "type": "item",
+      "query": "refrigerator interior",
+      "fallback": [
+        "open refrigerator"
+      ],
+      "big": [
+        "残りはすぐ",
+        "冷蔵庫へ"
+      ],
+      "mark": "冷蔵庫",
+      "sub": "10℃以下で2日が目安",
+      "tag": "その1",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "kitchen knife",
+      "fallback": [
+        "chef knife"
+      ],
+      "big": [
+        "切る前に",
+        "包丁へ熱湯"
+      ],
+      "mark": "熱湯",
+      "sub": "さっとかけると雑菌がつきにくい",
+      "tag": "その2",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "freezer",
+      "fallback": [
+        "ice crystals"
+      ],
+      "big": [
+        "板つきは",
+        "冷凍しない"
+      ],
+      "mark": "冷凍しない",
+      "sub": "家庭の冷凍庫には向かない",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "kamaboko",
+      "fallback": [
+        "sliced kamaboko"
+      ],
+      "big": [
+        "かまぼこは",
+        "開けたら2日"
+      ],
+      "mark": "2日",
+      "sub": "余らせてた人はコメントで『1』",
+      "plain_bg": true
+    }
+  ]
+}
