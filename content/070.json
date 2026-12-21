@@ -12,10 +12,9 @@
   "slides": [
     {
       "type": "hook",
-      "query": "kamaboko",
+      "query": "Osechi 002",
       "fallback": [
-        "sliced kamaboko",
-        "Japanese fish cake"
+        "osechi"
       ],
       "big": [
         "かまぼこは",

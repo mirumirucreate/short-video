@@ -13,10 +13,13 @@
   "slides": [
     {
       "type": "hook",
-      "query": "open tin can food",
+      "query": "canned beans",
       "fallback": [
-        "canned tuna",
-        "canned food"
+        "canned tomatoes",
+        "canned corn",
+        "sardine can",
+        "tin cans",
+        "canned vegetables"
       ],
       "big": [
         "缶詰は",

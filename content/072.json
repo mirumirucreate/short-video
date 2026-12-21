@@ -13,10 +13,11 @@
   "slides": [
     {
       "type": "hook",
-      "query": "tofu",
+      "query": "hiyayakko",
       "fallback": [
-        "silken tofu",
-        "block of tofu"
+        "cold tofu",
+        "agedashi tofu",
+        "miso soup tofu"
       ],
       "big": [
         "豆腐は",
