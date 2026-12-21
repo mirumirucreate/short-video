@@ -1,0 +1,4 @@
+slide0: File:Udon Tofu.jpg / Mantelmoewe / CC0 / https://commons.wikimedia.org/wiki/File:Udon_Tofu.jpg
+slide1: File:Terracotta column-krater (bowl for mixing wine and water) MET DP116935.jpg / Lydos / CC0 / https://commons.wikimedia.org/wiki/File:Terracotta_column-krater_(bowl_for_mixing_wine_and_water)_MET_DP116935.jpg
+slide3: File:Old Refrigerator Sitting Outside with its Doors Open (51103185823).jpg / GlacierNPS / Public domain / https://commons.wikimedia.org/wiki/File:Old_Refrigerator_Sitting_Outside_with_its_Doors_Open_(51103185823).jpg
+slide4: File:Tofu Bi Bim Bap - Korpan.jpg / Andy Li / CC0 / https://commons.wikimedia.org/wiki/File:Tofu_Bi_Bim_Bap_-_Korpan.jpg
