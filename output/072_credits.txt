@@ -1,4 +1,4 @@
-slide0: File:Udon Tofu.jpg / Mantelmoewe / CC0 / https://commons.wikimedia.org/wiki/File:Udon_Tofu.jpg
-slide1: File:Terracotta column-krater (bowl for mixing wine and water) MET DP116935.jpg / Lydos / CC0 / https://commons.wikimedia.org/wiki/File:Terracotta_column-krater_(bowl_for_mixing_wine_and_water)_MET_DP116935.jpg
-slide3: File:Old Refrigerator Sitting Outside with its Doors Open (51103185823).jpg / GlacierNPS / Public domain / https://commons.wikimedia.org/wiki/File:Old_Refrigerator_Sitting_Outside_with_its_Doors_Open_(51103185823).jpg
-slide4: File:Tofu Bi Bim Bap - Korpan.jpg / Andy Li / CC0 / https://commons.wikimedia.org/wiki/File:Tofu_Bi_Bim_Bap_-_Korpan.jpg
+slide0: File:Cauliflower Nanban (v) - Japanese Café an-an 2025-05-18.jpg / Andy Li / CC0 / https://commons.wikimedia.org/wiki/File:Cauliflower_Nanban_(v)_-_Japanese_Caf%C3%A9_an-an_2025-05-18.jpg
+slide2: File:A full, clean container from a food retailer.jpg / PizzaToast / CC0 / https://commons.wikimedia.org/wiki/File:A_full,_clean_container_from_a_food_retailer.jpg
+slide3: File:Walk-in Refrigerator, Biltmore House, Biltmore Estate, Asheville, NC (31786574617).jpg / Warren LeMay from Cincinnati, OH, United States / CC0 / https://commons.wikimedia.org/wiki/File:Walk-in_Refrigerator,_Biltmore_House,_Biltmore_Estate,_Asheville,_NC_(31786574617).jpg
+slide4: File:Udon Tofu.jpg / Mantelmoewe / CC0 / https://commons.wikimedia.org/wiki/File:Udon_Tofu.jpg

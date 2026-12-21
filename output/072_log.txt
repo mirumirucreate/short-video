@@ -1,16 +1,16 @@
+  search 'hiyayakko': 0 usable
+  search 'cold tofu': 2 usable
+[0] OK cold tofu -> File:Cauliflower Nanban (v) - Japanese Café an-an 2025-05-18.jpg (CC0)
+  search 'bowl of water': 0 usable
+  search 'water bowl': 0 usable
+[1] 写真なし（グラデーション背景にします）
+  search 'food container': 11 usable
+[2] OK food container -> File:A full, clean container from a food retailer.jpg (CC0)
+  search 'refrigerator interior': 5 usable
+[3] OK refrigerator interior -> File:Walk-in Refrigerator, Biltmore House, Biltmore Estate, Asheville, NC (31786574617).jpg (CC0)
   search 'tofu': 0 usable
-  search 'silken tofu': 5 usable
-[0] OK silken tofu -> File:Udon Tofu.jpg (CC0)
-  search 'bowl of water': 1 usable
-[1] OK bowl of water -> File:Terracotta column-krater (bowl for mixing wine and water) MET DP116935.jpg (CC0)
-  search 'food container': 0 usable
-  search 'plastic container': 0 usable
-[2] 写真なし（グラデーション背景にします）
-  search 'refrigerator interior': 0 usable
-  search 'open refrigerator': 11 usable
-[3] OK open refrigerator -> File:Old Refrigerator Sitting Outside with its Doors Open (51103185823).jpg (Public domain)
-  search 'tofu': 7 usable
-[4] OK tofu -> File:Tofu Bi Bim Bap - Korpan.jpg (CC0)
+  search 'silken tofu': 3 usable
+[4] OK silken tofu -> File:Udon Tofu.jpg (CC0)
 VOICEVOX: OK
 speaker: 8 ['春日部つむぎ（ノーマル）']
 durations: [1.93, 1.92, 1.92, 1.92, 2.02] total: 9.71
