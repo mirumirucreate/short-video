@@ -1,0 +1,89 @@
+{
+  "id": "077",
+  "kind": "knowledge",
+  "hook_type": "surprise",
+  "persona": true,
+  "topic": "納豆の保存",
+  "title": "納豆の保存 常温で解凍はNG 3つのコツ",
+  "caption": "あなたは納豆、冷凍したことある？\n3パック買って、いつも期限を過ぎてた私\n参考：茨城県産業技術イノベーションセンター研究報告\n保存して、あとで見返してね\n#一人暮らし #納豆 #冷凍保存 #保存方法 #知らないと損",
+  "sources": [
+    "茨城県産業技術イノベーションセンター研究報告 第49号「冷凍期間/解凍条件の違いにおける納豆の特性解析」：冷凍した納豆は水分量にほとんど変化なし。食味は冷凍30日目までは製造直後と同等、90日目で低下。品質変化を抑えるには冷凍期間は最大30日間、解凍は低温解凍が望ましい https://www.itic.pref.ibaraki.jp/publication/doc/research/r2/vol49_17.pdf"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "natto",
+      "fallback": [
+        "natto rice",
+        "fermented soybeans"
+      ],
+      "big": [
+        "納豆は",
+        "すぐ冷凍"
+      ],
+      "mark": "冷凍",
+      "sub": "3つ目は解凍する場所",
+      "small": "冬は納豆を3パック買う私",
+      "say": "納豆は、すぐ冷凍が正解です"
+    },
+    {
+      "type": "item",
+      "query": "freezer",
+      "fallback": [
+        "open freezer"
+      ],
+      "big": [
+        "冷凍しても",
+        "水分は変わらない"
+      ],
+      "mark": "変わらない",
+      "sub": "茨城県の研究より",
+      "tag": "その1",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "calendar",
+      "fallback": [
+        "wall calendar"
+      ],
+      "big": [
+        "冷凍は",
+        "30日まで"
+      ],
+      "mark": "30日",
+      "sub": "90日では味が落ちた",
+      "tag": "その2",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "refrigerator interior",
+      "fallback": [
+        "open refrigerator"
+      ],
+      "big": [
+        "解凍は",
+        "冷蔵庫で"
+      ],
+      "mark": "冷蔵庫",
+      "sub": "常温より低温の解凍がいい",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "natto",
+      "fallback": [
+        "fermented soybeans"
+      ],
+      "big": [
+        "納豆は",
+        "すぐ冷凍"
+      ],
+      "mark": "冷凍",
+      "sub": "冷凍したことない人はコメントで『1』",
+      "plain_bg": true
+    }
+  ]
+}

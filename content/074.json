@@ -1,0 +1,89 @@
+{
+  "id": "074",
+  "kind": "knowledge",
+  "hook_type": "surprise",
+  "persona": true,
+  "topic": "マヨネーズの保存",
+  "title": "マヨネーズの保存 冷蔵庫の吹き出し口はNG 3つのコツ",
+  "caption": "あなたはマヨネーズ、冷蔵庫のどこに置いてる？\nなんとなくドアポケットに入れてた私\n参考：味の素「ピュアセレクト」マヨネーズのQ&A\n保存して、あとで見返してね\n#一人暮らし #マヨネーズ #保存方法 #冷蔵庫 #知らないと損",
+  "sources": [
+    "味の素 ピュアセレクト Q&A：開栓後はキャップをしっかりしめて冷蔵庫で保存。最後までおいしく食べるため野菜室での保存がおすすめ。冷気の吹き出し口など0℃以下になる場所は分離することがあるので避ける。極端な温度変化、日光や照明の光、振動、酸素を避ける https://www.ajinomoto.co.jp/pureselect/qa/"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "mayonnaise",
+      "fallback": [
+        "mayonnaise jar",
+        "mayonnaise bowl"
+      ],
+      "big": [
+        "マヨネーズは",
+        "野菜室へ"
+      ],
+      "mark": "野菜室",
+      "sub": "3つ目は冷蔵庫の置いてはいけない場所",
+      "small": "冬はサラダを作る私",
+      "say": "マヨネーズは、野菜室が正解です"
+    },
+    {
+      "type": "item",
+      "query": "bottle cap",
+      "fallback": [
+        "condiment bottle"
+      ],
+      "big": [
+        "キャップを",
+        "しっかり閉める"
+      ],
+      "mark": "閉める",
+      "sub": "開けたら冷蔵庫で保存",
+      "tag": "その1",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "refrigerator vegetable drawer",
+      "fallback": [
+        "refrigerator crisper drawer"
+      ],
+      "big": [
+        "置き場所は",
+        "野菜室"
+      ],
+      "mark": "野菜室",
+      "sub": "最後までおいしく使える",
+      "tag": "その2",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "refrigerator interior",
+      "fallback": [
+        "open refrigerator"
+      ],
+      "big": [
+        "吹き出し口には",
+        "置かない"
+      ],
+      "mark": "置かない",
+      "sub": "0℃以下で分離することがある",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "mayonnaise",
+      "fallback": [
+        "mayonnaise jar"
+      ],
+      "big": [
+        "マヨネーズは",
+        "野菜室へ"
+      ],
+      "mark": "野菜室",
+      "sub": "ドアポケットだった人はコメントで『1』",
+      "plain_bg": true
+    }
+  ]
+}

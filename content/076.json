@@ -1,0 +1,89 @@
+{
+  "id": "076",
+  "kind": "knowledge",
+  "hook_type": "surprise",
+  "persona": true,
+  "topic": "ヨーグルトの保存",
+  "title": "ヨーグルトの保存 開けて期限まで置くのはNG 3つのコツ",
+  "caption": "あなたは開けたヨーグルト、何日で食べきってる？\n大きいパックを、期限まで少しずつ食べてた私\n参考：明治「ヨーグルト辞典」\n保存して、あとで見返してね\n#一人暮らし #ヨーグルト #保存方法 #冷蔵庫 #知らないと損",
+  "sources": [
+    "明治 ヨーグルト辞典：一度開封したら賞味期限にこだわらず、なるべく早く（2日が目安）食べる。保存は0〜10℃の一般の冷蔵庫が最適。開閉のたびに強く振動するドアポケットには置かない。フタはしっかり閉じる。上に出てくる透明の水分（ホエイ）は食べられる https://www.meiji.co.jp/yogurtlibrary/style/dictionary/"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "yogurt bowl",
+      "fallback": [
+        "plain yogurt",
+        "yogurt"
+      ],
+      "big": [
+        "ヨーグルトは",
+        "開けたら2日"
+      ],
+      "mark": "2日",
+      "sub": "3つ目は上にたまる水",
+      "small": "冬も朝はヨーグルトの私",
+      "say": "ヨーグルトは、開けたら2日です"
+    },
+    {
+      "type": "item",
+      "query": "calendar",
+      "fallback": [
+        "wall calendar"
+      ],
+      "big": [
+        "期限より",
+        "2日で食べる"
+      ],
+      "mark": "2日",
+      "sub": "開けたら賞味期限にこだわらない",
+      "tag": "その1",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "refrigerator door shelf",
+      "fallback": [
+        "refrigerator interior"
+      ],
+      "big": [
+        "ドアポケットに",
+        "置かない"
+      ],
+      "mark": "置かない",
+      "sub": "開け閉めで強くゆれるから",
+      "tag": "その2",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "yogurt",
+      "fallback": [
+        "plain yogurt"
+      ],
+      "big": [
+        "上の水は",
+        "捨てない"
+      ],
+      "mark": "捨てない",
+      "sub": "透明の水分は食べられる",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "yogurt",
+      "fallback": [
+        "plain yogurt"
+      ],
+      "big": [
+        "ヨーグルトは",
+        "開けたら2日"
+      ],
+      "mark": "2日",
+      "sub": "期限まで置いてた人はコメントで『1』",
+      "plain_bg": true
+    }
+  ]
+}

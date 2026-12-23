@@ -1,0 +1,90 @@
+{
+  "id": "075",
+  "kind": "product",
+  "hook_type": "loss",
+  "persona": true,
+  "topic": "ねぎの冷凍",
+  "title": "ねぎの冷凍 ラクになる3つの道具",
+  "caption": "あなたは冷凍したねぎ、カチカチの塊になったことある？\n刻んだねぎを凍らせて、塊にしてた私\n保存して、あとで見返してね\n#一人暮らし #ねぎ #冷凍保存 #キッチン道具 #便利グッズ",
+  "sources": [
+    "ふるなび（ねぎの冷凍保存）：洗ったねぎ・まな板・包丁の水分をしっかりふき取る。切り口の水分もふく。水分が凍ると塊になる。キッチンペーパーを入れた保存容器や袋に入れ、冷凍後30分ほどで振る（2〜3回）とパラパラに。冷凍で約1か月が目安 https://furunavi.jp/discovery/?p=10091"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "chopped green onions",
+      "fallback": [
+        "chopped scallions",
+        "sliced green onion",
+        "scallions"
+      ],
+      "big": [
+        "ねぎの冷凍は",
+        "ふいてから"
+      ],
+      "mark": "ふいてから",
+      "sub": "3つ目は振ってほぐせる容器",
+      "small": "冬はねぎを1本買う私",
+      "say": "ねぎの冷凍は、ふいてからです"
+    },
+    {
+      "type": "item",
+      "query": "kitchen scissors",
+      "fallback": [
+        "scissors"
+      ],
+      "big": [
+        "一度に刻める",
+        "5枚刃のハサミ"
+      ],
+      "mark": "5枚刃",
+      "sub": "まな板を使わずに小口切り",
+      "tag": "その1",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "salad spinner",
+      "fallback": [
+        "salad spinner bowl"
+      ],
+      "big": [
+        "水気を飛ばす",
+        "野菜の水切り器"
+      ],
+      "mark": "水切り器",
+      "sub": "水気が残ると塊になる",
+      "tag": "その2",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "plastic food container",
+      "fallback": [
+        "food container"
+      ],
+      "big": [
+        "振ってほぐせる",
+        "ふた付き容器"
+      ],
+      "mark": "ふた付き",
+      "sub": "ペーパーを敷いて凍る前に振る",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "green onions",
+      "fallback": [
+        "scallions"
+      ],
+      "big": [
+        "ねぎの冷凍は",
+        "ふいてから"
+      ],
+      "mark": "ふいてから",
+      "sub": "塊にしてた人はコメントで『1』",
+      "plain_bg": true
+    }
+  ]
+}
