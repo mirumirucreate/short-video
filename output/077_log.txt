@@ -1,0 +1,20 @@
+  search 'natto': 6 usable
+[0] OK natto -> File:JP 日本 Japan 土特產 納豆 Natto January 2025 R12S 04.jpg (CC0)
+  search 'freezer': 4 usable
+[1] OK freezer -> File:Freezer 1.jpg (CC0)
+  search 'calendar': 3 usable
+[2] OK calendar -> File:Perpetual calendar MET 33451.jpg (CC0)
+  search 'refrigerator interior': 0 usable
+  search 'open refrigerator': 11 usable
+[3] OK open refrigerator -> File:Old Refrigerator Sitting Outside with its Doors Open (51103185823).jpg (Public domain)
+  search 'natto': 6 usable
+[4] OK natto -> File:Purchases limited to one natto product per person.jpeg (CC0)
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.01, 1.92, 1.92, 1.92, 1.91] total: 9.68
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.23, 3.13, 3.04, 3.11, 3.68] total: 15.19
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.01, 1.92, 1.92, 1.92, 1.91] total: 9.68
