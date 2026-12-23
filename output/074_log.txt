@@ -1,0 +1,24 @@
+  search 'mayonnaise': 0 usable
+  search 'mayonnaise jar': 2 usable
+[0] OK mayonnaise jar -> File:48oz Duke's Mayonnaise.jpg (Public domain)
+  search 'bottle cap': 0 usable
+  search 'condiment bottle': 0 usable
+[1] 写真なし（グラデーション背景にします）
+  search 'refrigerator vegetable drawer': 0 usable
+  search 'refrigerator crisper drawer': 0 usable
+[2] 写真なし（グラデーション背景にします）
+  search 'refrigerator interior': 0 usable
+  search 'open refrigerator': 0 usable
+[3] 写真なし（グラデーション背景にします）
+  search 'mayonnaise': 0 usable
+  search 'mayonnaise jar': 2 usable
+[4] OK mayonnaise jar -> File:8oz Duke's Mayo.jpg (Public domain)
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.03, 1.92, 1.92, 1.92, 2.03] total: 9.82
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.22, 2.65, 2.64, 3.18, 3.75] total: 14.44
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.03, 1.92, 1.92, 1.92, 2.03] total: 9.82
