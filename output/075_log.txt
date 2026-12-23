@@ -1,0 +1,25 @@
+  search 'chopped green onions': 0 usable
+  search 'chopped scallions': 0 usable
+  search 'sliced green onion': 0 usable
+  search 'scallions': 6 usable
+[0] OK scallions -> File:Scallions - Massachusetts.jpg (CC0)
+  search 'kitchen scissors': 0 usable
+  search 'scissors': 6 usable
+[1] OK scissors -> File:Scissors above.jpg (CC0)
+  search 'salad spinner': 0 usable
+  search 'salad spinner bowl': 0 usable
+[2] 写真なし（グラデーション背景にします）
+  search 'plastic food container': 10 usable
+[3] OK plastic food container -> File:SZ 深圳 Shenzhen 福田 Futian 金田路 Jintian Road shop 餃子店 dumplings restaurant plastic food boxes April 2026 N13P.jpg (CC0)
+  search 'green onions': 0 usable
+  search 'scallions': 6 usable
+[4] OK scallions -> File:Beijing scallions.jpg (CC0)
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.9, 1.92, 1.92, 1.92, 2.07] total: 9.73
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.2, 3.41, 3.38, 3.2, 3.83] total: 16.02
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.9, 1.92, 1.92, 1.92, 2.07] total: 9.73
