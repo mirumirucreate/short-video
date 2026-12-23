@@ -1,18 +1,15 @@
-  search 'mayonnaise': 0 usable
-  search 'mayonnaise jar': 2 usable
-[0] OK mayonnaise jar -> File:48oz Duke's Mayonnaise.jpg (Public domain)
-  search 'bottle cap': 0 usable
-  search 'condiment bottle': 0 usable
-[1] 写真なし（グラデーション背景にします）
+  search 'mayonnaise': 3 usable
+[0] OK mayonnaise -> File:JFDA mayonnaise.jpg (CC0)
+  search 'bottle cap': 5 usable
+[1] OK bottle cap -> File:Pepsi Number Fever 349 winning bottle cap.jpg (Public domain)
   search 'refrigerator vegetable drawer': 0 usable
-  search 'refrigerator crisper drawer': 0 usable
-[2] 写真なし（グラデーション背景にします）
+  search 'refrigerator crisper drawer': 5 usable
+[2] OK refrigerator crisper drawer -> File:Food Safety - Cut Waste in Refrigerators (20200608-FSIS-LSC-0138).jpg (Public domain)
   search 'refrigerator interior': 0 usable
-  search 'open refrigerator': 0 usable
-[3] 写真なし（グラデーション背景にします）
-  search 'mayonnaise': 0 usable
-  search 'mayonnaise jar': 2 usable
-[4] OK mayonnaise jar -> File:8oz Duke's Mayo.jpg (Public domain)
+  search 'open refrigerator': 11 usable
+[3] OK open refrigerator -> File:Old Refrigerator Sitting Outside with its Doors Open (51103185823).jpg (Public domain)
+  search 'mayonnaise': 3 usable
+[4] OK mayonnaise -> File:Chicken breast and grape tomatoes on rye bread, with garlic mayonnaise - Massachusetts.jpg (CC0)
 VOICEVOX: OK
 speaker: 8 ['春日部つむぎ（ノーマル）']
 durations: [2.03, 1.92, 1.92, 1.92, 2.03] total: 9.82

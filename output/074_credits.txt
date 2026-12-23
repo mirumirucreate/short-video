@@ -1,2 +1,5 @@
-slide0: File:48oz Duke's Mayonnaise.jpg / Cfsauer C. F. Sauer Company / Public domain / https://commons.wikimedia.org/wiki/File:48oz_Duke%27s_Mayonnaise.jpg
-slide4: File:8oz Duke's Mayo.jpg / C. F. Sauer Company / Public domain / https://commons.wikimedia.org/wiki/File:8oz_Duke%27s_Mayo.jpg
+slide0: File:JFDA mayonnaise.jpg / Syced / CC0 / https://commons.wikimedia.org/wiki/File:JFDA_mayonnaise.jpg
+slide1: File:Pepsi Number Fever 349 winning bottle cap.jpg / Interior of bottle cap contains unprotected "mere data" by Philppine copyright law and has no known author. Photograph by Geric Cruz. / Public domain / https://commons.wikimedia.org/wiki/File:Pepsi_Number_Fever_349_winning_bottle_cap.jpg
+slide2: File:Food Safety - Cut Waste in Refrigerators (20200608-FSIS-LSC-0138).jpg / USDAgov / Public domain / https://commons.wikimedia.org/wiki/File:Food_Safety_-_Cut_Waste_in_Refrigerators_(20200608-FSIS-LSC-0138).jpg
+slide3: File:Old Refrigerator Sitting Outside with its Doors Open (51103185823).jpg / GlacierNPS / Public domain / https://commons.wikimedia.org/wiki/File:Old_Refrigerator_Sitting_Outside_with_its_Doors_Open_(51103185823).jpg
+slide4: File:Chicken breast and grape tomatoes on rye bread, with garlic mayonnaise - Massachusetts.jpg / Daderot / CC0 / https://commons.wikimedia.org/wiki/File:Chicken_breast_and_grape_tomatoes_on_rye_bread,_with_garlic_mayonnaise_-_Massachusetts.jpg
