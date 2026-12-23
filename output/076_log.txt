@@ -1,0 +1,23 @@
+  search 'yogurt bowl': 0 usable
+  search 'plain yogurt': 3 usable
+[0] OK plain yogurt -> File:Yoghurt and spoon.jpg (CC0)
+  search 'calendar': 0 usable
+  search 'wall calendar': 0 usable
+[1] 写真なし（グラデーション背景にします）
+  search 'refrigerator door shelf': 19 usable
+[2] OK refrigerator door shelf -> File:Food Safety - Cut Waste in Refrigerators (20200608-FSIS-LSC-0211).jpg (Public domain)
+  search 'yogurt': 0 usable
+  search 'plain yogurt': 3 usable
+[3] OK plain yogurt -> File:Plain Yogurt.jpg (CC0)
+  search 'yogurt': 1 usable
+  search 'plain yogurt': 3 usable
+[4] OK plain yogurt -> File:Yogurt (1).jpg (Public domain)
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.9, 1.92, 1.92, 1.92, 2.06] total: 9.72
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.2, 3.06, 2.7, 2.65, 3.82] total: 14.43
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.9, 1.92, 1.92, 1.92, 2.06] total: 9.72
