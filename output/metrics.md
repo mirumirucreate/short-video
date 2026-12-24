@@ -1,7 +1,7 @@
 # 投稿の数字（自動更新）
 
 比較用（ジャンル変更前の過去投稿 39本の平均）: 再生 431.0、平均視聴秒数 11.2
-新ジャンル TikTok 67本の平均: 再生 136.4、平均視聴秒数 3.0
+新ジャンル TikTok 69本の平均: 再生 132.4、平均視聴秒数 3.0
 新ジャンル YouTube 58本の平均: 再生 534.5（YouTubeは視聴秒数がBufferに来ない）
 
 | 動画 | 媒体 | 投稿日時 | 数字 |
@@ -131,6 +131,8 @@
 | 070 かまぼこの保存 開けて置きっぱなしはNG 3つのコツ | tiktok | 2026-12-22T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 217、Shares: 0、Reach: 0、Watch Time (min): 42.05、Avg. Watch Time (sec): 6.02 |
 | 071 ゆで卵 ラクになる3つの道具 | tiktok | 2026-12-22T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 86、Shares: 0、Reach: 0、Watch Time (min): 8.4、Avg. Watch Time (sec): 3.73 |
 | 063 お餅の冷凍 ラクになる3つの道具 | youtube | 2026-12-23T05:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 0 |
+| 072 豆腐の保存 開けてパックのままはNG 3つのコツ | tiktok | 2026-12-23T10:30:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 0、Shares: 0、Reach: 0、Watch Time (min): 0、Avg. Watch Time (sec): 0 |
+| 073 缶詰の保存 開けて何日も置くのはNG 3つのコツ | tiktok | 2026-12-23T22:45:00.000Z | Reactions: 0、Comments: 0、Eng. Rate: 0、Video Views: 0、Shares: 0、Reach: 0、Watch Time (min): 0、Avg. Watch Time (sec): 0 |
 
 ## 冒頭の型ごとの平均（TikTok）
 
@@ -140,4 +142,4 @@
 | question | 3 | 120.0 | 1.8 |
 | regret | 10 | 131.7 | 2.7 |
 | result | 13 | 110.9 | 2.3 |
-| surprise | 17 | 182.9 | 3.3 |
+| surprise | 19 | 163.6 | 3.3 |
