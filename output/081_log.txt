@@ -1,0 +1,20 @@
+  search 'okonomiyaki': 0 usable
+  search 'Japanese okonomiyaki': 2 usable
+[0] OK Japanese okonomiyaki -> File:Okonomiyaki, seafood - Massachusetts.jpg (CC0)
+  search 'flour': 0 usable
+[1] 写真なし（グラデーション背景にします）
+  search 'refrigerator': 0 usable
+[2] 写真なし（グラデーション背景にします）
+  search 'pancake mix': 0 usable
+[3] 写真なし（グラデーション背景にします）
+  search 'okonomiyaki': 3 usable
+[4] OK okonomiyaki -> File:Okonomiyaki 008.jpg (CC0)
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.98, 1.92, 1.92, 1.92, 2.34] total: 10.08
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.2, 3.02, 3.09, 3.31, 4.13] total: 15.75
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.98, 1.92, 1.92, 1.92, 2.34] total: 10.08
