@@ -1,4 +1,4 @@
+slide0: File:Omurice with Demi-glace Sause in Osaka, Japan.jpg / 高砂の浦 / CC0 / https://commons.wikimedia.org/wiki/File:Omurice_with_Demi-glace_Sause_in_Osaka,_Japan.jpg
 slide1: File:Heinz Tomato Ketchup, Canada (front), 2026-02-19.jpg / Chris Woodrich / Public domain / https://commons.wikimedia.org/wiki/File:Heinz_Tomato_Ketchup,_Canada_(front),_2026-02-19.jpg
 slide2: File:Heinz Tomato Ketchup, Canada (rear), 2026-02-19.jpg / Chris Woodrich / Public domain / https://commons.wikimedia.org/wiki/File:Heinz_Tomato_Ketchup,_Canada_(rear),_2026-02-19.jpg
-slide3: File:Perpetual calendar MET 33451.jpg /  / CC0 / https://commons.wikimedia.org/wiki/File:Perpetual_calendar_MET_33451.jpg
-slide4: File:Tomato sauce - Stew.jpg / Adesolive / CC0 / https://commons.wikimedia.org/wiki/File:Tomato_sauce_-_Stew.jpg
+slide4: File:Curry ketchup.jpg / RudolfSchreier / CC0 / https://commons.wikimedia.org/wiki/File:Curry_ketchup.jpg

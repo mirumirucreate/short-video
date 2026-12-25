@@ -1,19 +1,13 @@
-  search 'ketchup bowl': 0 usable
-  search 'french fries ketchup': 0 usable
-  search 'tomato ketchup': 0 usable
-  search 'tomato sauce': 0 usable
-[0] 写真なし（グラデーション背景にします）
+  search 'omurice': 2 usable
+[0] OK omurice -> File:Omurice with Demi-glace Sause in Osaka, Japan.jpg (CC0)
   search 'ketchup': 4 usable
 [1] OK ketchup -> File:Heinz Tomato Ketchup, Canada (front), 2026-02-19.jpg (Public domain)
   search 'ketchup': 4 usable
 [2] OK ketchup -> File:Heinz Tomato Ketchup, Canada (rear), 2026-02-19.jpg (Public domain)
-  search 'calendar': 3 usable
-[3] OK calendar -> File:Perpetual calendar MET 33451.jpg (CC0)
-  search 'ketchup bowl': 0 usable
-  search 'french fries ketchup': 0 usable
-  search 'tomato ketchup': 0 usable
-  search 'tomato sauce': 4 usable
-[4] OK tomato sauce -> File:Tomato sauce - Stew.jpg (CC0)
+  search 'calendar': 0 usable
+[3] 写真なし（グラデーション背景にします）
+  search 'ketchup bowl': 1 usable
+[4] OK ketchup bowl -> File:Curry ketchup.jpg (CC0)
 VOICEVOX: OK
 speaker: 8 ['春日部つむぎ（ノーマル）']
 durations: [2.16, 1.92, 1.92, 1.92, 2.0] total: 9.92
