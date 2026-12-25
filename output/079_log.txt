@@ -1,0 +1,19 @@
+  search 'sliced raw beef': 24 usable
+[0] OK sliced raw beef -> File:SZ 深圳 Shenzhen 福田 Futian 皇庭廣場 Wongtee Plaza shop 漢陽廷自助烤肉 Hayaco Barbecue Restaurant raw beef n pork slices September 2025 N13P 02.jpg (CC0)
+  search 'parchment paper': 0 usable
+[1] 写真なし（グラデーション背景にします）
+  search 'metal tray': 0 usable
+[2] 写真なし（グラデーション背景にします）
+  search 'label': 0 usable
+[3] 写真なし（グラデーション背景にします）
+  search 'sliced raw beef': 24 usable
+[4] OK sliced raw beef -> File:SZ 深圳 Shenzhen 福田 Futian 皇庭廣場 Wongtee Plaza shop 漢陽廷自助烤肉 Hayaco Barbecue Restaurant raw beef n pork slices September 2025 N13P 03.jpg (CC0)
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.99, 1.92, 1.92, 1.92, 2.29] total: 10.04
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.2, 3.72, 3.28, 4.39, 4.02] total: 17.61
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.99, 1.92, 1.92, 1.92, 2.29] total: 10.04
