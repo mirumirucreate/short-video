@@ -1,0 +1,25 @@
+  search 'ketchup bowl': 0 usable
+  search 'french fries ketchup': 0 usable
+  search 'tomato ketchup': 0 usable
+  search 'tomato sauce': 0 usable
+[0] 写真なし（グラデーション背景にします）
+  search 'ketchup': 4 usable
+[1] OK ketchup -> File:Heinz Tomato Ketchup, Canada (front), 2026-02-19.jpg (Public domain)
+  search 'ketchup': 4 usable
+[2] OK ketchup -> File:Heinz Tomato Ketchup, Canada (rear), 2026-02-19.jpg (Public domain)
+  search 'calendar': 3 usable
+[3] OK calendar -> File:Perpetual calendar MET 33451.jpg (CC0)
+  search 'ketchup bowl': 0 usable
+  search 'french fries ketchup': 0 usable
+  search 'tomato ketchup': 0 usable
+  search 'tomato sauce': 4 usable
+[4] OK tomato sauce -> File:Tomato sauce - Stew.jpg (CC0)
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.16, 1.92, 1.92, 1.92, 2.0] total: 9.92
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.43, 2.86, 3.18, 2.33, 3.73] total: 14.53
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.16, 1.92, 1.92, 1.92, 2.0] total: 9.92
