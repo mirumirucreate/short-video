@@ -1,1 +1,2 @@
-
+072 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@33a5c959761ff48352a804d37b90144f68dff121/output/072_yt.mp4
+072 youtube 2027-01-01T17:00:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b2dca946a8dfd2bf7961492", "dueAt": "2027-01-01T08:00:00.000Z"}}}}
