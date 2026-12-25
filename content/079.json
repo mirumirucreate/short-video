@@ -13,11 +13,11 @@
   "slides": [
     {
       "type": "hook",
-      "query": "sliced raw beef",
+      "query": "raw steak",
       "fallback": [
-        "raw pork slices",
-        "raw beef",
-        "raw meat"
+        "ground beef",
+        "uncooked beef",
+        "raw pork"
       ],
       "big": [
         "お肉の冷凍は",
@@ -62,7 +62,7 @@
         "日付を書ける",
         "ラベルシール"
       ],
-      "mark": "ラベル",
+      "mark": "ラベルシール",
       "sub": "薄切りは1か月、ひき肉は2〜3週間",
       "tag": "その3",
       "plain_bg": true

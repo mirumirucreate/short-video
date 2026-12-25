@@ -13,11 +13,11 @@
   "slides": [
     {
       "type": "hook",
-      "query": "ketchup bowl",
+      "query": "omurice",
       "fallback": [
-        "french fries ketchup",
-        "tomato ketchup",
-        "tomato sauce"
+        "omelette plate",
+        "omelette",
+        "french fries"
       ],
       "big": [
         "ケチャップは",
