@@ -1,14 +1,16 @@
-  search 'raw steak': 0 usable
-  search 'ground beef': 11 usable
-[0] OK ground beef -> File:Ground beef, roasted broccoli, green beans, and cherry tomatoes - Massachusetts.jpg (CC0)
-  search 'parchment paper': 1 usable
-[1] OK parchment paper -> File:Chicken breast, mushrooms, and vegetables, baked in parchment paper - Massachusetts.jpg (CC0)
-  search 'metal tray': 15 usable
-[2] OK metal tray -> File:Polylobed tray Guimet MA7075.jpg (Public domain)
+  search 'raw steak': 1 usable
+[0] OK raw steak -> File:Steak and Herbs (Unsplash).jpg (CC0)
+  search 'parchment paper': 0 usable
+[1] 写真なし（グラデーション背景にします）
+  search 'metal tray': 0 usable
+[2] 写真なし（グラデーション背景にします）
   search 'label': 0 usable
 [3] 写真なし（グラデーション背景にします）
-  search 'sliced raw beef': 24 usable
-[4] OK sliced raw beef -> File:SZ 深圳 Shenzhen 福田 Futian 皇庭廣場 Wongtee Plaza shop 漢陽廷自助烤肉 Hayaco Barbecue Restaurant raw beef n pork slices September 2025 N13P 02.jpg (CC0)
+  search 'sliced raw beef': 0 usable
+  search 'raw pork slices': 0 usable
+  search 'raw beef': 0 usable
+  search 'raw meat': 0 usable
+[4] 写真なし（グラデーション背景にします）
 VOICEVOX: OK
 speaker: 8 ['春日部つむぎ（ノーマル）']
 durations: [1.99, 1.92, 1.92, 1.92, 2.29] total: 10.04
