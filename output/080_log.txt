@@ -1,0 +1,21 @@
+  search 'honey jar': 0 usable
+  search 'honey dipper': 0 usable
+  search 'honey': 21 usable
+[0] OK honey -> File:Runny hunny.jpg (Public domain)
+  search 'kitchen shelf': 0 usable
+[1] 写真なし（グラデーション背景にします）
+  search 'honey': 21 usable
+[2] OK honey -> File:European honey bee extracts nectar.jpg (Public domain)
+  search 'pot of water': 0 usable
+[3] 写真なし（グラデーション背景にします）
+  search 'honey jar': 3 usable
+[4] OK honey jar -> File:Antiguan honey products at an exhibition in Saint Lucia.jpg (Public domain)
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.97, 1.92, 1.92, 1.92, 2.26] total: 9.99
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.2, 3.97, 3.12, 3.65, 3.98] total: 16.92
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.97, 1.92, 1.92, 1.92, 2.26] total: 9.99
