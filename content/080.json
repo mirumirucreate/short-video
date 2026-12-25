@@ -1,0 +1,86 @@
+{
+  "id": "080",
+  "kind": "knowledge",
+  "hook_type": "surprise",
+  "persona": true,
+  "topic": "はちみつの保存",
+  "title": "はちみつの保存 冷蔵庫に入れるのはNG 3つのコツ",
+  "caption": "あなたははちみつ、冷蔵庫に入れてた？\n白く固まって、出てこなくなってた私\n参考：千葉県「はちみつ」、コープこうべ\n※はちみつは1歳未満の赤ちゃんには与えないでください（厚生労働省）\n保存して、あとで見返してね\n#一人暮らし #はちみつ #保存方法 #冬 #知らないと損",
+  "sources": [
+    "千葉県：直射日光を避け、常温で保存。結晶しても品質にはまったく影響はない。結晶が起こるのは5度から14度くらい。ビンのフタをゆるめてビンごと水の中に入れ、少しずつ熱を加える。熱をかけすぎない https://www.pref.chiba.lg.jp/ryuhan/pbmgm/zukan/tamago/hachimitsu.html",
+    "コープこうべ 商品検査：結晶化しても品質に問題なし。容器のまま水を張った鍋に入れ、50〜60℃程度で温めて溶かす https://kensa.coop-kobe.net/naruhodo009.pdf",
+    "厚生労働省：ハチミツを与えるのは1歳を過ぎてから https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000161461.html"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "honey jar",
+      "fallback": [
+        "honey dipper",
+        "honey"
+      ],
+      "big": [
+        "はちみつは",
+        "冷蔵庫NG"
+      ],
+      "mark": "NG",
+      "sub": "3つ目は固まった時の溶かし方",
+      "small": "冬ははちみつが固まる私",
+      "say": "はちみつは、冷蔵庫NGです"
+    },
+    {
+      "type": "item",
+      "query": "kitchen shelf",
+      "fallback": [],
+      "big": [
+        "日の当たらない",
+        "常温に置く"
+      ],
+      "mark": "常温",
+      "sub": "5〜14℃くらいで固まりやすい",
+      "tag": "その1",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "honey",
+      "fallback": [],
+      "big": [
+        "白く固まっても",
+        "捨てない"
+      ],
+      "mark": "捨てない",
+      "sub": "結晶しても品質は変わらない",
+      "tag": "その2",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "pot of water",
+      "fallback": [],
+      "big": [
+        "ビンごと水から",
+        "ゆっくり温める"
+      ],
+      "mark": "ゆっくり",
+      "sub": "ふたをゆるめて、熱くしすぎない",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "honey jar",
+      "fallback": [
+        "honey dipper",
+        "honey"
+      ],
+      "big": [
+        "はちみつは",
+        "冷蔵庫NG"
+      ],
+      "mark": "NG",
+      "sub": "冷蔵庫だった人はコメントで『1』",
+      "plain_bg": true
+    }
+  ]
+}

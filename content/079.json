@@ -1,0 +1,87 @@
+{
+  "id": "079",
+  "kind": "product",
+  "hook_type": "loss",
+  "persona": true,
+  "topic": "お肉の冷凍",
+  "title": "お肉の冷凍 ラクになる3つの道具",
+  "caption": "あなたはお肉、買ったパックのまま冷凍してた？\nカチカチの塊にして、使う時に困ってた私\n保存して、あとで見返してね\n#一人暮らし #お肉 #冷凍保存 #キッチン道具 #便利グッズ",
+  "sources": [
+    "DELISH KITCHEN 肉の冷凍保存：購入時のトレイのままの冷凍は避ける（冷気を通しにくく空気も入りやすい）。金属製のトレイに乗せると早く冷凍しやすい。冷凍日を書いておくと安心。目安は鶏・豚・牛1ヶ月、ひき肉2〜3週間 https://delishkitchen.tv/articles/1878",
+    "日立の家電品：薄切り肉はクッキングシートまたはラップの上に数枚ずつ、重ならないようにはさんで包み、冷凍用ポリ袋へ https://kadenfan.hitachi.co.jp/support/rei/q_a/a140.html"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "sliced raw beef",
+      "fallback": [
+        "raw pork slices",
+        "raw beef",
+        "raw meat"
+      ],
+      "big": [
+        "お肉の冷凍は",
+        "パックNG"
+      ],
+      "mark": "NG",
+      "sub": "3つ目は冷凍庫で迷わないシール",
+      "small": "年末にお肉をまとめ買いする私",
+      "say": "お肉の冷凍は、パックNGです"
+    },
+    {
+      "type": "item",
+      "query": "parchment paper",
+      "fallback": [],
+      "big": [
+        "1枚ずつはがせる",
+        "クッキングシート"
+      ],
+      "mark": "クッキングシート",
+      "sub": "薄切り肉の間にはさむだけ",
+      "tag": "その1",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "metal tray",
+      "fallback": [],
+      "big": [
+        "早く凍る",
+        "金属トレー"
+      ],
+      "mark": "金属トレー",
+      "sub": "買ったパックは冷気を通しにくい",
+      "tag": "その2",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "label",
+      "fallback": [],
+      "big": [
+        "日付を書ける",
+        "ラベルシール"
+      ],
+      "mark": "ラベル",
+      "sub": "薄切りは1か月、ひき肉は2〜3週間",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "sliced raw beef",
+      "fallback": [
+        "raw pork slices",
+        "raw beef",
+        "raw meat"
+      ],
+      "big": [
+        "お肉の冷凍は",
+        "パックNG"
+      ],
+      "mark": "NG",
+      "sub": "パックのままだった人はコメントで『1』",
+      "plain_bg": true
+    }
+  ]
+}

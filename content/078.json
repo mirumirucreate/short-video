@@ -1,0 +1,87 @@
+{
+  "id": "078",
+  "kind": "knowledge",
+  "hook_type": "surprise",
+  "persona": true,
+  "topic": "ケチャップの保存",
+  "title": "ケチャップの保存 逆さに置くのはNG 3つのコツ",
+  "caption": "あなたはケチャップ、逆さに立ててた？\n出やすいように、いつも逆さにしてた私\n参考：カゴメ・キッコーマンのよくある質問\n保存して、あとで見返してね\n#一人暮らし #ケチャップ #保存方法 #冷蔵庫 #知らないと損",
+  "sources": [
+    "カゴメ よくある質問（ヨムーノの引用）：逆さに保管すると液体部分が漏れ出ることがあるので、開封後はキャップを上にして保管。冷蔵庫に入れる時に中の空気をしっかり抜くと分離を防げる https://yomuno.jp/posts/120566",
+    "キッコーマン よくある質問（ヨムーノの引用）：デルモンテ トマトケチャップは開栓後は逆さまにせずキャップを上に。出た水分はトマトの水分で品質に問題なし https://yomuno.jp/posts/144384 ／開栓後の使用期間の目安は約1ヶ月 https://yomuno.jp/posts/122291"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "ketchup bowl",
+      "fallback": [
+        "french fries ketchup",
+        "tomato ketchup",
+        "tomato sauce"
+      ],
+      "big": [
+        "ケチャップは",
+        "逆さにしない"
+      ],
+      "mark": "しない",
+      "sub": "3つ目は開けてからの日数",
+      "small": "冬はオムライスを作る私",
+      "say": "ケチャップは、逆さにしないのが正解です"
+    },
+    {
+      "type": "item",
+      "query": "ketchup",
+      "fallback": [],
+      "big": [
+        "キャップを",
+        "上にして置く"
+      ],
+      "mark": "上",
+      "sub": "逆さは液もれすることがある",
+      "tag": "その1",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "ketchup",
+      "fallback": [],
+      "big": [
+        "空気を抜いて",
+        "冷蔵庫へ"
+      ],
+      "mark": "空気を抜いて",
+      "sub": "水っぽく分かれるのを防げる",
+      "tag": "その2",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "calendar",
+      "fallback": [],
+      "big": [
+        "開けたら",
+        "約1か月"
+      ],
+      "mark": "1か月",
+      "sub": "使い切る目安",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "ketchup bowl",
+      "fallback": [
+        "french fries ketchup",
+        "tomato ketchup",
+        "tomato sauce"
+      ],
+      "big": [
+        "ケチャップは",
+        "逆さにしない"
+      ],
+      "mark": "しない",
+      "sub": "逆さだった人はコメントで『1』",
+      "plain_bg": true
+    }
+  ]
+}

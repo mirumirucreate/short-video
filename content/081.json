@@ -1,0 +1,84 @@
+{
+  "id": "081",
+  "kind": "knowledge",
+  "hook_type": "regret",
+  "persona": true,
+  "topic": "お好み焼き粉の保存",
+  "title": "お好み焼き粉の保存 輪ゴムで常温はNG 3つのコツ",
+  "caption": "あなたは残った粉、輪ゴムでとめて棚に置いてた？\n使いかけの粉を、何か月も棚に置いてた私\n参考：東京都 食品安全FAQ\n保存して、あとで見返してね\n#一人暮らし #お好み焼き #保存方法 #冷蔵庫 #知らないと損",
+  "sources": [
+    "東京都保健医療局 食品安全FAQ：お好み焼き粉やホットケーキミックスなどは開封後なるべく早めに使い切る。残った時はダニの繁殖を防ぐため冷蔵庫で保存し、冷蔵庫でも早めに使い切る。輪ゴム・クリップで閉じたものや密閉容器からもダニが検出された報告がある。わずかな隙間があれば侵入できる https://www.hokeniryo.metro.tokyo.lg.jp/anzen/anzen/food_faq/sonota/sonota15"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "okonomiyaki",
+      "fallback": [
+        "Japanese okonomiyaki",
+        "pancakes"
+      ],
+      "big": [
+        "お好み焼き粉は",
+        "常温やめた"
+      ],
+      "mark": "やめた",
+      "sub": "3つ目はホットケーキの粉の話",
+      "small": "冬は粉ものを作る私",
+      "say": "お好み焼き粉は、常温やめました"
+    },
+    {
+      "type": "item",
+      "query": "flour",
+      "fallback": [],
+      "big": [
+        "輪ゴムどめは",
+        "すき間がある"
+      ],
+      "mark": "すき間",
+      "sub": "小さなダニが入ることがある",
+      "tag": "その1",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "refrigerator",
+      "fallback": [],
+      "big": [
+        "残った粉は",
+        "冷蔵庫へ"
+      ],
+      "mark": "冷蔵庫",
+      "sub": "ダニが増えるのを防ぐため",
+      "tag": "その2",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "pancake mix",
+      "fallback": [],
+      "big": [
+        "ホットケーキの",
+        "粉も同じ"
+      ],
+      "mark": "同じ",
+      "sub": "冷蔵庫でも早めに使い切る",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "okonomiyaki",
+      "fallback": [
+        "Japanese okonomiyaki",
+        "pancakes"
+      ],
+      "big": [
+        "お好み焼き粉は",
+        "冷蔵庫へ"
+      ],
+      "mark": "冷蔵庫",
+      "sub": "棚に置いてた人はコメントで『1』",
+      "plain_bg": true
+    }
+  ]
+}
