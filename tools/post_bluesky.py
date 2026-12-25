@@ -210,11 +210,12 @@ def auto():
     jst = dt.datetime.now(dt.timezone(dt.timedelta(hours=9)))
     state = load_state()
     last = max((dt.datetime.fromisoformat(h["at"]) for h in state["history"]), default=None)
-    in_slot = 12 <= jst.hour < 16 or 20 <= jst.hour < 24
-    if in_slot and (last is None or dt.datetime.now(dt.timezone.utc) - last > dt.timedelta(hours=5)):
+    today = sum(dt.datetime.fromisoformat(h["at"]).astimezone(jst.tzinfo).date() == jst.date() for h in state["history"])
+    in_slot = 8 <= jst.hour < 24
+    if in_slot and today < 2 and (last is None or dt.datetime.now(dt.timezone.utc) - last > dt.timedelta(hours=5)):
         post_video()
     else:
-        log(f"動画の投稿なし（{jst:%H:%M}、前回 {last}）")
+        log(f"動画の投稿なし（{jst:%H:%M}、今日{today}本、前回 {last}）")
     week = jst.strftime("%G-W%V")
     state = load_state()
     if jst.weekday() == 6 and jst.hour >= 20 and state.get("weekly_done") != week:

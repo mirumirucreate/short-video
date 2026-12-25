@@ -1,7 +1,7 @@
 name: post-to-bluesky
 on:
   schedule:
-    - cron: "17 * * * *"    # 1時間ごとに確認。投稿は 12〜16時・20〜24時に1本ずつ、日曜20時以降に今週のまとめ
+    - cron: "17 * * * *"    # 1時間ごとに確認。投稿は 8〜24時に1日2本まで（5時間以上あける）、日曜20時以降に今週のまとめ
   push:
     paths: ["bluesky_pin.txt", "bluesky_now.txt"]   # 自己紹介の固定（1回）／今すぐ確認
   workflow_dispatch:
