@@ -1,1 +1,3 @@
-
+slide0: File:Miso soup - Massachusetts.jpg / Daderot / CC0 / https://commons.wikimedia.org/wiki/File:Miso_soup_-_Massachusetts.jpg
+slide1: File:Freezer 1.jpg / Laura Stoinski / CC0 / https://commons.wikimedia.org/wiki/File:Freezer_1.jpg
+slide4: File:Miso 001.jpg / https://publicdomainq.net/miso-0018849/ / CC0 / https://commons.wikimedia.org/wiki/File:Miso_001.jpg
