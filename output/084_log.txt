@@ -1,0 +1,21 @@
+  search 'miso soup': 0 usable
+  search 'miso paste': 0 usable
+  search 'miso': 0 usable
+[0] 写真なし（グラデーション背景にします）
+  search 'freezer': 0 usable
+[1] 写真なし（グラデーション背景にします）
+  search 'refrigerator': 0 usable
+[2] 写真なし（グラデーション背景にします）
+  search 'shelf': 0 usable
+[3] 写真なし（グラデーション背景にします）
+  search 'miso soup': 7 usable
+[4] OK miso soup -> File:Miso soup - Massachusetts.jpg (CC0)
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.9, 1.92, 1.92, 1.92, 2.11] total: 9.77
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.2, 3.52, 3.78, 2.85, 3.78] total: 16.13
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.9, 1.92, 1.92, 1.92, 2.11] total: 9.77
