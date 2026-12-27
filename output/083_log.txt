@@ -1,8 +1,5 @@
-  search 'shimeji mushrooms': 0 usable
-  search 'shimeji': 0 usable
-  search 'enoki mushrooms': 0 usable
-  search 'shiitake mushrooms': 0 usable
-[0] 写真なし（グラデーション背景にします）
+  search 'button mushrooms': 8 usable
+[0] OK button mushrooms -> File:Button mushrooms - Wellington, New Zealand.jpg (CC0)
   search 'paper towel': 0 usable
 [1] 写真なし（グラデーション背景にします）
   search 'plastic bag': 6 usable
@@ -10,10 +7,8 @@
   search 'plastic bag': 6 usable
 [3] OK plastic bag -> File:Black plastic bag on brown wooden table.jpg (CC0)
   search 'shimeji mushrooms': 0 usable
-  search 'shimeji': 0 usable
-  search 'enoki mushrooms': 0 usable
-  search 'shiitake mushrooms': 0 usable
-[4] 写真なし（グラデーション背景にします）
+  search 'shimeji': 7 usable
+[4] OK shimeji -> File:Shimeji Tokyo area 2020 5 11.jpeg (CC0)
 VOICEVOX: OK
 speaker: 8 ['春日部つむぎ（ノーマル）']
 durations: [2.16, 1.92, 1.92, 1.92, 2.07] total: 9.99
