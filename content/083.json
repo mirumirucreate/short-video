@@ -1,0 +1,87 @@
+{
+  "id": "083",
+  "kind": "product",
+  "hook_type": "loss",
+  "persona": true,
+  "topic": "きのこの冷凍",
+  "title": "きのこの冷凍 ラクになる3つの道具",
+  "caption": "あなたはきのこ、洗ってから冷凍してた？\nぬれたまま袋に詰めて、塊にしてた私\n保存して、あとで見返してね\n#一人暮らし #きのこ #冷凍保存 #キッチン道具 #便利グッズ",
+  "sources": [
+    "Panasonic（監修：管理栄養士 検見﨑聡美）：きのこは洗わず、キッチンペーパーで汚れを軽くふく。洗うと水分を吸い、色が悪くなり傷みやすい。重ならないように保存袋に入れ空気を抜いて密閉。保存は約1か月（なめこは2〜3週間）。凍ったまま使える https://panasonic.jp/life/food/110094.html",
+    "島根県中山間地域研究センター：チャック付き冷凍用袋で冷凍し約1時間後に振るとバラバラに。おいしく食べられるのは1か月。凍ったまま調理できる https://www.pref.shimane.lg.jp/life/region/kikan/chusankan/column/20230117.html"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "shimeji mushrooms",
+      "fallback": [
+        "shimeji",
+        "enoki mushrooms",
+        "shiitake mushrooms"
+      ],
+      "big": [
+        "きのこの冷凍は",
+        "洗わない"
+      ],
+      "mark": "洗わない",
+      "sub": "3つ目は袋を立てるスタンド",
+      "small": "冬は鍋できのこを使う私",
+      "say": "きのこの冷凍は、洗わないが正解です"
+    },
+    {
+      "type": "item",
+      "query": "paper towel",
+      "fallback": [],
+      "big": [
+        "汚れをふくだけ",
+        "厚手のペーパー"
+      ],
+      "mark": "厚手のペーパー",
+      "sub": "洗うと水を吸って傷みやすい",
+      "tag": "その1",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "plastic bag",
+      "fallback": [],
+      "big": [
+        "重ねず入る",
+        "大きめ冷凍袋"
+      ],
+      "mark": "大きめ冷凍袋",
+      "sub": "空気を抜いて、約1か月が目安",
+      "tag": "その2",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "plastic bag",
+      "fallback": [],
+      "big": [
+        "両手で入れられる",
+        "袋スタンド"
+      ],
+      "mark": "袋スタンド",
+      "sub": "袋の口が開いたまま立つ",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "shimeji mushrooms",
+      "fallback": [
+        "shimeji",
+        "enoki mushrooms",
+        "shiitake mushrooms"
+      ],
+      "big": [
+        "きのこの冷凍は",
+        "洗わない"
+      ],
+      "mark": "洗わない",
+      "sub": "使ってみたい人は『いいね』",
+      "plain_bg": true
+    }
+  ]
+}

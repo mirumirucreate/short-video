@@ -1,0 +1,84 @@
+{
+  "id": "085",
+  "kind": "knowledge",
+  "hook_type": "regret",
+  "persona": true,
+  "topic": "かつお節の保存",
+  "title": "かつお節の保存 開けて常温に置くのはNG 3つのコツ",
+  "caption": "あなたはかつお節、開けたら棚に戻してた？\n大袋を、何か月も棚に置いてた私\n参考：ヤマキのよくある質問\n保存して、あとで見返してね\n#一人暮らし #かつお節 #保存方法 #冷蔵庫 #知らないと損",
+  "sources": [
+    "ヤマキ よくある質問（ヨムーノの引用）：開封後は冷蔵庫で保存し、2週間〜1か月を目安に使う。それ以内でもカビが発生したり、味やにおいに異常を感じたら使用をやめる https://yomuno.jp/posts/134632"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "katsuobushi",
+      "fallback": [
+        "bonito flakes",
+        "dried bonito flakes"
+      ],
+      "big": [
+        "かつお節は",
+        "常温やめた"
+      ],
+      "mark": "やめた",
+      "sub": "3つ目は使うのをやめるサイン",
+      "small": "冬はお鍋にかつお節の私",
+      "say": "かつお節は、常温やめました"
+    },
+    {
+      "type": "item",
+      "query": "refrigerator",
+      "fallback": [],
+      "big": [
+        "開けたら",
+        "冷蔵庫へ"
+      ],
+      "mark": "冷蔵庫",
+      "sub": "袋の口はしっかり閉じる",
+      "tag": "その1",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "calendar",
+      "fallback": [],
+      "big": [
+        "2週間から",
+        "1か月で使う"
+      ],
+      "mark": "1か月",
+      "sub": "開けた日を袋に書いておく",
+      "tag": "その2",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "bonito",
+      "fallback": [],
+      "big": [
+        "においが変なら",
+        "使わない"
+      ],
+      "mark": "使わない",
+      "sub": "カビや味の変化も同じ",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "katsuobushi",
+      "fallback": [
+        "bonito flakes",
+        "dried bonito flakes"
+      ],
+      "big": [
+        "かつお節は",
+        "常温やめた"
+      ],
+      "mark": "やめた",
+      "sub": "棚に置いてた人は『いいね』",
+      "plain_bg": true
+    }
+  ]
+}

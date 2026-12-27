@@ -1,0 +1,84 @@
+{
+  "id": "084",
+  "kind": "knowledge",
+  "hook_type": "surprise",
+  "persona": true,
+  "topic": "お味噌の保存",
+  "title": "味噌の保存 常温に置きっぱなしはNG 3つのコツ",
+  "caption": "あなたはお味噌、どこに置いてる？\n冷凍庫に入れたら、カチカチになると思ってた私\n参考：マルコメのよくある質問\n保存して、あとで見返してね\n#一人暮らし #味噌 #保存方法 #冷凍庫 #知らないと損",
+  "sources": [
+    "マルコメ よくあるご質問（ヨムーノの引用）：未開封でも冷蔵庫（家庭用冷凍庫）での保存がおすすめ。開封後は冷蔵庫（5〜8℃）。入らない場合は冷凍庫でも大丈夫。家庭用の冷凍庫（-20℃）では味噌は凍らず品質を保てる。色の濃い味噌が好みならしばらく常温で保存（＝常温では色が濃くなる） https://yomuno.jp/posts/130924"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "miso soup",
+      "fallback": [
+        "miso paste",
+        "miso"
+      ],
+      "big": [
+        "お味噌は",
+        "冷凍庫でOK"
+      ],
+      "mark": "OK",
+      "sub": "3つ目は色が濃くなる置き場所",
+      "small": "冬は毎日おみそ汁の私",
+      "say": "お味噌は、冷凍庫でOKです"
+    },
+    {
+      "type": "item",
+      "query": "freezer",
+      "fallback": [],
+      "big": [
+        "家の冷凍庫なら",
+        "凍らない"
+      ],
+      "mark": "凍らない",
+      "sub": "冷蔵庫に入らない時も大丈夫",
+      "tag": "その1",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "refrigerator",
+      "fallback": [],
+      "big": [
+        "開ける前から",
+        "冷蔵庫へ"
+      ],
+      "mark": "開ける前",
+      "sub": "開けたあとは5〜8℃がおすすめ",
+      "tag": "その2",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "shelf",
+      "fallback": [],
+      "big": [
+        "常温の棚だと",
+        "色が濃くなる"
+      ],
+      "mark": "濃くなる",
+      "sub": "風味も変わっていく",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "miso soup",
+      "fallback": [
+        "miso paste",
+        "miso"
+      ],
+      "big": [
+        "お味噌は",
+        "冷凍庫でOK"
+      ],
+      "mark": "OK",
+      "sub": "知らなかった人は『いいね』",
+      "plain_bg": true
+    }
+  ]
+}

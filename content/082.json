@@ -1,0 +1,84 @@
+{
+  "id": "082",
+  "kind": "knowledge",
+  "hook_type": "surprise",
+  "persona": true,
+  "topic": "バナナの保存",
+  "title": "バナナの保存 房のまま置くのはNG 3つのコツ",
+  "caption": "あなたはバナナ、房のまま置いてた？\n気づくと、いつも皮が真っ黒だった私\n参考：スミフルジャパン（ウェザーニュースの取材）\n保存して、あとで見返してね\n#一人暮らし #バナナ #保存方法 #冷蔵庫 #知らないと損",
+  "sources": [
+    "ウェザーニュース（スミフルジャパンへの取材）：房のままの保存は避け、1本ずつ切り分けて新聞紙・ラップなどで包む。13℃以下では皮が黒く変色する（果肉に影響はない）。青いうちに冷蔵庫に入れると熟さない。茶色い斑点（シュガースポット）が出た頃に野菜室へ入れると常温より長持ち https://weathernews.jp/news/202508/060086/"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "bananas",
+      "fallback": [
+        "banana bunch",
+        "banana fruit"
+      ],
+      "big": [
+        "バナナは",
+        "房のままNG"
+      ],
+      "mark": "NG",
+      "sub": "3つ目は冷蔵庫に入れる日",
+      "small": "冬も朝はバナナの私",
+      "say": "バナナは、房のままNGです"
+    },
+    {
+      "type": "item",
+      "query": "banana",
+      "fallback": [],
+      "big": [
+        "1本ずつ",
+        "切り分ける"
+      ],
+      "mark": "1本ずつ",
+      "sub": "房のまま置かない",
+      "tag": "その1",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "newspaper",
+      "fallback": [],
+      "big": [
+        "新聞紙かラップで",
+        "1本ずつ包む"
+      ],
+      "mark": "包む",
+      "sub": "りんごのガスで早く熟すのを防ぐ",
+      "tag": "その2",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "banana",
+      "fallback": [],
+      "big": [
+        "茶色い点が出たら",
+        "野菜室へ"
+      ],
+      "mark": "野菜室",
+      "sub": "青いうちに冷やすと熟さない",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "bananas",
+      "fallback": [
+        "banana bunch",
+        "banana fruit"
+      ],
+      "big": [
+        "バナナは",
+        "房のままNG"
+      ],
+      "mark": "NG",
+      "sub": "知らなかった人は『いいね』",
+      "plain_bg": true
+    }
+  ]
+}
