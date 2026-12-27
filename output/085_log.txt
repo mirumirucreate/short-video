@@ -1,0 +1,22 @@
+  search 'katsuobushi': 0 usable
+  search 'bonito flakes': 0 usable
+  search 'dried bonito flakes': 2 usable
+[0] OK dried bonito flakes -> File:No. 10 (BM 2008,3037.02108).jpg (Public domain)
+  search 'refrigerator': 0 usable
+[1] 写真なし（グラデーション背景にします）
+  search 'calendar': 0 usable
+[2] 写真なし（グラデーション背景にします）
+  search 'bonito': 0 usable
+[3] 写真なし（グラデーション背景にします）
+  search 'katsuobushi': 0 usable
+  search 'bonito flakes': 2 usable
+[4] OK bonito flakes -> File:Katsuobushi block.JPG (Public domain)
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.9, 1.92, 1.92, 1.92, 2.08] total: 9.74
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.2, 2.9, 3.14, 2.94, 3.86] total: 15.04
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.9, 1.92, 1.92, 1.92, 2.08] total: 9.74
