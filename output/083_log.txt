@@ -1,0 +1,25 @@
+  search 'shimeji mushrooms': 0 usable
+  search 'shimeji': 0 usable
+  search 'enoki mushrooms': 0 usable
+  search 'shiitake mushrooms': 0 usable
+[0] 写真なし（グラデーション背景にします）
+  search 'paper towel': 0 usable
+[1] 写真なし（グラデーション背景にします）
+  search 'plastic bag': 6 usable
+[2] OK plastic bag -> File:White plastic bag on white kitchen counter.jpg (CC0)
+  search 'plastic bag': 6 usable
+[3] OK plastic bag -> File:Black plastic bag on brown wooden table.jpg (CC0)
+  search 'shimeji mushrooms': 0 usable
+  search 'shimeji': 0 usable
+  search 'enoki mushrooms': 0 usable
+  search 'shiitake mushrooms': 0 usable
+[4] 写真なし（グラデーション背景にします）
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.16, 1.92, 1.92, 1.92, 2.07] total: 9.99
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.34, 3.28, 4.21, 3.24, 3.79] total: 16.86
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.16, 1.92, 1.92, 1.92, 2.07] total: 9.99
