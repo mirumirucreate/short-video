@@ -14,10 +14,13 @@
       "type": "hook",
       "query": "miso soup",
       "fallback": [
-        "Japanese miso soup",
+        "miso",
+        "Japanese soup",
         "miso soup",
-        "miso soup bowl",
-        "miso soup tofu"
+        "tofu soup",
+        "Japanese breakfast",
+        "miso ramen",
+        "miso soup"
       ],
       "big": [
         "お味噌は",
