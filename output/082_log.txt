@@ -1,0 +1,19 @@
+  search 'bananas': 3 usable
+[0] OK bananas -> File:Bunch of bananas on sale.jpg (CC0)
+  search 'banana': 0 usable
+[1] 写真なし（グラデーション背景にします）
+  search 'newspaper': 0 usable
+[2] 写真なし（グラデーション背景にします）
+  search 'banana': 1 usable
+[3] OK banana -> File:Banana, Congo.jpg (Public domain)
+  search 'bananas': 3 usable
+[4] OK bananas -> File:Two bananas and a can of Sprite.jpg (CC0)
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.9, 1.92, 1.92, 1.92, 2.13] total: 9.79
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.2, 2.42, 3.76, 3.35, 3.87] total: 15.6
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.9, 1.92, 1.92, 1.92, 2.13] total: 9.79
