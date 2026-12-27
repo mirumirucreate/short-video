@@ -1,16 +1,13 @@
-  search 'katsuobushi': 0 usable
-  search 'bonito flakes': 0 usable
-  search 'dried bonito flakes': 2 usable
-[0] OK dried bonito flakes -> File:No. 10 (BM 2008,3037.02108).jpg (Public domain)
+  search 'takoyaki': 6 usable
+[0] OK takoyaki -> File:Takoyaki at Dorinku Osaka, Edmonton AB.jpg (CC0)
   search 'refrigerator': 0 usable
 [1] 写真なし（グラデーション背景にします）
-  search 'calendar': 0 usable
-[2] 写真なし（グラデーション背景にします）
+  search 'calendar': 3 usable
+[2] OK calendar -> File:Perpetual calendar MET 33451.jpg (CC0)
   search 'bonito': 0 usable
 [3] 写真なし（グラデーション背景にします）
-  search 'katsuobushi': 0 usable
-  search 'bonito flakes': 2 usable
-[4] OK bonito flakes -> File:Katsuobushi block.JPG (Public domain)
+  search 'katsuobushi': 6 usable
+[4] OK katsuobushi -> File:Tokyo Katsuobushi Center 20250216 3.jpg (CC0)
 VOICEVOX: OK
 speaker: 8 ['春日部つむぎ（ノーマル）']
 durations: [1.9, 1.92, 1.92, 1.92, 2.08] total: 9.74

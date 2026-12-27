@@ -1,2 +1,3 @@
-slide0: File:No. 10 (BM 2008,3037.02108).jpg / Print artist:   Utagawa Kuniyoshi (歌川国芳) / Public domain / https://commons.wikimedia.org/wiki/File:No._10_(BM_2008,3037.02108).jpg
-slide4: File:Katsuobushi block.JPG / Andy king50 / Public domain / https://commons.wikimedia.org/wiki/File:Katsuobushi_block.JPG
+slide0: File:Takoyaki at Dorinku Osaka, Edmonton AB.jpg / StoppedTime / CC0 / https://commons.wikimedia.org/wiki/File:Takoyaki_at_Dorinku_Osaka,_Edmonton_AB.jpg
+slide2: File:Perpetual calendar MET 33451.jpg /  / CC0 / https://commons.wikimedia.org/wiki/File:Perpetual_calendar_MET_33451.jpg
+slide4: File:Tokyo Katsuobushi Center 20250216 3.jpg / Eugene Ormandy / CC0 / https://commons.wikimedia.org/wiki/File:Tokyo_Katsuobushi_Center_20250216_3.jpg
