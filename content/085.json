@@ -12,10 +12,13 @@
   "slides": [
     {
       "type": "hook",
-      "query": "katsuobushi",
+      "query": "takoyaki",
       "fallback": [
-        "bonito flakes",
-        "dried bonito flakes"
+        "Japanese takoyaki",
+        "takoyaki",
+        "takoyaki plate",
+        "agedashi tofu",
+        "hiyayakko"
       ],
       "big": [
         "かつお節は",

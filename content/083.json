@@ -13,11 +13,14 @@
   "slides": [
     {
       "type": "hook",
-      "query": "shimeji mushrooms",
+      "query": "button mushrooms",
       "fallback": [
-        "shimeji",
-        "enoki mushrooms",
-        "shiitake mushrooms"
+        "shiitake",
+        "champignon mushrooms",
+        "enoki",
+        "oyster mushrooms food",
+        "button mushrooms",
+        "fresh mushrooms market"
       ],
       "big": [
         "きのこの冷凍は",
