@@ -1,6 +1,2 @@
-083 tiktok url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@19d04060103ee575426f957ce309b23f72c16712/output/083.mp4
-083 tiktok 2026-12-29T07:45:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b30b2c1b240e18b8748ceb1", "dueAt": "2026-12-28T22:45:00.000Z"}}}}
-084 tiktok url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@02bae1da55cd11bdb426abc7e724b7f5cbd98eb3/output/084.mp4
-084 tiktok 2026-12-29T19:30:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b30b2c23b7750b7ea563f21", "dueAt": "2026-12-29T10:30:00.000Z"}}}}
-085 tiktok url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@8feefa8e3ade1a2016775ecffd3b5d0fd13bcbe1/output/085.mp4
-085 tiktok 2026-12-30T07:45:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b30b2c57c55a0d3257fc995", "dueAt": "2026-12-29T22:45:00.000Z"}}}}
+075 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@8d16eea2c9122035a1599d17d7c83eb8c5030e9f/output/075_yt.mp4
+075 youtube 2027-01-04T17:45:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b31bddfcd21efd262d5f102", "dueAt": "2027-01-04T08:45:00.000Z"}}}}
