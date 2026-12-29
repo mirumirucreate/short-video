@@ -1,0 +1,20 @@
+  search 'soba noodle soup': 0 usable
+  search 'nabeyaki udon': 7 usable
+[0] OK nabeyaki udon -> File:Nabeyaki Udon with shrimp tempura - Massachusetts.jpg (CC0)
+  search 'kitchen': 2 usable
+[1] OK kitchen -> File:Beecher-stowe-Kitchen Planing.jpg (Public domain)
+  search 'kitchen': 2 usable
+[2] OK kitchen -> File:Kitchen in Earthship Brighton.jpg (CC0)
+  search 'kitchen': 2 usable
+[3] 写真なし（グラデーション背景にします）
+  search 'soba noodles': 0 usable
+[4] 写真なし（グラデーション背景にします）
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.93, 1.92, 1.92, 1.92, 2.24] total: 9.93
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.2, 4.2, 2.81, 3.3, 4.03] total: 16.54
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.93, 1.92, 1.92, 1.92, 2.24] total: 9.93
