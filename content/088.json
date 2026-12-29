@@ -13,14 +13,15 @@
   "slides": [
     {
       "type": "hook",
-      "query": "tempura soba",
+      "query": "soba noodle soup",
       "fallback": [
-        "kitsune udon",
-        "kake soba",
-        "bowl of soba",
-        "bowl of udon",
-        "udon bowl",
-        "tempura soba"
+        "nabeyaki udon",
+        "tempura udon",
+        "buckwheat noodles",
+        "curry udon",
+        "udon soup",
+        "wakame udon",
+        "noodle soup"
       ],
       "big": [
         "ストレートつゆは",
@@ -28,7 +29,7 @@
       ],
       "mark": "3日",
       "sub": "3つ目は使うのをやめるサイン",
-      "small": "年末はおそばの私",
+      "small": "年末は麺でラクする私",
       "say": "ストレートつゆは、開けたら3日です"
     },
     {

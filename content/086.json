@@ -12,14 +12,14 @@
   "slides": [
     {
       "type": "hook",
-      "query": "nabemono",
+      "query": "hot pot dish",
       "fallback": [
-        "Japanese hot pot",
-        "nabe hot pot",
-        "yudofu",
-        "shabu shabu",
-        "sukiyaki",
-        "nabemono"
+        "hotpot",
+        "hot pot",
+        "tofu",
+        "soybeans",
+        "hotpot food",
+        "tofu"
       ],
       "big": [
         "豆乳は",
