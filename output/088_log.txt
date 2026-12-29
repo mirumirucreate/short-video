@@ -1,0 +1,20 @@
+  search 'tempura soba': 0 usable
+  search 'kitsune udon': 4 usable
+[0] OK kitsune udon -> File:Bowl of Kitsune Udon.jpg (CC0)
+  search 'kitchen': 0 usable
+[1] 写真なし（グラデーション背景にします）
+  search 'kitchen': 0 usable
+[2] 写真なし（グラデーション背景にします）
+  search 'kitchen': 0 usable
+[3] 写真なし（グラデーション背景にします）
+  search 'soba noodles': 0 usable
+[4] 写真なし（グラデーション背景にします）
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.93, 1.92, 1.92, 1.92, 2.24] total: 9.93
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.2, 4.2, 2.81, 3.3, 4.03] total: 16.54
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.93, 1.92, 1.92, 1.92, 2.24] total: 9.93
