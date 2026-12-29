@@ -13,14 +13,14 @@
   "slides": [
     {
       "type": "hook",
-      "query": "soba noodles",
+      "query": "tempura soba",
       "fallback": [
-        "zaru soba",
-        "udon noodles",
-        "soba",
-        "Japanese noodles",
-        "udon",
-        "soba noodles"
+        "kitsune udon",
+        "kake soba",
+        "bowl of soba",
+        "bowl of udon",
+        "udon bowl",
+        "tempura soba"
       ],
       "big": [
         "ストレートつゆは",

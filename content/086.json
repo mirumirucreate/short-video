@@ -12,14 +12,14 @@
   "slides": [
     {
       "type": "hook",
-      "query": "soy milk glass",
+      "query": "nabemono",
       "fallback": [
-        "soy milk",
-        "soymilk",
-        "glass of soy milk",
-        "soy milk",
-        "tofu soup hot pot",
-        "soybeans"
+        "Japanese hot pot",
+        "nabe hot pot",
+        "yudofu",
+        "shabu shabu",
+        "sukiyaki",
+        "nabemono"
       ],
       "big": [
         "豆乳は",
