@@ -1,0 +1,19 @@
+  search 'hot pot dish': 3 usable
+[0] OK hot pot dish -> File:檸檬柚子壽喜燒雜炊 第一部份 火鍋.jpg (CC0)
+  search 'kitchen': 2 usable
+[1] OK kitchen -> File:Beecher-stowe-Kitchen Planing.jpg (Public domain)
+  search 'kitchen': 2 usable
+[2] OK kitchen -> File:Kitchen in Earthship Brighton.jpg (CC0)
+  search 'kitchen': 2 usable
+[3] 写真なし（グラデーション背景にします）
+  search 'soy milk glass': 0 usable
+[4] 写真なし（グラデーション背景にします）
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.9, 1.92, 1.92, 1.92, 2.0] total: 9.66
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.2, 4.09, 3.07, 3.39, 3.78] total: 16.53
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.9, 1.92, 1.92, 1.92, 2.0] total: 9.66
