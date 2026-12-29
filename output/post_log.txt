@@ -1,3 +1,11 @@
+088 tiktok url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@dc3ae89299f6aa78c6445c57469f97b392b89033/output/088.mp4
+088 tiktok 2026-12-30T19:30:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b3356a97ea0379e222058b9", "dueAt": "2026-12-30T10:30:00.000Z"}}}}
+087 tiktok url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@9631d66b720299be79da7bea898f71b9aa671eb9/output/087.mp4
+087 tiktok 2026-12-31T07:45:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b3356aa2e0f5d2fa05dedd8", "dueAt": "2026-12-30T22:45:00.000Z"}}}}
+086 tiktok url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@7dd25d7f0a77382772c59b7c1fde7b8fc3f1f32f/output/086.mp4
+086 tiktok 2026-12-31T19:30:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b3356ac540cfa9443887827", "dueAt": "2026-12-31T10:30:00.000Z"}}}}
+089 tiktok url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@c509ca2787cb411ce43a44789dad8751b0650e24/output/089.mp4
+089 tiktok 2027-01-01T07:45:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b3356adf01cea63a0dda95a", "dueAt": "2026-12-31T22:45:00.000Z"}}}}
 068 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@a87598da067302b8e5207f3caf9c6ad40c00439c/output/068_yt.mp4
 068 youtube 2027-01-05T18:00:00+09:00 NG {"data": {"createPost": {"message": "You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day."}}}
 068 youtube 上限のため次の枠で再試行
