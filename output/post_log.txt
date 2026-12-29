@@ -1,2 +1,15 @@
-075 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@8d16eea2c9122035a1599d17d7c83eb8c5030e9f/output/075_yt.mp4
-075 youtube 2027-01-04T17:45:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b31bddfcd21efd262d5f102", "dueAt": "2027-01-04T08:45:00.000Z"}}}}
+068 youtube 2026-12-28T16:00:00+09:00 NG(投稿失敗→入れ直し) Failed to broadcast update to Youtube: Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:1002993234984'
+068 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@a87598da067302b8e5207f3caf9c6ad40c00439c/output/068_yt.mp4
+068 youtube 2027-01-05T18:00:00+09:00 NG {"data": {"createPost": {"message": "You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day."}}}
+068 youtube 上限のため次の枠で再試行
+068 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@a87598da067302b8e5207f3caf9c6ad40c00439c/output/068_yt.mp4
+068 youtube 2027-01-06T18:15:00+09:00 NG {"data": {"createPost": {"message": "You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day."}}}
+068 youtube 上限のため次の枠で再試行
+068 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@a87598da067302b8e5207f3caf9c6ad40c00439c/output/068_yt.mp4
+068 youtube 2027-01-07T18:30:00+09:00 NG {"data": {"createPost": {"message": "You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day."}}}
+068 youtube 上限のため次の枠で再試行
+068 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@a87598da067302b8e5207f3caf9c6ad40c00439c/output/068_yt.mp4
+068 youtube 2027-01-08T18:45:00+09:00 NG {"data": {"createPost": {"message": "You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day."}}}
+068 youtube 上限のため次の枠で再試行
+068 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@a87598da067302b8e5207f3caf9c6ad40c00439c/output/068_yt.mp4
+068 youtube 2027-01-09T19:00:00+09:00 NG {"data": {"createPost": {"message": "You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day."}}}
