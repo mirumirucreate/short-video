@@ -1,0 +1,19 @@
+  search 'Japanese curry rice': 18 usable
+[0] OK Japanese curry rice -> File:Chicken katsu curry rice - Korpan.jpg (CC0)
+  search 'kitchen': 0 usable
+[1] 写真なし（グラデーション背景にします）
+  search 'kitchen': 0 usable
+[2] 写真なし（グラデーション背景にします）
+  search 'kitchen': 2 usable
+[3] OK kitchen -> File:Beecher-stowe-Kitchen Planing.jpg (Public domain)
+  search 'Japanese curry rice': 18 usable
+[4] OK Japanese curry rice -> File:Katsu Chicken Curry Don - Memo Wall Japanese Cuisine.jpg (CC0)
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.12, 1.92, 1.92, 1.92, 2.07] total: 9.95
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.35, 2.96, 4.05, 3.28, 3.82] total: 16.46
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.12, 1.92, 1.92, 1.92, 2.07] total: 9.95
