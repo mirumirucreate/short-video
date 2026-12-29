@@ -1,0 +1,22 @@
+  search 'soy milk glass': 0 usable
+  search 'soy milk': 0 usable
+  search 'soymilk': 0 usable
+  search 'glass of soy milk': 15 usable
+[0] OK glass of soy milk -> File:SZ Shenzhen 樽裝飲品 drink bottle 娃米諾豆奶 Vamine Soy Milk July 2024 R12S 07.jpg (CC0)
+  search 'kitchen': 0 usable
+[1] 写真なし（グラデーション背景にします）
+  search 'kitchen': 0 usable
+[2] 写真なし（グラデーション背景にします）
+  search 'kitchen': 0 usable
+[3] 写真なし（グラデーション背景にします）
+  search 'soy milk glass': 0 usable
+[4] 写真なし（グラデーション背景にします）
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.9, 1.92, 1.92, 1.92, 2.0] total: 9.66
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.2, 4.09, 3.07, 3.39, 3.78] total: 16.53
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.9, 1.92, 1.92, 1.92, 2.0] total: 9.66
