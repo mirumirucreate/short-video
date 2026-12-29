@@ -1,0 +1,24 @@
+  search 'spaghetti parmesan': 0 usable
+  search 'spaghetti bolognese': 0 usable
+  search 'grated parmesan': 0 usable
+  search 'pasta with cheese': 0 usable
+  search 'spaghetti': 0 usable
+  search 'gratin': 3 usable
+[0] OK gratin -> File:Pizzeria Bella Italia (Crépieux-la-Pape) - Gratin de cappelletti.jpg (CC0)
+  search 'kitchen': 2 usable
+[1] OK kitchen -> File:Beecher-stowe-Kitchen Planing.jpg (Public domain)
+  search 'kitchen': 2 usable
+[2] OK kitchen -> File:Kitchen in Earthship Brighton.jpg (CC0)
+  search 'kitchen': 2 usable
+[3] 写真なし（グラデーション背景にします）
+  search 'spaghetti parmesan': 0 usable
+[4] 写真なし（グラデーション背景にします）
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.9, 1.92, 1.92, 1.92, 2.05] total: 9.71
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.2, 3.75, 2.96, 3.52, 3.81] total: 16.24
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.9, 1.92, 1.92, 1.92, 2.05] total: 9.71
