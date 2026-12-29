@@ -1,0 +1,86 @@
+{
+  "id": "088",
+  "kind": "knowledge",
+  "hook_type": "surprise",
+  "persona": true,
+  "topic": "めんつゆの保存",
+  "title": "めんつゆの保存 開けて棚に戻すのはNG 3つのコツ",
+  "caption": "あなたのめんつゆ、開けたのはいつ？\nどのつゆも何か月ももつと思ってた私\n参考：ヤマキ、キッコーマン\n保存して、あとで見返してね\n#一人暮らし #めんつゆ #保存方法 #冷蔵庫 #知らないと損",
+  "sources": [
+    "ヤマキ（ヨムーノの引用）：使ったらキャップをすぐ閉めて必ず冷蔵庫へ。濃縮2倍つゆは1〜2週間、ストレートつゆは3日以内が目安。濁りや味の変化があれば使わない https://yomuno.jp/posts/123996",
+    "キッコーマン（ヨムーノの引用）：開栓後は必ず冷蔵庫。ストレートは3日以内、濃縮タイプは約1か月以内。期間内でも容器のふくらみ・浮遊物・味やにおいの異常があれば使わない https://yomuno.jp/posts/127974"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "soba noodles",
+      "fallback": [
+        "zaru soba",
+        "udon noodles",
+        "soba",
+        "Japanese noodles",
+        "udon",
+        "soba noodles"
+      ],
+      "big": [
+        "ストレートつゆは",
+        "開けたら3日"
+      ],
+      "mark": "3日",
+      "sub": "3つ目は使うのをやめるサイン",
+      "small": "年末はおそばの私",
+      "say": "ストレートつゆは、開けたら3日です"
+    },
+    {
+      "type": "item",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "2倍濃縮でも",
+        "1〜2週間"
+      ],
+      "mark": "1〜2週間",
+      "sub": "日数はメーカーで違うので表示を見る",
+      "tag": "その1",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "開けたら棚より",
+        "冷蔵庫"
+      ],
+      "mark": "冷蔵庫",
+      "sub": "使ったらすぐフタを閉める",
+      "tag": "その2",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "にごったら",
+        "使わない"
+      ],
+      "mark": "使わない",
+      "sub": "浮いたもの・においの変化も同じ",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "soba noodles",
+      "fallback": [],
+      "big": [
+        "ストレートつゆは",
+        "開けたら3日"
+      ],
+      "mark": "3日",
+      "sub": "棚に置いてた人は『いいね』",
+      "plain_bg": true
+    }
+  ]
+}

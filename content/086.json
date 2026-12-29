@@ -1,0 +1,85 @@
+{
+  "id": "086",
+  "kind": "knowledge",
+  "hook_type": "surprise",
+  "persona": true,
+  "topic": "豆乳の保存",
+  "title": "豆乳の保存 開けて期限まで置くのはNG 3つのコツ",
+  "caption": "あなたは豆乳、開けてから何日で飲みきる？\n期限の日まで大丈夫だと思ってた私\n参考：マルサンアイ\n保存して、あとで見返してね\n#一人暮らし #豆乳 #保存方法 #賞味期限 #知らないと損",
+  "sources": [
+    "マルサンアイ（ヨムーノの引用）：開封後は賞味期限にかかわらず、必ず冷蔵庫（10℃以下）で保存し、2〜3日以内に飲み切る。保存目的の冷凍はおすすめしていない（分離し風味が落ちることがある） https://yomuno.jp/posts/129001"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "soy milk glass",
+      "fallback": [
+        "soy milk",
+        "soymilk",
+        "glass of soy milk",
+        "soy milk",
+        "tofu soup hot pot",
+        "soybeans"
+      ],
+      "big": [
+        "豆乳は",
+        "開けたら3日"
+      ],
+      "mark": "3日",
+      "sub": "3つ目は冷凍庫に入れる話",
+      "small": "冬は豆乳鍋の私",
+      "say": "豆乳は、開けたら3日です"
+    },
+    {
+      "type": "item",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "期限が先でも",
+        "2〜3日で"
+      ],
+      "mark": "2〜3日",
+      "sub": "書いてある期限は、開ける前の話",
+      "tag": "その1",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "置き場所は",
+        "10℃以下"
+      ],
+      "mark": "10℃以下",
+      "sub": "開けたらすぐ冷蔵庫へ戻す",
+      "tag": "その2",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "とっておく冷凍は",
+        "おすすめしない"
+      ],
+      "mark": "おすすめしない",
+      "sub": "分離して風味が落ちることも",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "soy milk glass",
+      "fallback": [],
+      "big": [
+        "豆乳は",
+        "開けたら3日"
+      ],
+      "mark": "3日",
+      "sub": "知らなかった人は『いいね』",
+      "plain_bg": true
+    }
+  ]
+}

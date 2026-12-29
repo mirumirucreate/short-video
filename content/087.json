@@ -1,0 +1,85 @@
+{
+  "id": "087",
+  "kind": "product",
+  "hook_type": "loss",
+  "persona": true,
+  "topic": "カレーの冷凍",
+  "title": "カレーの冷凍 ラクになる3つの道具",
+  "caption": "あなたはカレー、じゃがいもごと冷凍してた？\n鍋のまま一晩置きがちだった私\n保存して、あとで見返してね\n#一人暮らし #カレー #冷凍保存 #キッチン道具 #便利グッズ",
+  "sources": [
+    "Panasonic UP LIFE：鍋ごと常温で一晩置かない。氷と水を入れたボウルに鍋底をつけ、混ぜながら素早く冷ます。完全に冷めてから一食分ずつ小分けして冷凍し、約1か月が目安。じゃがいも・にんじんは食感が落ちるので冷凍前に取り出す。袋は空気を抜いて平らに https://panasonic.jp/life/food/110078.html"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "Japanese curry rice",
+      "fallback": [
+        "curry rice",
+        "kare raisu",
+        "curry rice plate",
+        "Japanese curry",
+        "beef curry",
+        "curry rice"
+      ],
+      "big": [
+        "カレーの冷凍は",
+        "芋を抜く"
+      ],
+      "mark": "芋を抜く",
+      "sub": "3つ目は鍋を冷ます大きいボウル",
+      "small": "寒い日はカレーの私",
+      "say": "カレーの冷凍は、芋を抜くが正解です"
+    },
+    {
+      "type": "item",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "一食分ずつ",
+        "小分け容器"
+      ],
+      "mark": "小分け容器",
+      "sub": "完全に冷めてから入れる",
+      "tag": "その1",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "平らに凍る",
+        "冷凍用の袋"
+      ],
+      "mark": "冷凍用の袋",
+      "sub": "空気を抜いて、約1か月が目安",
+      "tag": "その2",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "鍋底を氷水に",
+        "大きいボウル"
+      ],
+      "mark": "大きいボウル",
+      "sub": "混ぜながら早く冷ます",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "Japanese curry rice",
+      "fallback": [],
+      "big": [
+        "カレーの冷凍は",
+        "芋を抜く"
+      ],
+      "mark": "芋を抜く",
+      "sub": "使ってみたい人は『いいね』",
+      "plain_bg": true
+    }
+  ]
+}

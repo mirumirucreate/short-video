@@ -1,0 +1,85 @@
+{
+  "id": "089",
+  "kind": "knowledge",
+  "hook_type": "regret",
+  "persona": true,
+  "topic": "粉チーズの保存",
+  "title": "粉チーズの保存 開けて冷蔵庫に入れるのはNG 3つのコツ",
+  "caption": "あなたは粉チーズ、冷蔵庫に入れてる？\nカチカチに固まらせてた私\n参考：森永乳業のよくある質問\n保存して、あとで見返してね\n#一人暮らし #粉チーズ #保存方法 #冷蔵庫 #知らないと損",
+  "sources": [
+    "森永乳業 よくあるご質問：開封後は冷蔵庫に入れず、湿気が少なく直射日光の当たらない常温で保存。冷蔵庫の出し入れによる湿気や温度差が固まる原因。賞味期限にかかわらず早めに使い切る https://faq.morinagamilk.co.jp/faq_detail.html?id=94"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "spaghetti parmesan",
+      "fallback": [
+        "spaghetti bolognese",
+        "grated parmesan",
+        "pasta with cheese",
+        "spaghetti",
+        "gratin",
+        "spaghetti bolognese"
+      ],
+      "big": [
+        "粉チーズは",
+        "冷蔵やめた"
+      ],
+      "mark": "やめた",
+      "sub": "3つ目は開けたあとの期限の話",
+      "small": "寒い日はグラタンの私",
+      "say": "粉チーズは、冷蔵やめました"
+    },
+    {
+      "type": "item",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "開けたあとは",
+        "常温の棚へ"
+      ],
+      "mark": "常温の棚",
+      "sub": "湿気が少なく、日の当たらない所",
+      "tag": "その1",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "冷蔵庫の出し入れで",
+        "固まる"
+      ],
+      "mark": "固まる",
+      "sub": "湿気と温度差が原因",
+      "tag": "その2",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "期限が先でも",
+        "早めに使う"
+      ],
+      "mark": "早めに",
+      "sub": "置き場所は商品の表示も見てね",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "spaghetti parmesan",
+      "fallback": [],
+      "big": [
+        "粉チーズは",
+        "冷蔵やめた"
+      ],
+      "mark": "やめた",
+      "sub": "冷蔵庫に入れてた人は『いいね』",
+      "plain_bg": true
+    }
+  ]
+}
