@@ -1,5 +1,10 @@
 mutations: addPostToContentItem, createCollaborationNote, createContentItem, createContentItemDraft, createIdea, createPinterestBoard, createPost, createPostTemplate, createSnippet, createTag, deleteCollaborationNote, deleteContentItem, deletePost, deletePostTemplate, deleteSnippet, deleteTag, dismissAllEngagementsByChannelIds, dismissAllEngagementsByPostId, dismissEngagement, editPost, movePostInQueue, promoteContentItemDraftToPosts, publishPostNow, reactToEngagement, refreshPinterestBoards, removePostFromContentItem, replyToEngagement, shortenLink, undismissEngagement, updateCollaborationNote, updateContentItem, updateContentItemDraft, updatePostTemplate, updateSnippet, updateTag
 deletePost(input: DeletePostInput) fields=['id']
-059 youtube 2026-12-19T13:45:00+09:00 取り消しOK {"data": {"deletePost": {"__typename": "DeletePostSuccess"}}}
-060 youtube 2026-12-20T14:00:00+09:00 取り消しOK {"data": {"deletePost": {"__typename": "DeletePostSuccess"}}}
-061 youtube 2026-12-21T14:15:00+09:00 取り消しOK {"data": {"deletePost": {"__typename": "DeletePostSuccess"}}}
+070 youtube 2026-12-30T16:30:00+09:00 取り消しOK {"data": {"deletePost": {"__typename": "DeletePostSuccess"}}}
+071 youtube 2026-12-31T16:45:00+09:00 取り消しOK {"data": {"deletePost": {"__typename": "DeletePostSuccess"}}}
+072 youtube 2027-01-01T17:00:00+09:00 取り消しOK {"data": {"deletePost": {"__typename": "DeletePostSuccess"}}}
+073 youtube 2027-01-02T17:15:00+09:00 取り消しOK {"data": {"deletePost": {"__typename": "DeletePostSuccess"}}}
+074 youtube 2027-01-03T17:30:00+09:00 取り消しOK {"data": {"deletePost": {"__typename": "DeletePostSuccess"}}}
+075 youtube 2027-01-04T17:45:00+09:00 取り消しOK {"data": {"deletePost": {"__typename": "DeletePostSuccess"}}}
+068 youtube 2027-01-05T18:00:00+09:00 取り消しOK {"data": {"deletePost": {"__typename": "DeletePostSuccess"}}}
+069 youtube 2027-01-06T18:15:00+09:00 取り消しOK {"data": {"deletePost": {"__typename": "DeletePostSuccess"}}}
