@@ -1,16 +1,2 @@
-068 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@a87598da067302b8e5207f3caf9c6ad40c00439c/output/068_yt.mp4
-068 youtube 2026-12-29T19:00:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b337bf828d8733306fb6dd5", "dueAt": "2026-12-29T10:00:00.000Z"}}}}
-069 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@241d8f25495d0dc2b973ce1513711e4b00a3da79/output/069_yt.mp4
-069 youtube 2026-12-30T19:15:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b337bf97cf40506c88f3cfc", "dueAt": "2026-12-30T10:15:00.000Z"}}}}
-070 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@3001e779ad78c3eb9b49897577a4a27fcc8e8195/output/070_yt.mp4
-070 youtube 2026-12-31T19:30:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b337bfa28d8733306fb6df6", "dueAt": "2026-12-31T10:30:00.000Z"}}}}
-071 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@077ca7d8a2acc1cfaed6b8e0d6bfe45c46a49861/output/071_yt.mp4
-071 youtube 2027-01-01T19:45:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b337bfc28d8733306fb6df9", "dueAt": "2027-01-01T10:45:00.000Z"}}}}
-072 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@33a5c959761ff48352a804d37b90144f68dff121/output/072_yt.mp4
-072 youtube 2027-01-02T20:00:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b337bfd13c76ae06234ba8e", "dueAt": "2027-01-02T11:00:00.000Z"}}}}
-073 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@dcf0f070a20647d67198c631f05035cfe7a78142/output/073_yt.mp4
-073 youtube 2027-01-03T20:15:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b337bfe540cfa94439737a2", "dueAt": "2027-01-03T11:15:00.000Z"}}}}
-074 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@e33e5970aff0412e4add6f2e1ec825950ee60fc4/output/074_yt.mp4
-074 youtube 2027-01-04T20:30:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b337bfe13c76ae06234ba93", "dueAt": "2027-01-04T11:30:00.000Z"}}}}
-075 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@8d16eea2c9122035a1599d17d7c83eb8c5030e9f/output/075_yt.mp4
-075 youtube 2027-01-05T20:45:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b337bff28d8733306fb6e07", "dueAt": "2027-01-05T11:45:00.000Z"}}}}
+076 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@d5cfe84cabcc136570764f084304172cd54eccca/output/076_yt.mp4
+076 youtube 2027-01-06T21:00:00+09:00 NG {"data": {"createPost": {"message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."}}}
