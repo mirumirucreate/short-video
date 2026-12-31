@@ -13,15 +13,13 @@
   "slides": [
     {
       "type": "hook",
-      "query": "dorayaki",
+      "query": "dorayaki -Masuya -mochimochi",
       "fallback": [
         "taiyaki",
         "anpan",
         "ohagi",
         "daifuku mochi",
-        "red bean bun",
-        "manju",
-        "dorayaki"
+        "dorayaki -Masuya -mochimochi"
       ],
       "big": [
         "あんこの冷凍は",

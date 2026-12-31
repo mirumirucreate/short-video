@@ -13,14 +13,13 @@
   "slides": [
     {
       "type": "hook",
-      "query": "Chinese cabbage -rot -disease -virus -insect -beetle",
+      "query": "intitle:\"napa cabbage\" -rot -disease -virus -bacterial -nelson -shrimp",
       "fallback": [
-        "napa cabbage -rot -disease -virus -insect -beetle",
+        "大白菜 -rot -disease -virus -bacterial -nelson -shrimp",
+        "intitle:\"Chinese cabbage\" -rot -disease -virus -bacterial -nelson -shrimp",
+        "白菜 -rot -disease -virus -bacterial -nelson -shrimp",
         "hakusai",
-        "Brassica rapa pekinensis -rot -disease -virus -insect -beetle",
-        "baechu",
-        "kimchi",
-        "Chinese cabbage -rot -disease -virus -insect -beetle"
+        "intitle:\"napa cabbage\" -rot -disease -virus -bacterial -nelson -shrimp"
       ],
       "big": [
         "丸ごと白菜は",
