@@ -13,13 +13,14 @@
   "slides": [
     {
       "type": "hook",
-      "query": "napa cabbage",
+      "query": "Chinese cabbage -rot -disease -virus -insect -beetle",
       "fallback": [
-        "Chinese cabbage",
+        "napa cabbage -rot -disease -virus -insect -beetle",
         "hakusai",
-        "nappa cabbage",
-        "Chinese cabbages",
-        "napa cabbage"
+        "Brassica rapa pekinensis -rot -disease -virus -insect -beetle",
+        "baechu",
+        "kimchi",
+        "Chinese cabbage -rot -disease -virus -insect -beetle"
       ],
       "big": [
         "丸ごと白菜は",
