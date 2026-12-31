@@ -1,0 +1,88 @@
+{
+  "id": "091",
+  "kind": "product",
+  "hook_type": "loss",
+  "persona": true,
+  "topic": "あんこの冷凍",
+  "title": "あんこの冷凍 ラクになる3つの道具",
+  "caption": "あなたは余ったあんこ、袋や缶のまま冷蔵庫に入れてた？\nおしるこを作ると、いつも半分残す私\n保存して、あとで見返してね\n#一人暮らし #あんこ #冷凍保存 #キッチン道具 #便利グッズ",
+  "sources": [
+    "東京ガス ウチコト：鍋や缶などから清潔な保存容器に移し、空気に触れないようラップをかけてフタ。冷蔵は2〜3日以内が目安。冷凍は1〜3か月、小分けがコツ。製氷皿、またはジップ付き袋に平らに伸ばし菜箸で筋をつけて折って使う https://uchi.tokyo-gas.co.jp/topics/3965",
+    "ツヴィリング：冷蔵2〜3日、冷凍1〜3か月。解凍したものの再冷凍は避ける https://www.zwilling.com/jp/magazine/cook-and-create/howtokeep_sweet-bean-paste.html"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "zenzai",
+      "fallback": [
+        "shiruko",
+        "oshiruko",
+        "anko",
+        "red bean soup",
+        "red bean paste",
+        "daifuku",
+        "dorayaki",
+        "zenzai"
+      ],
+      "big": [
+        "あんこの冷凍は",
+        "1回分ずつ"
+      ],
+      "mark": "1回分",
+      "sub": "3つ目は冷蔵庫に入れる時の容器",
+      "small": "冬はおしるこを作る私",
+      "say": "あんこの冷凍は、1回分ずつです"
+    },
+    {
+      "type": "item",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "少しずつ使える",
+        "フタつき製氷皿"
+      ],
+      "mark": "フタつき製氷皿",
+      "sub": "冷凍は1〜3か月が目安",
+      "tag": "その1",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "折って使える",
+        "冷凍用の袋"
+      ],
+      "mark": "冷凍用の袋",
+      "sub": "平らにのばして、箸で筋をつける",
+      "tag": "その2",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "缶から移す",
+        "密閉容器"
+      ],
+      "mark": "密閉容器",
+      "sub": "冷蔵庫なら2〜3日で使いきる",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "あんこの冷凍は",
+        "1回分ずつ"
+      ],
+      "mark": "1回分",
+      "sub": "使ってみたい人は『いいね』",
+      "plain_bg": true
+    }
+  ]
+}

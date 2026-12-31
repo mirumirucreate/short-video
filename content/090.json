@@ -1,0 +1,85 @@
+{
+  "id": "090",
+  "kind": "knowledge",
+  "hook_type": "surprise",
+  "persona": true,
+  "topic": "数の子の保存",
+  "title": "数の子の保存 塩抜きして置きっぱなしはNG 3つのコツ",
+  "caption": "あなたは数の子、塩抜きしてから何日で食べきる？\nお正月のあとも残しがちだった私\n参考：北海道ぎょれん\n保存して、あとで見返してね\n#一人暮らし #数の子 #お正月 #保存方法 #知らないと損",
+  "sources": [
+    "北海道ぎょれん（北海道漁業協同組合連合会）コラム：塩抜き後は冷蔵で約2〜3日。味付け後は冷蔵で3〜5日以内（3日以内がよい）、漬け汁ごと冷凍で2〜3週間。塩抜き前の塩数の子の冷凍はNG（食感が損なわれる） https://www.gyoren.net/column/kazunoko/kazunoko-keep/"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "kazunoko",
+      "fallback": [
+        "herring roe",
+        "osechi kazunoko",
+        "Japanese Osechi",
+        "osechi",
+        "osechi ryori",
+        "kazunoko"
+      ],
+      "big": [
+        "数の子は",
+        "塩抜き後3日"
+      ],
+      "mark": "3日",
+      "sub": "3つ目は冷凍できる入れ方",
+      "small": "お正月に数の子が残る私",
+      "say": "数の子は、塩抜き後3日です"
+    },
+    {
+      "type": "item",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "味をつけても",
+        "3〜5日"
+      ],
+      "mark": "3〜5日",
+      "sub": "できれば3日以内に、冷蔵庫で",
+      "tag": "その1",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "塩つきのまま",
+        "冷凍しない"
+      ],
+      "mark": "冷凍しない",
+      "sub": "とけた時に食感が悪くなる",
+      "tag": "その2",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "味つきなら",
+        "汁ごと冷凍"
+      ],
+      "mark": "汁ごと",
+      "sub": "2〜3週間が目安",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "数の子は",
+        "塩抜き後3日"
+      ],
+      "mark": "3日",
+      "sub": "残しがちな人は『いいね』",
+      "plain_bg": true
+    }
+  ]
+}

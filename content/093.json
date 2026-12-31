@@ -1,0 +1,85 @@
+{
+  "id": "093",
+  "kind": "knowledge",
+  "hook_type": "regret",
+  "persona": true,
+  "topic": "白菜の保存",
+  "title": "白菜の保存 丸ごと冷蔵庫に押しこむのはNG 3つのコツ",
+  "caption": "あなたは丸ごとの白菜、どこに置いてる？\n野菜室に入らなくて、いつも困ってた私\n参考：農林水産省、小林青果\n保存して、あとで見返してね\n#一人暮らし #白菜 #保存方法 #冬野菜 #知らないと損",
+  "sources": [
+    "農林水産省 aff 2023年1月号：はくさいは丸ごとならポリ袋に入れて野菜室か冷暗所。カットしてあるものは芯を切り落とすと成長を抑えて鮮度を保てる、ラップで包んで野菜室へ。葉物は切り口を下にして立てるほうが長持ち https://www.maff.go.jp/j/pr/aff/2301/spe1_02.html",
+    "小林青果（ヨムーノの紹介）：丸ごとは冬は常温。湿らせた新聞紙で包み、袋に入れて日の当たらない冷暗所に立てる。目安は3週間 https://yomuno.jp/posts/134400"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "napa cabbage",
+      "fallback": [
+        "Chinese cabbage",
+        "hakusai",
+        "nappa cabbage",
+        "Chinese cabbages",
+        "napa cabbage"
+      ],
+      "big": [
+        "丸ごと白菜は",
+        "冷蔵やめた"
+      ],
+      "mark": "やめた",
+      "sub": "3つ目は切った白菜の芯の話",
+      "small": "冬は白菜を丸ごと買う私",
+      "say": "丸ごと白菜は、冷蔵やめました"
+    },
+    {
+      "type": "item",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "冬は玄関など",
+        "涼しい所へ"
+      ],
+      "mark": "涼しい所",
+      "sub": "日の当たらない、寒い場所に置く",
+      "tag": "その1",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "新聞紙で包んで",
+        "立てる"
+      ],
+      "mark": "立てる",
+      "sub": "軽く湿らせて包む。目安は3週間",
+      "tag": "その2",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "切った白菜は",
+        "芯を取る"
+      ],
+      "mark": "芯を取る",
+      "sub": "ラップで包んで、こちらは野菜室へ",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "丸ごと白菜は",
+        "冷蔵やめた"
+      ],
+      "mark": "やめた",
+      "sub": "冷蔵庫に入れてた人は『いいね』",
+      "plain_bg": true
+    }
+  ]
+}

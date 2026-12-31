@@ -1,0 +1,86 @@
+{
+  "id": "092",
+  "kind": "knowledge",
+  "hook_type": "surprise",
+  "persona": true,
+  "topic": "甘酒の保存",
+  "title": "甘酒の保存 開けて期限まで置くのはNG 3つのコツ",
+  "caption": "あなたは甘酒、開けてから何日で飲みきる？\n大きいパックを買って、ゆっくり飲んでた私\n参考：マルコメのよくある質問\n保存して、あとで見返してね\n#一人暮らし #甘酒 #保存方法 #賞味期限 #知らないと損",
+  "sources": [
+    "マルコメ よくあるご質問（糀甘酒）：開封後は冷蔵庫に保管し、2〜3日で飲む。酸味が感じられた場合は飲まない https://faq.marukome.co.jp/%E9%96%8B%E5%B0%81%E5%BE%8C%E3%81%AE%E7%B3%80%E7%94%98%E9%85%92%E3%81%8B%E3%82%89%E9%85%B8%E3%81%A3%E3%81%B1%E3%81%84%E5%91%B3%E3%81%8C%E3%81%99%E3%82%8B-67a4aebcaa82614eb3c4f718",
+    "メーカーによる違い（各社の公式回答のまとめ記事）：開封後1〜2日から2週間まで差がある https://eiyotime.com/amazake-expiration/"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "amazake",
+      "fallback": [
+        "amazake drink",
+        "Japanese amazake",
+        "rice malt",
+        "koji rice",
+        "sake lees",
+        "amazake"
+      ],
+      "big": [
+        "甘酒は",
+        "開けたら3日"
+      ],
+      "mark": "3日",
+      "sub": "3つ目は飲むのをやめるサイン",
+      "small": "寒い日は甘酒の私",
+      "say": "甘酒は、開けたら3日です"
+    },
+    {
+      "type": "item",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "期限が先でも",
+        "2〜3日で"
+      ],
+      "mark": "2〜3日",
+      "sub": "開けたら、すぐ冷蔵庫へ",
+      "tag": "その1",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "日数は商品で",
+        "ちがう"
+      ],
+      "mark": "ちがう",
+      "sub": "1〜2日のものも。表示を見てね",
+      "tag": "その2",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "すっぱい時は",
+        "飲まない"
+      ],
+      "mark": "飲まない",
+      "sub": "日数の前でも同じ",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "甘酒は",
+        "開けたら3日"
+      ],
+      "mark": "3日",
+      "sub": "知らなかった人は『いいね』",
+      "plain_bg": true
+    }
+  ]
+}
