@@ -1,0 +1,22 @@
+  search 'kazunoko': 0 usable
+  search 'herring roe': 0 usable
+  search 'osechi kazunoko': 0 usable
+  search 'Japanese Osechi': 13 usable
+[0] OK Japanese Osechi -> File:Japanese Osechi.jpg (Public domain)
+  search 'kitchen': 2 usable
+[1] OK kitchen -> File:Beecher-stowe-Kitchen Planing.jpg (Public domain)
+  search 'kitchen': 2 usable
+[2] OK kitchen -> File:Toy Kitchen MET ES5699.jpg (CC0)
+  search 'kitchen': 2 usable
+[3] 写真なし（グラデーション背景にします）
+  search 'kitchen': 2 usable
+[4] 写真なし（グラデーション背景にします）
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.9, 1.92, 1.92, 1.92, 2.17] total: 9.83
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.2, 4.1, 3.2, 3.35, 3.93] total: 16.78
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.9, 1.92, 1.92, 1.92, 2.17] total: 9.83
