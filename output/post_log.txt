@@ -1,3 +1,7 @@
+090 tiktok url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@a6282dc19d7a78d2d99d0d7bb184427ac6e31f65/output/090.mp4
+090 tiktok 2027-01-01T19:30:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b35f7e0066df54c82eabe32", "dueAt": "2027-01-01T10:30:00.000Z"}}}}
+092 tiktok url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@4f93659be7c9daf889f4f90255f40fc35393ebb4/output/092.mp4
+092 tiktok 2027-01-02T07:45:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b35f7e2066df54c82eabe39", "dueAt": "2027-01-01T22:45:00.000Z"}}}}
 069 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@241d8f25495d0dc2b973ce1513711e4b00a3da79/output/069_yt.mp4
 069 youtube 2027-01-06T21:00:00+09:00 NG {"data": {"createPost": {"message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."}}}
 076 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@d5cfe84cabcc136570764f084304172cd54eccca/output/076_yt.mp4
