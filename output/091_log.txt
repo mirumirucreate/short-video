@@ -1,0 +1,20 @@
+  search 'dorayaki -Masuya -mochimochi': 0 usable
+  search 'taiyaki': 4 usable
+[0] OK taiyaki -> File:Taiyaki 005.jpg (CC0)
+  search 'kitchen': 0 usable
+[1] 写真なし（グラデーション背景にします）
+  search 'kitchen': 0 usable
+[2] 写真なし（グラデーション背景にします）
+  search 'kitchen': 0 usable
+[3] 写真なし（グラデーション背景にします）
+  search 'kitchen': 0 usable
+[4] 写真なし（グラデーション背景にします）
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.05, 1.92, 1.92, 1.92, 2.32] total: 10.13
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.2, 4.2, 3.78, 3.73, 4.03] total: 17.94
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.05, 1.92, 1.92, 1.92, 2.32] total: 10.13
