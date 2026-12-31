@@ -1,2 +1,5 @@
+069 youtube 2026-12-30T19:15:00+09:00 NG(投稿失敗→入れ直し) Looks like you've hit the limit of 0 posts per 24 hours.
+069 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@241d8f25495d0dc2b973ce1513711e4b00a3da79/output/069_yt.mp4
+069 youtube 2027-01-06T21:00:00+09:00 NG {"data": {"createPost": {"message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."}}}
 076 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@d5cfe84cabcc136570764f084304172cd54eccca/output/076_yt.mp4
 076 youtube 2027-01-06T21:00:00+09:00 NG {"data": {"createPost": {"message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."}}}
