@@ -1,0 +1,20 @@
+  search 'sake kasu': 0 usable
+  search '酒粕': 1 usable
+[0] OK 酒粕 -> File:Sake Kasu.JPG (Public domain)
+  search 'kitchen': 2 usable
+[1] OK kitchen -> File:Beecher-stowe-Kitchen Planing.jpg (Public domain)
+  search 'kitchen': 2 usable
+[2] OK kitchen -> File:Toy Kitchen MET ES5699.jpg (CC0)
+  search 'kitchen': 2 usable
+[3] 写真なし（グラデーション背景にします）
+  search 'kitchen': 2 usable
+[4] 写真なし（グラデーション背景にします）
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.9, 1.92, 1.92, 1.92, 2.03] total: 9.69
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.2, 3.81, 3.78, 2.87, 3.79] total: 16.45
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [1.9, 1.92, 1.92, 1.92, 2.03] total: 9.69
