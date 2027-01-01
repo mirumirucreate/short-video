@@ -1,3 +1,9 @@
+096 tiktok url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@e01c8fac93acf4b2a436ce214f68ed79d18cda02/output/096.mp4
+096 tiktok 2027-01-03T19:30:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b37480d85d68a419c0db709", "dueAt": "2027-01-03T10:30:00.000Z"}}}}
+warmup 097: HTTP Error 403: Forbidden
+warmup 097: HTTP Error 403: Forbidden
+097 tiktok url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@75977d8b007a8774b70266880612bfbb7fde4b04/output/097.mp4
+097 tiktok 2027-01-04T07:45:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b37485285d68a419c0dcc8a", "dueAt": "2027-01-03T22:45:00.000Z"}}}}
 069 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@241d8f25495d0dc2b973ce1513711e4b00a3da79/output/069_yt.mp4
 069 youtube 2027-01-06T21:00:00+09:00 NG {"data": {"createPost": {"message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."}}}
 070 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@3001e779ad78c3eb9b49897577a4a27fcc8e8195/output/070_yt.mp4
