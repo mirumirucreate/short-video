@@ -1,17 +1,12 @@
-  search 'intitle:turnips -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake': 0 usable
-  search 'intitle:turnip -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake': 0 usable
-  search 'intitle:daikon -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake': 0 usable
-  search 'intitle:congee -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake': 0 usable
-  search 'intitle:"rice porridge" -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake': 0 usable
-  search 'intitle:turnips -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake': 0 usable
-[0] 写真なし（グラデーション背景にします）
-  search 'kitchen': 0 usable
-[1] 写真なし（グラデーション背景にします）
-  search 'kitchen': 0 usable
-[2] 写真なし（グラデーション背景にします）
-  search 'kitchen': 0 usable
+  search 'intitle:turnips -LCCN -painting': 2 usable
+[0] OK intitle:turnips -LCCN -painting -> File:Chicken brest with turnips and beetroots.jpg (CC0)
+  search 'kitchen': 2 usable
+[1] OK kitchen -> File:Beecher-stowe-Kitchen Planing.jpg (Public domain)
+  search 'kitchen': 2 usable
+[2] OK kitchen -> File:Toy Kitchen MET ES5699.jpg (CC0)
+  search 'kitchen': 2 usable
 [3] 写真なし（グラデーション背景にします）
-  search 'kitchen': 0 usable
+  search 'kitchen': 2 usable
 [4] 写真なし（グラデーション背景にします）
 VOICEVOX: OK
 speaker: 8 ['春日部つむぎ（ノーマル）']
