@@ -1,17 +1,18 @@
-  search 'nanakusa gayu': 0 usable
-  search '七草粥': 0 usable
-  search 'nanakusa': 0 usable
-  search '春の七草': 0 usable
-  search 'okayu': 3 usable
-[0] OK okayu -> File:عصيدة وملاح روب.jpg (CC0)
+  search 'intitle:turnips -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake': 0 usable
+  search 'intitle:turnip -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake': 0 usable
+  search 'intitle:daikon -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake': 0 usable
+  search 'intitle:congee -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake': 0 usable
+  search 'intitle:"rice porridge" -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake': 0 usable
+  search 'intitle:turnips -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake': 0 usable
+[0] 写真なし（グラデーション背景にします）
   search 'kitchen': 0 usable
 [1] 写真なし（グラデーション背景にします）
   search 'kitchen': 0 usable
 [2] 写真なし（グラデーション背景にします）
-  search 'kitchen': 2 usable
-[3] OK kitchen -> File:Beecher-stowe-Kitchen Planing.jpg (Public domain)
-  search 'kitchen': 2 usable
-[4] OK kitchen -> File:Toy Kitchen MET ES5699.jpg (CC0)
+  search 'kitchen': 0 usable
+[3] 写真なし（グラデーション背景にします）
+  search 'kitchen': 0 usable
+[4] 写真なし（グラデーション背景にします）
 VOICEVOX: OK
 speaker: 8 ['春日部つむぎ（ノーマル）']
 durations: [1.9, 1.92, 1.92, 1.92, 1.99] total: 9.65
