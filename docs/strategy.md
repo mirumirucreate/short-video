@@ -8,6 +8,7 @@
 
 ## 全体の形（2026-11-23〜）：YouTube × TikTok（Shop）× Bluesky の連携
 - 【2026-12-29〜】BufferがYouTubeの自動投稿を無料プランで停止中（再開日は未定。有料プランは可）。YouTubeは止まっているが、再開すれば post.yml が未投稿分を自動で入れ直す https://status.buffer.com/incidents/01MAXG6MM1ZKYW6FGK1T90CEA1
+- 【2027-01-01 Miyuuさん決定】YouTubeは有料プランにせず、Bufferの再開を待つ。TikTokとBlueskyはいつもどおり続ける。再開するまで、報告で同じ相談はくり返さない
 - TikTok：本命。フォロワー1,000人でTikTok Shopアフィリエイト。新しいアカウントで出し直す予定（Miyuuさんが作成→Bufferにつなぐ）
 - YouTube：今いちばん見られている。登録者500人＋ショート300万回/90日などで楽天のショッピングアフィリエイト
 - Bluesky（mirumi96market）：入口。1日2本＋3行まとめ＋日曜のまとめ。リンクでYouTube（とTikTok）へ流す
