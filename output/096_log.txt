@@ -1,0 +1,20 @@
+  search 'kagami mochi': 0 usable
+  search '鏡餅': 4 usable
+[0] OK 鏡餅 -> File:Kagamimochi gorgeous version.jpg (Public domain)
+  search 'kitchen': 2 usable
+[1] OK kitchen -> File:Beecher-stowe-Kitchen Planing.jpg (Public domain)
+  search 'kitchen': 2 usable
+[2] OK kitchen -> File:Toy Kitchen MET ES5699.jpg (CC0)
+  search 'kitchen': 2 usable
+[3] 写真なし（グラデーション背景にします）
+  search 'kitchen': 2 usable
+[4] 写真なし（グラデーション背景にします）
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.22, 1.92, 1.92, 1.92, 2.51] total: 10.49
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.49, 3.14, 4.37, 4.17, 4.35] total: 18.52
+VOICEVOX: OK
+speaker: 8 ['春日部つむぎ（ノーマル）']
+durations: [2.22, 1.92, 1.92, 1.92, 2.51] total: 10.49
