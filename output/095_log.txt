@@ -1,14 +1,11 @@
-  search 'intitle:strawberries -Hill -LACMA -Yale -painting -engraving -still': 0 usable
-  search 'ripe strawberries -Hill -LACMA -Yale -painting -engraving -still': 0 usable
-  search 'red strawberries -Hill -LACMA -Yale -painting -engraving -still': 0 usable
-  search 'strawberries -Hill -LACMA -Yale -painting -engraving -still': 0 usable
-  search 'intitle:strawberry fruit -Hill -LACMA -Yale -painting -engraving -still': 0 usable
-  search 'intitle:strawberries -Hill -LACMA -Yale -painting -engraving -still': 0 usable
-[0] 写真なし（グラデーション背景にします）
+  search 'strawberry dessert': 0 usable
+  search 'strawberry shortcake': 0 usable
+  search 'strawberry parfait': 3 usable
+[0] OK strawberry parfait -> File:“All American” Banana Split.jpg (CC0)
   search 'kitchen': 2 usable
 [1] OK kitchen -> File:Beecher-stowe-Kitchen Planing.jpg (Public domain)
   search 'kitchen': 2 usable
-[2] OK kitchen -> File:Toy Kitchen MET ES5699.jpg (CC0)
+[2] OK kitchen -> File:Kitchen in Earthship Brighton.jpg (CC0)
   search 'kitchen': 2 usable
 [3] 写真なし（グラデーション背景にします）
   search 'kitchen': 2 usable
