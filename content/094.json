@@ -14,13 +14,13 @@
   "slides": [
     {
       "type": "hook",
-      "query": "intitle:turnips -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake",
+      "query": "intitle:turnips -LCCN -painting",
       "fallback": [
-        "intitle:turnip -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake",
-        "intitle:daikon -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake",
-        "intitle:congee -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake",
-        "intitle:\"rice porridge\" -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake",
-        "intitle:turnips -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake"
+        "turnips vegetable -LCCN -painting",
+        "turnip -LCCN -painting -farm",
+        "congee -LCCN -painting",
+        "rice porridge -LCCN -عصيدة",
+        "intitle:turnips -LCCN -painting"
       ],
       "big": [
         "七草は",
