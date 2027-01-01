@@ -14,14 +14,13 @@
   "slides": [
     {
       "type": "hook",
-      "query": "nanakusa gayu",
+      "query": "intitle:turnips -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake",
       "fallback": [
-        "七草粥",
-        "nanakusa",
-        "春の七草",
-        "okayu",
-        "rice porridge",
-        "nanakusa gayu"
+        "intitle:turnip -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake",
+        "intitle:daikon -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake",
+        "intitle:congee -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake",
+        "intitle:\"rice porridge\" -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake",
+        "intitle:turnips -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake"
       ],
       "big": [
         "七草は",

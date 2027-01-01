@@ -13,14 +13,13 @@
   "slides": [
     {
       "type": "hook",
-      "query": "strawberries bowl",
+      "query": "intitle:strawberries -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake",
       "fallback": [
-        "strawberries",
-        "fresh strawberries",
-        "strawberry fruit",
-        "いちご",
-        "Fragaria fruit",
-        "strawberries bowl"
+        "intitle:\"fresh strawberries\" -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake",
+        "intitle:strawberry fruit -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake",
+        "intitle:いちご -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake",
+        "intitle:Erdbeeren -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake",
+        "intitle:strawberries -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake"
       ],
       "big": [
         "いちごの冷凍は",
