@@ -1,0 +1,86 @@
+{
+  "id": "097",
+  "kind": "knowledge",
+  "hook_type": "regret",
+  "persona": true,
+  "topic": "酒粕の保存",
+  "title": "酒粕の保存 開けて常温に置くのはNG 3つのコツ",
+  "caption": "あなたは酒粕、開けたらどこに置いてる？\n粕汁を一度作って、あとは忘れてた私\n参考：HugKum、デリッシュキッチン\n保存して、あとで見返してね\n#一人暮らし #酒粕 #粕汁 #保存方法 #知らないと損",
+  "sources": [
+    "HugKum：開封後は2週間、冷蔵庫で3か月、冷凍で1年が目安。100〜200gに小分けしてラップで包み袋へ。すっぱいにおい・糸をひく・変な味は腐敗 https://hugkum.sho.jp/308817",
+    "デリッシュキッチン：常温では時間とともに熟成が進む。冷蔵室で鮮度やおいしさが長持ち https://delishkitchen.tv/articles/2241"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "sake kasu",
+      "fallback": [
+        "酒粕",
+        "sake lees",
+        "kasujiru",
+        "粕汁",
+        "sakekasu",
+        "sake kasu"
+      ],
+      "big": [
+        "酒粕は",
+        "常温やめた"
+      ],
+      "mark": "やめた",
+      "sub": "3つ目は使わないほうがいいサイン",
+      "small": "寒い日は粕汁の私",
+      "say": "酒粕は、常温やめました"
+    },
+    {
+      "type": "item",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "開けたら",
+        "冷蔵庫へ"
+      ],
+      "mark": "冷蔵庫",
+      "sub": "3か月が目安。袋の表示も見てね",
+      "tag": "その1",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "使いきれない分は",
+        "冷凍庫"
+      ],
+      "mark": "冷凍庫",
+      "sub": "小分けに包んで、1年が目安",
+      "tag": "その2",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "糸をひいたら",
+        "使わない"
+      ],
+      "mark": "使わない",
+      "sub": "すっぱいにおいの時も同じ",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "酒粕は",
+        "常温やめた"
+      ],
+      "mark": "やめた",
+      "sub": "常温に置いてた人は『いいね』",
+      "plain_bg": true
+    }
+  ]
+}

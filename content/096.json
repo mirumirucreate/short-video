@@ -1,0 +1,86 @@
+{
+  "id": "096",
+  "kind": "knowledge",
+  "hook_type": "surprise",
+  "persona": true,
+  "topic": "鏡餅のカビ",
+  "title": "鏡餅のカビ 削って食べるのはNG 農水省の3つ",
+  "caption": "あなたは鏡餅のカビ、削って食べてた？\nもったいなくて、削ればいいと思ってた私\n参考：農林水産省\n保存して、あとで見返してね\n#一人暮らし #鏡餅 #鏡開き #お餅 #知らないと損",
+  "sources": [
+    "農林水産省 食品のかび毒に関する情報：餅のかびを取り除いても見えるかびがなくなったに過ぎない。見えないかびが残っている可能性が十分ある。食べずに捨てる https://www.maff.go.jp/j/syouan/seisaku/risk_analysis/priority/kabidoku/index.html",
+    "農林水産省 和ごはん：1月11日は鏡開き。包丁は使わず木づちでたたいて割る。1個ずつラップで包み冷凍で2〜3か月 https://www.maff.go.jp/j/keikaku/syokubunka/culture/wagohan/articles/2301/spe13_01.html"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "kagami mochi",
+      "fallback": [
+        "鏡餅",
+        "kagamimochi",
+        "Kagami-mochi",
+        "mochi rice cake",
+        "kirimochi",
+        "kagami mochi"
+      ],
+      "big": [
+        "鏡餅のカビは",
+        "削ってもNG"
+      ],
+      "mark": "NG",
+      "sub": "3つ目は残ったお餅の冷凍",
+      "small": "もったいなくて削ってた私",
+      "say": "鏡餅のカビは、削ってもNGです"
+    },
+    {
+      "type": "item",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "カビたお餅は",
+        "食べない"
+      ],
+      "mark": "食べない",
+      "sub": "見えないカビが残っていることがある",
+      "tag": "その1",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "鏡開きは",
+        "包丁を使わない"
+      ],
+      "mark": "使わない",
+      "sub": "1月11日に、木づちでたたいて割る",
+      "tag": "その2",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "残ったお餅は",
+        "すぐ冷凍"
+      ],
+      "mark": "すぐ冷凍",
+      "sub": "1個ずつ包んで、2〜3か月",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "鏡餅のカビは",
+        "削ってもNG"
+      ],
+      "mark": "NG",
+      "sub": "削ってた人は『いいね』",
+      "plain_bg": true
+    }
+  ]
+}

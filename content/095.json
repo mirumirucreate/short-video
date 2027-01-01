@@ -1,0 +1,86 @@
+{
+  "id": "095",
+  "kind": "product",
+  "hook_type": "loss",
+  "persona": true,
+  "topic": "いちごの冷凍",
+  "title": "いちごの冷凍 ラクになる3つの道具",
+  "caption": "あなたは食べきれないいちご、どうしてる？\n安い日に2パック買って、いつも余らせる私\n保存して、あとで見返してね\n#一人暮らし #いちご #冷凍保存 #キッチン道具 #便利グッズ",
+  "sources": [
+    "HugKum：洗ってヘタを取り水気をふく。袋に入れ砂糖をふる（1パック300gに大さじ2が目安）。平らにして金属トレイにのせ冷凍。1か月程度。砂糖なしはくっつきやすい https://hugkum.sho.jp/336723",
+    "macaroni：水気をしっかりふき、砂糖をまぶして保存袋へ。1か月が目安 https://macaro-ni.jp/107187"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "strawberries bowl",
+      "fallback": [
+        "strawberries",
+        "fresh strawberries",
+        "strawberry fruit",
+        "いちご",
+        "Fragaria fruit",
+        "strawberries bowl"
+      ],
+      "big": [
+        "いちごの冷凍は",
+        "砂糖をふる"
+      ],
+      "mark": "砂糖",
+      "sub": "3つ目は凍らせる時のトレー",
+      "small": "冬はいちごを買いすぎる私",
+      "say": "いちごの冷凍は、砂糖をふるです"
+    },
+    {
+      "type": "item",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "ヘタがすぐ取れる",
+        "ヘタ取り器"
+      ],
+      "mark": "ヘタ取り器",
+      "sub": "洗ってから取って、水気をふく",
+      "tag": "その1",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "砂糖をまぶせる",
+        "冷凍用の袋"
+      ],
+      "mark": "冷凍用の袋",
+      "sub": "1パックに大さじ2。1か月が目安",
+      "tag": "その2",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "平らに凍る",
+        "金属のトレー"
+      ],
+      "mark": "金属のトレー",
+      "sub": "袋ごとのせて冷凍庫へ",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "いちごの冷凍は",
+        "砂糖をふる"
+      ],
+      "mark": "砂糖",
+      "sub": "使ってみたい人は『いいね』",
+      "plain_bg": true
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "094",
+  "kind": "knowledge",
+  "hook_type": "surprise",
+  "persona": true,
+  "topic": "七草の保存",
+  "title": "七草の保存 早くから刻むのはNG 3つのコツ",
+  "caption": "あなたは七草、いつ刻んでる？\n早めに買って、7日まで置いておく私\n参考：お粥研究家 鈴木かゆさんの記事、Oisix\n保存して、あとで見返してね\n#一人暮らし #七草がゆ #七草 #保存方法 #知らないと損",
+  "sources": [
+    "お粥研究家 鈴木かゆ（Yahoo!ニュース エキスパート）：かぶ・大根はキッチンペーパーで包んで袋へ。葉物はさっと水にくぐらせて水を切り、元のパックか袋へ。どちらも野菜室 https://news.yahoo.co.jp/expert/articles/5e1d069bd2bc5fc95794b762ad6433bfad3a57d9",
+    "Oisix 春の七草セット：日持ちがしないので野菜室で保存し早めに https://www.oisix.com/ShouhinShousai.ss7-1469.htm",
+    "ちょっと便利帳：刻んだ葉は傷みやすい。6日の夜に刻んだら水気を切って容器に入れ、翌朝に使う https://chotto-benri.com/nanakusa-gayu-when-eat/"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "query": "nanakusa gayu",
+      "fallback": [
+        "七草粥",
+        "nanakusa",
+        "春の七草",
+        "okayu",
+        "rice porridge",
+        "nanakusa gayu"
+      ],
+      "big": [
+        "七草は",
+        "すぐ刻まない"
+      ],
+      "mark": "刻まない",
+      "sub": "3つ目は前の日に刻む時の話",
+      "small": "1月7日は七草がゆの私",
+      "say": "七草は、すぐ刻まないです"
+    },
+    {
+      "type": "item",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "葉は水に",
+        "くぐらせる"
+      ],
+      "mark": "くぐらせる",
+      "sub": "水を切って、袋に入れて野菜室へ",
+      "tag": "その1",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "かぶと大根は",
+        "紙で包む"
+      ],
+      "mark": "紙で包む",
+      "sub": "キッチンペーパーで包んで袋へ",
+      "tag": "その2",
+      "plain_bg": true
+    },
+    {
+      "type": "item",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "刻むなら",
+        "前の日の夜"
+      ],
+      "mark": "前の日の夜",
+      "sub": "水気を切って容器へ。翌朝に使う",
+      "tag": "その3",
+      "plain_bg": true
+    },
+    {
+      "type": "end",
+      "query": "kitchen",
+      "fallback": [],
+      "big": [
+        "七草は",
+        "すぐ刻まない"
+      ],
+      "mark": "刻まない",
+      "sub": "七草がゆを作る人は『いいね』",
+      "plain_bg": true
+    }
+  ]
+}
