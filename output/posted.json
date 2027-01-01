@@ -1453,9 +1453,10 @@
    "id": "070",
    "service": "youtube",
    "dueAt": "2026-12-31T19:30:00+09:00",
-   "ok": true,
+   "ok": false,
    "publish": true,
-   "post_id": "6b337bfa28d8733306fb6df6"
+   "post_id": "6b337bfa28d8733306fb6df6",
+   "failed": "Looks like you've hit the limit of 0 posts per 24 hours."
   },
   {
    "id": "071",
@@ -1587,6 +1588,30 @@
   },
   {
    "id": "069",
+   "service": "youtube",
+   "dueAt": "2027-01-06T21:00:00+09:00",
+   "ok": false,
+   "publish": true,
+   "post_id": null
+  },
+  {
+   "id": "076",
+   "service": "youtube",
+   "dueAt": "2027-01-06T21:00:00+09:00",
+   "ok": false,
+   "publish": true,
+   "post_id": null
+  },
+  {
+   "id": "069",
+   "service": "youtube",
+   "dueAt": "2027-01-06T21:00:00+09:00",
+   "ok": false,
+   "publish": true,
+   "post_id": null
+  },
+  {
+   "id": "070",
    "service": "youtube",
    "dueAt": "2027-01-06T21:00:00+09:00",
    "ok": false,
