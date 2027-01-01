@@ -14,13 +14,14 @@
   "slides": [
     {
       "type": "hook",
-      "query": "intitle:turnips -LCCN -painting",
+      "query": "Nanakusa-gayu",
       "fallback": [
-        "turnips vegetable -LCCN -painting",
-        "turnip -LCCN -painting -farm",
-        "congee -LCCN -painting",
-        "rice porridge -LCCN -عصيدة",
-        "intitle:turnips -LCCN -painting"
+        "Nanakusagayu",
+        "zosui",
+        "雑炊",
+        "intitle:粥",
+        "七草がゆ",
+        "Nanakusa-gayu"
       ],
       "big": [
         "七草は",

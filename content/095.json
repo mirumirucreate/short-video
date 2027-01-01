@@ -13,13 +13,13 @@
   "slides": [
     {
       "type": "hook",
-      "query": "intitle:strawberries -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake",
+      "query": "intitle:strawberries -Hill -LACMA -Yale -painting -engraving -still",
       "fallback": [
-        "intitle:\"fresh strawberries\" -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake",
-        "intitle:strawberry fruit -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake",
-        "intitle:いちご -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake",
-        "intitle:Erdbeeren -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake",
-        "intitle:strawberries -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake"
+        "ripe strawberries -Hill -LACMA -Yale -painting -engraving -still",
+        "red strawberries -Hill -LACMA -Yale -painting -engraving -still",
+        "strawberries -Hill -LACMA -Yale -painting -engraving -still",
+        "intitle:strawberry fruit -Hill -LACMA -Yale -painting -engraving -still",
+        "intitle:strawberries -Hill -LACMA -Yale -painting -engraving -still"
       ],
       "big": [
         "いちごの冷凍は",
