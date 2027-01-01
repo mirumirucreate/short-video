@@ -1,17 +1,17 @@
-  search 'intitle:strawberries -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake': 0 usable
-  search 'intitle:"fresh strawberries" -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake': 0 usable
-  search 'intitle:strawberry fruit -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake': 0 usable
-  search 'intitle:いちご -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake': 0 usable
-  search 'intitle:Erdbeeren -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake': 0 usable
-  search 'intitle:strawberries -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake': 2 usable
-[0] OK intitle:strawberries -LACMA -painting -MET -Adriaen -still -field -plant -flower -seed -pest -disease -ARS -jam -cake -> File:Joseph Constantine Stadler - The Gallery at Strawberry Hill - B1977.14.18437 - Yale Center for British Art.jpg (CC0)
-  search 'kitchen': 0 usable
-[1] 写真なし（グラデーション背景にします）
-  search 'kitchen': 0 usable
-[2] 写真なし（グラデーション背景にします）
-  search 'kitchen': 0 usable
+  search 'intitle:strawberries -Hill -LACMA -Yale -painting -engraving -still': 0 usable
+  search 'ripe strawberries -Hill -LACMA -Yale -painting -engraving -still': 0 usable
+  search 'red strawberries -Hill -LACMA -Yale -painting -engraving -still': 0 usable
+  search 'strawberries -Hill -LACMA -Yale -painting -engraving -still': 0 usable
+  search 'intitle:strawberry fruit -Hill -LACMA -Yale -painting -engraving -still': 0 usable
+  search 'intitle:strawberries -Hill -LACMA -Yale -painting -engraving -still': 0 usable
+[0] 写真なし（グラデーション背景にします）
+  search 'kitchen': 2 usable
+[1] OK kitchen -> File:Beecher-stowe-Kitchen Planing.jpg (Public domain)
+  search 'kitchen': 2 usable
+[2] OK kitchen -> File:Toy Kitchen MET ES5699.jpg (CC0)
+  search 'kitchen': 2 usable
 [3] 写真なし（グラデーション背景にします）
-  search 'kitchen': 0 usable
+  search 'kitchen': 2 usable
 [4] 写真なし（グラデーション背景にします）
 VOICEVOX: OK
 speaker: 8 ['春日部つむぎ（ノーマル）']
