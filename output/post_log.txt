@@ -1,8 +1,9 @@
-094 tiktok url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@d7676608587de79e9472a707ec9d88a038d68d16/output/094.mp4
-094 tiktok 2027-01-04T19:30:00+09:00 OK {"data": {"createPost": {"post": {"id": "6b374c0d57624d7ef799005a", "dueAt": "2027-01-04T10:30:00.000Z"}}}}
+071 youtube 2027-01-01T19:45:00+09:00 NG(投稿失敗→入れ直し) Looks like you've hit the limit of 0 posts per 24 hours.
 069 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@241d8f25495d0dc2b973ce1513711e4b00a3da79/output/069_yt.mp4
 069 youtube 2027-01-06T21:00:00+09:00 NG {"data": {"createPost": {"message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."}}}
 070 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@3001e779ad78c3eb9b49897577a4a27fcc8e8195/output/070_yt.mp4
 070 youtube 2027-01-06T21:00:00+09:00 NG {"data": {"createPost": {"message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."}}}
+071 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@077ca7d8a2acc1cfaed6b8e0d6bfe45c46a49861/output/071_yt.mp4
+071 youtube 2027-01-06T21:00:00+09:00 NG {"data": {"createPost": {"message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."}}}
 076 youtube url=https://cdn.jsdelivr.net/gh/mirumirucreate/short-video@d5cfe84cabcc136570764f084304172cd54eccca/output/076_yt.mp4
 076 youtube 2027-01-06T21:00:00+09:00 NG {"data": {"createPost": {"message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."}}}
